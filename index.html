@@ -81,8 +81,25 @@
 
     <section class="contact section-wrap" id="kontakt">
       <div class="section-kicker">03 / HÅLL KONTAKTEN</div>
-      <div class="contact-inner"><div><h2>Beräkna med<br><span>ByggKalk.</span></h2><p>En praktisk beräkningshjälp för dig som arbetar med bygg – med fokus på materialåtgång, mått och tydliga resultat.</p></div><div class="contact-card"><span class="contact-symbol">✦</span><h3>Följ utvecklingen</h3><p>Vill du veta mer när ByggKalk är redo? Hör gärna av dig.</p><a class="button button-outline" href="mailto:micke@byggkalk.se">Mejla Micke <span aria-hidden="true">↗</span></a><small><a href="mailto:micke@byggkalk.se">micke@byggkalk.se</a></small></div></div>
+      <div class="contact-inner"><div><h2>Beräkna med<br><span>ByggKalk.</span></h2><p>En praktisk beräkningshjälp för dig som arbetar med bygg – med fokus på materialåtgång, mått och tydliga resultat.</p></div><div class="contact-card"><span class="contact-symbol">✉</span><h3>Kontakta ByggKalk</h3><p>Har du frågor eller vill veta mer? Skicka ett meddelande direkt här på sidan.</p><button class="button button-outline" id="open-contact" type="button">Skicka meddelande <span aria-hidden="true">↗</span></button><small>Du når oss även på <a href="mailto:micke@byggkalk.se">micke@byggkalk.se</a></small></div></div>
     </section>
+
+    <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-title">
+      <form id="contact-form" novalidate>
+        <div class="manual-dialog-head"><span class="eyebrow">BYGGKALK / KONTAKT</span><button class="manual-close" id="close-contact" type="button" aria-label="Stäng formuläret">×</button></div>
+        <h2 id="contact-title">Skicka ett meddelande</h2>
+        <p class="contact-intro">Fyll i formuläret så återkommer jag så snart jag kan.</p>
+        <label for="contact-name">Namn</label><input id="contact-name" name="name" autocomplete="name" maxlength="100" required>
+        <label for="contact-email">E-postadress</label><input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+        <label for="contact-subject">Ämne</label><input id="contact-subject" name="subject" maxlength="150" required>
+        <label for="contact-message">Meddelande</label><textarea id="contact-message" name="message" rows="5" maxlength="5000" required></textarea>
+        <div class="contact-honeypot" aria-hidden="true"><label for="contact-company">Lämna detta fält tomt</label><input id="contact-company" name="company" tabindex="-1" autocomplete="off"></div>
+        <p class="contact-status" id="contact-status" role="status" aria-live="polite"></p>
+        <button class="button button-primary contact-submit" id="contact-submit" type="submit">Skicka meddelande <span aria-hidden="true">→</span></button>
+        <p class="contact-privacy">Uppgifterna används bara för att kunna besvara ditt meddelande.</p>
+      </form>
+    </dialog>
+
   </main>
   <footer class="site-footer"><a class="brand footer-brand" href="#"><img src="/icon.svg" alt="" class="brand-mark"><span>BYGG<span class="brand-accent">KALK</span></span></a><span>Byggkunskap på kundens sida.</span><span class="copyright">© <span id="year"></span> BYGGKALK</span></footer>
   <script src="/script.js" defer></script>
