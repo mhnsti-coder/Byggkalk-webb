@@ -140,3 +140,20 @@ h1,h2,h3,p{margin-top:0}
 .manual-content li{padding-left:4px;margin:0 0 10px}
 .manual-dialog-foot{border-top:1px solid #303236;margin-top:25px;padding-top:16px;font-size:9px;letter-spacing:.1em;color:#888}
 .manual-close-text{width:auto;height:auto;padding:8px 13px;font-size:13px}
+
+/* Contact form dialog */
+.contact-dialog{width:min(540px,calc(100% - 28px));max-height:88vh;overflow:auto;padding:25px;background:#191a1c;color:#f4f4f5;border:1px solid #383a3e;border-radius:16px;box-shadow:0 24px 80px #000b}
+.contact-dialog::backdrop{background:#000b;backdrop-filter:blur(3px)}
+.contact-dialog h2{font-size:27px;letter-spacing:-.04em;margin:24px 0 7px}
+.contact-intro{font-size:13px;color:#a6a8ab;line-height:1.6;margin-bottom:22px}
+.contact-dialog label{display:block;color:#d9dadd;font-size:12px;font-weight:600;margin:14px 0 7px}
+.contact-dialog input,.contact-dialog textarea{display:block;width:100%;padding:12px 13px;border:1px solid #393c40;border-radius:8px;background:#111214;color:#f4f4f5;font:inherit;font-size:14px;outline:none}
+.contact-dialog input:focus,.contact-dialog textarea:focus{border-color:#d93434;box-shadow:0 0 0 2px #d9343425}
+.contact-dialog textarea{resize:vertical;min-height:120px}
+.contact-submit{width:100%;border:0;margin-top:12px;cursor:pointer}
+.contact-submit:disabled{opacity:.6;cursor:wait}
+.contact-status{font-size:13px;line-height:1.5;margin:12px 0 0;color:#e5a0a0}
+.contact-status.success{color:#8fcea0}
+.contact-privacy{font-size:10px;color:#85888c;line-height:1.5;margin:13px 0 0}
+.contact-honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+@media(max-width:620px){.contact-dialog{padding:20px}.contact-dialog h2{font-size:23px}}
