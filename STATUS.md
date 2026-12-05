@@ -38,6 +38,14 @@ Detta är den version vi ska fortsätta utveckla och testa. Den ska inte ersätt
 
 Använd alltid Preview-deploymentens länk från Cloudflare när den ska kontrolleras. Skilj på Preview och Production i Cloudflare; välj aldrig Production för utveckling.
 
+## Visuell designriktning – användarens förtydligande 2026-12-06
+- Presentationshemsidan ska ha **ljus bakgrund**. Gör inte hela webbplatsen mörk.
+- Helhetskänslan ska vara **inbjudande, välkomnande, varm och professionell** – besökaren ska känna sig välkommen och snabbt förstå nyttan.
+- Designen ska vara snygg, enkel och proffsig, med tydlig typografi, god läsbarhet och luftig men genomtänkt layout.
+- ByggKalks visuella identitet och röda accenter/logotyp ska användas konsekvent. Undvik att förvandla sidan till en hård, mörk eller kall teknisk dashboard.
+- Mobil och desktop ska båda få en genomarbetad, responsiv upplevelse.
+- Detta gäller utvecklings-/presentationshemsidan i Preview. Produktionssidan byggkalk.se ska fortfarande lämnas helt orörd.
+
 ## Syfte och positionering
 ByggKalk ska beskrivas som **en kalkylator för material till bygget**. Enkelhet, praktisk nytta och förståelse för byggvardagen är kärnan. Webbplatsen ska inte beskriva produkten som ett komplett affärs- eller projektsystem.
 
