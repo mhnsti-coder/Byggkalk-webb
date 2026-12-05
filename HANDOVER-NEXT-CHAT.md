@@ -23,6 +23,9 @@ Användaren öppnade Preview-raden i Cloudflare Deployments och visade en skärm
 
 **Det är den här presentationshemsidan vi ska fortsätta utveckla.** Alla ändringar ska göras på utvecklingsgrenen och kontrolleras i Preview. Den får inte publiceras över byggkalk.se.
 
+## Visuell designriktning – viktigt att följa
+Användaren har förtydligat att presentationshemsidan ska ha **ljus bakgrund** och kännas **inbjudande och välkomnande**. Den ska vara snygg, enkel och professionell, med luftig layout, tydlig typografi, god läsbarhet och ByggKalks röda accenter/logotyp. Gör inte en genomgående mörk design eller en kall teknisk dashboard. Skapa en varm och välkomnande första upplevelse. Detta gäller endast presentationshemsidan i Preview; byggkalk.se ska lämnas helt orörd.
+
 ## Arbetsregler
 1. Arbeta endast på grenen byggkalk-hemsida-fortsatt-utveckling.
 2. Ändra inte main eller byggkalk-hemsida-v1.
