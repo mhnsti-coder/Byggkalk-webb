@@ -34,3 +34,46 @@ if (manualDialog && manualTitle && manualContent) {
     if (event.target === manualDialog) manualDialog.close();
   });
 }
+
+const contactDialog = document.querySelector('#contact-dialog');
+const openContact = document.querySelector('#open-contact');
+const closeContact = document.querySelector('#close-contact');
+const contactForm = document.querySelector('#contact-form');
+const contactStatus = document.querySelector('#contact-status');
+const contactSubmit = document.querySelector('#contact-submit');
+if (contactDialog && openContact && closeContact && contactForm) {
+  openContact.addEventListener('click', () => {
+    contactStatus.textContent = '';
+    contactStatus.className = 'contact-status';
+    contactDialog.showModal();
+  });
+  closeContact.addEventListener('click', () => contactDialog.close());
+  contactDialog.addEventListener('click', event => {
+    if (event.target === contactDialog) contactDialog.close();
+  });
+  contactForm.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (!contactForm.reportValidity()) return;
+    contactSubmit.disabled = true;
+    contactStatus.textContent = 'Skickar meddelandet…';
+    contactStatus.className = 'contact-status';
+    const data = Object.fromEntries(new FormData(contactForm).entries());
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: {'Content-Type':'application/json'},
+        body: JSON.stringify(data)
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(result.error || 'Meddelandet kunde inte skickas just nu.');
+      contactStatus.textContent = 'Tack! Ditt meddelande är skickat.';
+      contactStatus.className = 'contact-status success';
+      contactForm.reset();
+    } catch (error) {
+      contactStatus.textContent = error.message || 'Något gick fel. Försök igen eller mejla micke@byggkalk.se.';
+      contactStatus.className = 'contact-status';
+    } finally {
+      contactSubmit.disabled = false;
+    }
+  });
+}
