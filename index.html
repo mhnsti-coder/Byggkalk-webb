@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111214">
-  <meta name="description" content="ByggKalk – smarta och lättanvända verktyg för byggföretag. Samla kalkyler, projekt och dokumentation på ett ställe.">
-  <meta property="og:title" content="ByggKalk – byggkunskap i vardagen">
-  <meta property="og:description" content="Smidigare arbetsdag för byggföretag.">
+  <meta name="theme-color" content="#101113">
+  <meta name="description" content="ByggKalk hjälper byggföretag att räkna material, dokumentera öppningar och samla beräkningsunderlag. Enkelt, tydligt och utvecklat för byggvardagen.">
+  <meta property="og:title" content="ByggKalk – smartare beräkningar för byggvardagen">
+  <meta property="og:description" content="Mindre räknande. Bättre överblick. ByggKalk samlar praktiska beräkningsverktyg för byggjobbet.">
   <meta property="og:type" content="website">
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css?v=app-home-2">
-  <title>ByggKalk – byggkunskap på kundens sida</title>
+  <link rel="stylesheet" href="/style.css?v=pro-home-1">
+  <title>ByggKalk – smartare beräkningar för byggvardagen</title>
 </head>
 <body>
   <header class="site-header">
@@ -21,67 +21,92 @@
       <img src="/icon.svg" alt="" class="brand-mark">
       <span>BYGG<span class="brand-accent">KALK</span></span>
     </a>
+    <button class="menu-toggle" aria-label="Öppna meny" aria-expanded="false"><span></span><span></span></button>
     <nav class="desktop-nav" aria-label="Huvudmeny">
-      <a href="#funktioner">Funktioner</a>
-      <a href="#enkelhet">Varför ByggKalk?</a>
+      <a href="#sa-fungerar-det">Så fungerar det</a>
+      <a href="#verktyg">Verktyg</a>
+      <a href="#om-byggkalk">Om ByggKalk</a>
       <a href="#kontakt" class="nav-cta">Håll mig uppdaterad <span aria-hidden="true">↗</span></a>
     </nav>
-    <button class="menu-toggle" aria-label="Öppna meny" aria-expanded="false"><span></span><span></span></button>
   </header>
 
   <main>
-    <section class="hero app-home">
-      <div class="app-heading">
-        <p class="eyebrow">BYGGKALK</p>
-        <h1>Vad vill du göra?</h1>
-        <p class="hero-lead">Dina verktyg för byggvardagen. Välj en funktion för att läsa mer.</p>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> BYGGKUNSKAP PÅ KUNDENS SIDA</p>
+        <h1>Mer koll på<br>materialet.<br><span>Mindre krångel.</span></h1>
+        <p class="hero-lead">Smarta beräkningsverktyg för dig som jobbar med bygg. Räkna material, dokumentera öppningar och samla dina underlag – på ett och samma ställe.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#verktyg">Upptäck verktygen <span>→</span></a>
+          <a class="text-link" href="#sa-fungerar-det">Lär känna ByggKalk <span>↓</span></a>
+        </div>
+        <div class="hero-proof"><span class="proof-dot"></span> Utvecklat med byggvardagen i fokus <span class="proof-separator">/</span> Enkelt att komma igång</div>
       </div>
-      <div class="app-card-grid">
-        <button class="app-card" type="button" data-manual="material"><span class="app-icon">▱</span><strong>Materialåtgång</strong><p>Skivor, skruv, puts, block och övrigt byggmaterial</p><b>Läs mer →</b></button>
-        <button class="app-card" type="button" data-manual="fonster"><span class="app-icon">⌗</span><strong>Fönster & dörrar</strong><p>Fotografera fasader och markera öppningar</p><b>Läs mer →</b></button>
-        <button class="app-card" type="button" data-manual="reglar"><span class="app-icon">⌁</span><strong>Reglar, stomme & panel</strong><p>Reglar, stomme och panel för flera väggar och gavlar</p><b>Läs mer →</b></button>
-        <button class="app-card" type="button" data-manual="tak"><span class="app-icon">△</span><strong>Takberäkning</strong><p>Takpannor, läkt och råspont</p><b>Läs mer →</b></button>
-        <button class="app-card" type="button" data-manual="staket"><span class="app-icon">Ⅱ</span><strong>Staket</strong><p>Beräkna stående staketbrädor, dimensioner och mellanrum</p><b>Läs mer →</b></button>
-        <button class="app-card" type="button" data-manual="fasad"><span class="app-icon">⌂</span><strong>Fasad & panel</strong><p>Panelbrädor och lockläkt för husfasaden</p><b>Läs mer →</b></button>
-        <button class="app-card" type="button" data-manual="trall"><span class="app-icon">⚒</span><strong>Trall</strong><p>Brädor, bjälkar och skruv</p><b>Läs mer →</b></button>
-        <button class="app-card" type="button" data-manual="smyg"><span class="app-icon">▤</span><strong>Smyg & foder</strong><p>Beräkna smyg och foder</p><b>Läs mer →</b></button>
-        <button class="app-card" type="button" data-manual="projekt"><span class="app-icon">▱</span><strong>Projektarkiv</strong><p>Samla projekt, bilder och dokumentation</p><b>Läs mer →</b></button>
-        <button class="app-card" type="button" data-manual="sparade"><span class="app-icon">▣</span><strong>Sparade beräkningar</strong><p>Spara och hitta dina beräkningar</p><b>Läs mer →</b></button>
+      <div class="hero-visual" aria-label="Exempel på ByggKalks gränssnitt">
+        <div class="visual-glow"></div>
+        <div class="product-window">
+          <div class="window-bar"><div class="window-brand"><span class="window-mark">B</span> BYGG<span>KALK</span></div><div class="window-status"><i></i> ARBETSYTA</div><div class="window-dots"><i></i><i></i><i></i></div></div>
+          <div class="product-body">
+            <aside class="product-sidebar"><div class="sidebar-logo">B<span>K</span></div><div class="sidebar-item active"><b>▦</b><span>Översikt</span></div><div class="sidebar-item"><b>▤</b><span>Beräkningar</span></div><div class="sidebar-item"><b>⌂</b><span>Projekt</span></div><div class="sidebar-item"><b>▧</b><span>Dokument</span></div><div class="sidebar-bottom">BYGGKUNSKAP<br>PÅ KUNDENS SIDA</div></aside>
+            <div class="product-main">
+              <div class="product-greeting"><div><small>DIN ARBETSYTA</small><h2>Välkommen till ByggKalk</h2><p>Vad vill du ta tag i idag?</p></div><div class="avatar">BK</div></div>
+              <div class="product-tools"><div class="tool-tile"><span class="tile-icon red">▱</span><b>Materialåtgång</b><small>Räkna material till jobbet</small><em>Öppna verktyg ↗</em></div><div class="tool-tile"><span class="tile-icon">⌗</span><b>Fönster & dörrar</b><small>Dokumentera fasader</small><em>Öppna verktyg ↗</em></div><div class="tool-tile"><span class="tile-icon">⌂</span><b>Projektarkiv</b><small>Samla dina projekt</small><em>Öppna verktyg ↗</em></div></div>
+              <div class="product-summary"><div class="summary-head"><b>Senaste beräkningar</b><span>Visa alla →</span></div><div class="summary-row"><i class="summary-symbol">▤</i><span><b>Altan – baksida</b><small>Trallberäkning · Idag</small></span><strong>Klart</strong></div><div class="summary-row"><i class="summary-symbol">▱</i><span><b>Fasad – gavel norr</b><small>Materialåtgång · Igår</small></span><strong>Klart</strong></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-note"><span class="floating-check">✓</span><span><b>Tydligt underlag</b><small>Samlat och lätt att hitta</small></span></div>
+        <div class="visual-caption">ETT VERKTYG. FLERA BYGGMOMENT.</div>
       </div>
-      <div class="hero-bottom"><span>BYGGKUNSKAP PÅ KUNDENS SIDA.</span><span class="scroll-hint">ENKLARE ARBETSDAG <b>↓</b></span></div>
     </section>
+
+    <section class="value-strip" aria-label="ByggKalks fördelar">
+      <div><span class="value-icon">01</span><span><b>Praktiskt</b><small>För verkliga byggjobb</small></span></div>
+      <div><span class="value-icon">02</span><span><b>Överskådligt</b><small>Tydliga resultat och underlag</small></span></div>
+      <div><span class="value-icon">03</span><span><b>Samlat</b><small>Beräkningar och projekt på ett ställe</small></span></div>
+    </section>
+
+    <section class="intro section-wrap" id="sa-fungerar-det">
+      <div class="section-kicker">01 / TANKEN BAKOM</div>
+      <div class="intro-content">
+        <div><h2>Byggt för jobbet.<br><span>Inte för krånglet.</span></h2></div>
+        <div class="intro-text"><p>Du vet hur det är. Mått ska tas, material ska räknas och uppgifter ska sparas så att inget faller mellan stolarna. Ofta blir det papper, egna mallar och flera olika verktyg.</p><p>ByggKalk samlar praktiska beräkningshjälpmedel i ett lättanvänt digitalt verktyg. Tanken är enkel: mindre tid på att leta och räkna – mer koll på jobbet som ska göras.</p><a class="inline-link" href="#verktyg">Se vad du kan göra med ByggKalk <span>→</span></a></div>
+      </div>
+    </section>
+
+    <section class="tools-section" id="verktyg">
+      <div class="section-wrap">
+        <div class="section-kicker">02 / VERKTYGEN</div>
+        <div class="section-heading"><div><h2>Det du behöver.<br><span>Samlat på ett ställe.</span></h2></div><p>Från första måttet till ett tydligt materialunderlag. Utforska verktygen och se hur ByggKalk kan förenkla olika delar av byggvardagen.</p></div>
+        <div class="tool-grid">
+          <button class="tool-card tool-card-featured" type="button" data-manual="material"><span class="tool-card-top"><span class="tool-card-icon">▱</span><span class="tool-index">01</span></span><strong>Materialåtgång</strong><p>Räkna på skivor, skruv, puts, block, virke och annat byggmaterial. Få ett tydligt underlag innan du beställer.</p><span class="tool-card-link">Läs mer <b>↗</b></span></button>
+          <button class="tool-card" type="button" data-manual="fonster"><span class="tool-card-top"><span class="tool-card-icon">⌗</span><span class="tool-index">02</span></span><strong>Fönster & dörrar</strong><p>Fotografera fasader och markera öppningar direkt på bilderna. Samla mått och dokumentation.</p><span class="tool-card-link">Läs mer <b>↗</b></span></button>
+          <button class="tool-card" type="button" data-manual="reglar"><span class="tool-card-top"><span class="tool-card-icon">⌁</span><span class="tool-index">03</span></span><strong>Reglar, stomme & panel</strong><p>Beräkna virkesåtgång för väggar, gavlar och olika delar av stommen.</p><span class="tool-card-link">Läs mer <b>↗</b></span></button>
+          <button class="tool-card" type="button" data-manual="tak"><span class="tool-card-top"><span class="tool-card-icon">△</span><span class="tool-index">04</span></span><strong>Takberäkning</strong><p>Få hjälp att uppskatta takpannor, läkt och råspont utifrån takets mått.</p><span class="tool-card-link">Läs mer <b>↗</b></span></button>
+          <button class="tool-card" type="button" data-manual="staket"><span class="tool-card-top"><span class="tool-card-icon">Ⅱ</span><span class="tool-index">05</span></span><strong>Staket</strong><p>Räkna brädor, dimensioner och mellanrum – med spill och inköpsförslag.</p><span class="tool-card-link">Läs mer <b>↗</b></span></button>
+          <button class="tool-card" type="button" data-manual="fasad"><span class="tool-card-top"><span class="tool-card-icon">⌂</span><span class="tool-index">06</span></span><strong>Fasad & panel</strong><p>Beräkna panelbrädor och lockläkt för husets fasad.</p><span class="tool-card-link">Läs mer <b>↗</b></span></button>
+          <button class="tool-card" type="button" data-manual="trall"><span class="tool-card-top"><span class="tool-card-icon">▥</span><span class="tool-index">07</span></span><strong>Trall</strong><p>Planera brädor, bjälkar och skruvunderlag till altanen.</p><span class="tool-card-link">Läs mer <b>↗</b></span></button>
+          <button class="tool-card" type="button" data-manual="smyg"><span class="tool-card-top"><span class="tool-card-icon">▤</span><span class="tool-index">08</span></span><strong>Smyg & foder</strong><p>Samla flera fönster och dörrar i en överskådlig materialberäkning.</p><span class="tool-card-link">Läs mer <b>↗</b></span></button>
+          <button class="tool-card" type="button" data-manual="projekt"><span class="tool-card-top"><span class="tool-card-icon">▧</span><span class="tool-index">09</span></span><strong>Projektarkiv</strong><p>Samla projektuppgifter, bilder och dokumentation på ett ställe.</p><span class="tool-card-link">Läs mer <b>↗</b></span></button>
+          <button class="tool-card" type="button" data-manual="sparade"><span class="tool-card-top"><span class="tool-card-icon">▣</span><span class="tool-index">10</span></span><strong>Sparade beräkningar</strong><p>Hitta tillbaka till dina beräkningar och ta med resultaten vidare som PDF.</p><span class="tool-card-link">Läs mer <b>↗</b></span></button>
+        </div>
+        <p class="features-footnote">ByggKalk utvecklas löpande. Funktioner och innehåll kan förändras under utvecklingen.</p>
+      </div>
+    </section>
+
     <dialog class="manual-dialog" id="manual-dialog" aria-labelledby="manual-title">
-      <div class="manual-dialog-head"><span class="eyebrow">BYGGKALK / SNABBMANUAL</span><button class="manual-close" type="button" aria-label="Stäng instruktionen">×</button></div>
+      <div class="manual-dialog-head"><span class="eyebrow">BYGGKALK / VERKTYG</span><button class="manual-close" type="button" aria-label="Stäng beskrivningen">×</button></div>
       <h2 id="manual-title"></h2><div class="manual-content" id="manual-content"></div>
       <div class="manual-dialog-foot"><span>BYGGKUNSKAP PÅ KUNDENS SIDA.</span><button class="manual-close manual-close-text" type="button">Stäng</button></div>
     </dialog>
 
-
-    <section class="intro section-wrap" id="enkelhet">
-      <div class="section-kicker">01 / TANKEN BAKOM</div>
-      <div class="intro-content">
-        <h2>Beräkna rätt.<br><span>Jobba vidare.</span></h2>
-        <div class="intro-text"><p>ByggKalk är en digital beräkningshjälp för byggvardagen. Här kan du räkna på materialåtgång och vanliga byggmoment utan att behöva plocka fram papper, miniräknare och egna mallar.</p><p>Verktygen är framtagna med byggbranschens praktiska behov i fokus – med tydliga inmatningar och lättöverskådliga resultat.</p></div>
-      </div>
-    </section>
-
-    <section class="features section-wrap" id="funktioner">
-      <div class="section-heading"><div><div class="section-kicker">02 / VERKTYGSLÅDAN</div><h2>Beräkningshjälp<br><span>för byggjobbet.</span></h2></div><p>Samla flera användbara beräkningar på ett ställe. Välj byggmoment, fyll i måtten och få ett tydligt underlag att arbeta vidare med.</p></div>
-      <div class="feature-grid">
-        <article class="feature-card feature-large"><div class="feature-number">01</div><div class="feature-icon">01</div><h3>Beräkna materialåtgång</h3><p>Räkna på material för vanliga byggmoment – från skivor och virke till tak, trall, staket och panel.</p><div class="feature-bottom"><span>BERÄKNINGAR</span><b>↗</b></div></article>
-        <article class="feature-card"><div class="feature-number">02</div><div class="feature-icon">02</div><h3>Dokumentera öppningar</h3><p>Fotografera fasader och markera fönster och dörrar med mått som underlag för det fortsatta arbetet.</p><div class="feature-bottom"><span>PROJEKT</span><b>↗</b></div></article>
-        <article class="feature-card"><div class="feature-number">03</div><div class="feature-icon">03</div><h3>Spara dina beräkningar</h3><p>Spara beräkningsunderlag och skapa PDF så att du enkelt kan gå tillbaka till resultatet.</p><div class="feature-bottom"><span>ÖVERBLICK</span><b>↗</b></div></article>
-      </div>
-      <p class="features-footnote">ByggKalk utvecklas löpande. Funktioner och innehåll kan förändras under utvecklingen.</p>
-    </section>
-
-    <section class="manifesto">
-      <div class="manifesto-inner"><p class="eyebrow">VÅR ENKLA IDÉ</p><h2>Enklare beräkningar.<br><span>Bättre beslutsunderlag.</span></h2><p>Utvecklat med byggvardagen i åtanke.</p></div>
+    <section class="manifesto" id="om-byggkalk">
+      <div class="manifesto-inner"><p class="eyebrow"><span class="eyebrow-line"></span> VÅR ENKLA IDÉ</p><h2>Enklare beräkningar.<br><span>Bättre beslutsunderlag.</span></h2><p>Framtaget med förståelse för byggjobbet – och respekt för din tid.</p></div>
     </section>
 
     <section class="contact section-wrap" id="kontakt">
       <div class="section-kicker">03 / HÅLL KONTAKTEN</div>
-      <div class="contact-inner"><div><h2>Beräkna med<br><span>ByggKalk.</span></h2><p>En praktisk beräkningshjälp för dig som arbetar med bygg – med fokus på materialåtgång, mått och tydliga resultat.</p></div><div class="contact-card"><span class="contact-symbol">✉</span><h3>Kontakta ByggKalk</h3><p>Har du frågor eller vill veta mer? Skicka ett meddelande direkt här på sidan.</p><button class="button button-outline" id="open-contact" type="button">Skicka meddelande <span aria-hidden="true">↗</span></button><small>Du når oss även på <a href="mailto:micke@byggkalk.se">micke@byggkalk.se</a></small></div></div>
+      <div class="contact-inner"><div><h2>Nyfiken på<br><span>ByggKalk?</span></h2><p>Vill du veta mer, följa utvecklingen eller berätta vad du saknar i vardagens byggverktyg? Hör gärna av dig.</p></div><div class="contact-card"><span class="contact-symbol">↗</span><h3>Vi hörs.</h3><p>Skicka en rad så återkommer jag så snart jag kan.</p><button class="button button-outline" id="open-contact" type="button">Skicka meddelande <span aria-hidden="true">→</span></button><small>Du når mig även på <a href="mailto:micke@byggkalk.se">micke@byggkalk.se</a></small></div></div>
     </section>
 
     <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-title">
@@ -99,7 +124,6 @@
         <p class="contact-privacy">Uppgifterna används bara för att kunna besvara ditt meddelande.</p>
       </form>
     </dialog>
-
   </main>
   <footer class="site-footer"><a class="brand footer-brand" href="#"><img src="/icon.svg" alt="" class="brand-mark"><span>BYGG<span class="brand-accent">KALK</span></span></a><span>Byggkunskap på kundens sida.</span><span class="copyright">© <span id="year"></span> BYGGKALK</span></footer>
   <script src="/script.js" defer></script>
