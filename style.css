@@ -126,3 +126,17 @@ h1,h2,h3,p{margin-top:0}
  .app-card p{font-size:11px;line-height:1.45}
  .app-card b{font-size:12px}
 }
+
+/* Section-specific quick manual */
+.app-card{font:inherit;text-align:left;color:inherit;cursor:pointer;width:100%}
+.app-card:focus-visible{outline:2px solid #e34a4a;outline-offset:3px}
+.manual-dialog{width:min(560px,calc(100% - 32px));max-height:min(80vh,720px);padding:24px;background:#191a1c;color:#f4f4f5;border:1px solid #383a3e;border-radius:16px;box-shadow:0 24px 80px #000b}
+.manual-dialog::backdrop{background:#000b;backdrop-filter:blur(3px)}
+.manual-dialog-head,.manual-dialog-foot{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.manual-close{border:0;background:#292b2e;color:#f4f4f5;width:38px;height:38px;border-radius:10px;font-size:25px;cursor:pointer}
+.manual-dialog h2{font-size:25px;letter-spacing:-.03em;margin:24px 0 15px}
+.manual-content{font-size:15px;line-height:1.75;color:#c0c2c5;white-space:pre-line}
+.manual-content ol{padding-left:22px}
+.manual-content li{padding-left:4px;margin:0 0 10px}
+.manual-dialog-foot{border-top:1px solid #303236;margin-top:25px;padding-top:16px;font-size:9px;letter-spacing:.1em;color:#888}
+.manual-close-text{width:auto;height:auto;padding:8px 13px;font-size:13px}
