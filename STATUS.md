@@ -15,7 +15,7 @@ Senast avstämd: 2026-12-06
 ## VIKTIGT – två separata webbversioner
 
 ### 1. Produktion: https://byggkalk.se
-<status>SKA LÄMNAS HELT ORÖRD</status>
+**SKA LÄMNAS HELT ORÖRD**
 
 Användaren har bekräftat med en aktuell mobilskärmbild att byggkalk.se visar den godkända tillfälliga helskärmsbilden:
 - realistisk, stökig byggarbetsplats
