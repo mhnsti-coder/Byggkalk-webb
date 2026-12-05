@@ -55,3 +55,76 @@
   .hero h1 { font-size: clamp(54px, 8vw, 72px); }
   .hero-art { min-height: 370px; }
 }
+
+
+/* ByggKalk app identity: match the actual workspace rather than a separate campaign look */
+:root {
+  --bg: #101112;
+  --panel: #191a1c;
+  --panel2: #222427;
+  --text: #f4f4f5;
+  --muted: #999;
+  --red: #d93434;
+  --red2: #a92b2b;
+  --gold: #d93434;
+  --line: #303133;
+  --max: 1200px;
+}
+body { font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background:#101112; }
+.site-header { height:76px; padding-inline:max(4vw,22px); background:#171819f5; border-bottom-color:#2a2b2d; }
+.brand { font-family:Inter,system-ui,sans-serif; font-size:22px; letter-spacing:.12em; }
+.brand-mark { width:38px; height:38px; }
+.desktop-nav { color:#bbb; }
+.nav-cta { border-color:#3a3b3e; border-radius:8px; }
+.nav-cta span, .text-link span, .scroll-hint b, .feature-bottom b { color:#e34a4a; }
+.hero { padding-top:66px; }
+.hero-glow { background:radial-gradient(circle,#d9343410 0%,transparent 68%); }
+.eyebrow,.section-kicker { color:#e34a4a; letter-spacing:.16em; }
+.hero h1 { font-family:Inter,system-ui,sans-serif; font-size:clamp(46px,6vw,72px); letter-spacing:-.055em; line-height:1.04; }
+.headline-outline { -webkit-text-stroke:1px #b8b8b8; }
+.hero-lead { color:#b5b5b5; line-height:1.65; }
+.button { border-radius:8px; }
+.button-primary { background:#d93434; box-shadow:none; }
+.button-primary:hover { background:#ef4141; }
+.text-link { color:#ddd; }
+.hero-note { margin-top:42px; }
+.app-window { background:#191a1c; border:1px solid #383a3d; border-radius:14px; box-shadow:none; transform:none; }
+.window-top { border-bottom-color:#303133; }
+.window-dots i:first-child { background:#d93434; }
+.window-content { min-height:320px; }
+.window-side { border-right-color:#303133; }
+.window-greeting small,.mini-stats small,.panel-heading span { color:#e34a4a; }
+.mini-stats>div,.mini-panel { background:#222427; border-color:#35373a; border-radius:10px; }
+.mini-stats em,.mini-stats>div+div em { background:#d93434; }
+.tool-row i { color:#e34a4a; }
+.floating-tag { background:#222427; border-color:#383a3d; box-shadow:none; border-radius:8px; }
+.tag-top span,.tag-check,.art-cross { color:#e34a4a; }
+.hero-bottom { border-top-color:#303133; }
+.intro,.features { border-top-color:#303133; }
+.intro h2,.section-heading h2,.contact h2,.manifesto h2 { font-family:Inter,system-ui,sans-serif; }
+.intro h2 span,.section-heading h2 span,.contact h2 span { color:#e34a4a; }
+.feature-card,.feature-large { background:#191a1c; border:1px solid #303133; border-radius:12px; }
+.feature-card:hover { border-color:#a83434; }
+.feature-icon { border-color:#783536; color:#e34a4a; border-radius:9px; }
+.feature-bottom { border-top-color:#303133; }
+.manifesto { background:#171819; border-top:1px solid #303133; border-bottom:1px solid #303133; }
+.manifesto:before,.manifesto:after { border-color:#ffffff0b; }
+.manifesto .eyebrow { color:#e34a4a; }
+.manifesto h2 span { color:#e34a4a; }
+.manifesto-inner>p:last-child { color:#bbb; }
+.contact-card { background:#191a1c; border:1px solid #303133; border-radius:12px; }
+.contact-symbol { color:#e34a4a; }
+.button-outline { border-color:#783536; border-radius:8px; }
+.button-outline:hover { background:#382020; }
+.site-footer { border-top-color:#303133; }
+@media(max-width:620px) {
+  .site-header { height:64px; }
+  .brand { font-size:17px; }
+  .brand-mark { width:34px; height:34px; }
+  .hero { padding-top:40px; }
+  .hero h1 { font-size:clamp(43px,11.8vw,56px); line-height:1.02; }
+  .hero-art { min-height:270px; }
+  .app-window { border-radius:12px; }
+  .window-content { min-height:226px; }
+  .intro h2,.section-heading h2,.contact h2 { font-size:40px; }
+}
