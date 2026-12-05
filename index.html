@@ -37,19 +37,25 @@
         <p class="hero-lead">Dina verktyg för byggvardagen. Välj en funktion för att läsa mer.</p>
       </div>
       <div class="app-card-grid">
-        <a class="app-card" href="#funktioner"><span class="app-icon">▱</span><strong>Materialåtgång</strong><p>Skivor, skruv, puts, block och övrigt byggmaterial</p><b>Upptäck →</b></a>
-        <a class="app-card" href="#funktioner"><span class="app-icon">⌗</span><strong>Fönster & dörrar</strong><p>Fotografera fasader och markera öppningar</p><b>Upptäck →</b></a>
-        <a class="app-card" href="#funktioner"><span class="app-icon">⌁</span><strong>Reglar, stomme & panel</strong><p>Reglar, stomme och panel för flera väggar och gavlar</p><b>Upptäck →</b></a>
-        <a class="app-card" href="#funktioner"><span class="app-icon">△</span><strong>Takberäkning</strong><p>Takpannor, läkt och råspont</p><b>Upptäck →</b></a>
-        <a class="app-card" href="#funktioner"><span class="app-icon">Ⅱ</span><strong>Staket</strong><p>Beräkna stående staketbrädor, dimensioner och mellanrum</p><b>Upptäck →</b></a>
-        <a class="app-card" href="#funktioner"><span class="app-icon">⌂</span><strong>Fasad & panel</strong><p>Panelbrädor och lockläkt för husfasaden</p><b>Upptäck →</b></a>
-        <a class="app-card" href="#funktioner"><span class="app-icon">⚒</span><strong>Trall</strong><p>Brädor, bjälkar och skruv</p><b>Upptäck →</b></a>
-        <a class="app-card" href="#funktioner"><span class="app-icon">▤</span><strong>Smyg & foder</strong><p>Beräkna smyg och foder</p><b>Upptäck →</b></a>
-        <a class="app-card" href="#funktioner"><span class="app-icon">▱</span><strong>Projektarkiv</strong><p>Samla projekt, bilder och dokumentation</p><b>Upptäck →</b></a>
-        <a class="app-card" href="#funktioner"><span class="app-icon">▣</span><strong>Sparade beräkningar</strong><p>Spara och hitta dina beräkningar</p><b>Upptäck →</b></a>
+        <button class="app-card" type="button" data-manual="material"><span class="app-icon">▱</span><strong>Materialåtgång</strong><p>Skivor, skruv, puts, block och övrigt byggmaterial</p><b>Visa instruktion →</b></button>
+        <button class="app-card" type="button" data-manual="fonster"><span class="app-icon">⌗</span><strong>Fönster & dörrar</strong><p>Fotografera fasader och markera öppningar</p><b>Visa instruktion →</b></button>
+        <button class="app-card" type="button" data-manual="reglar"><span class="app-icon">⌁</span><strong>Reglar, stomme & panel</strong><p>Reglar, stomme och panel för flera väggar och gavlar</p><b>Visa instruktion →</b></button>
+        <button class="app-card" type="button" data-manual="tak"><span class="app-icon">△</span><strong>Takberäkning</strong><p>Takpannor, läkt och råspont</p><b>Visa instruktion →</b></button>
+        <button class="app-card" type="button" data-manual="staket"><span class="app-icon">Ⅱ</span><strong>Staket</strong><p>Beräkna stående staketbrädor, dimensioner och mellanrum</p><b>Visa instruktion →</b></button>
+        <button class="app-card" type="button" data-manual="fasad"><span class="app-icon">⌂</span><strong>Fasad & panel</strong><p>Panelbrädor och lockläkt för husfasaden</p><b>Visa instruktion →</b></button>
+        <button class="app-card" type="button" data-manual="trall"><span class="app-icon">⚒</span><strong>Trall</strong><p>Brädor, bjälkar och skruv</p><b>Visa instruktion →</b></button>
+        <button class="app-card" type="button" data-manual="smyg"><span class="app-icon">▤</span><strong>Smyg & foder</strong><p>Beräkna smyg och foder</p><b>Visa instruktion →</b></button>
+        <button class="app-card" type="button" data-manual="projekt"><span class="app-icon">▱</span><strong>Projektarkiv</strong><p>Samla projekt, bilder och dokumentation</p><b>Visa instruktion →</b></button>
+        <button class="app-card" type="button" data-manual="sparade"><span class="app-icon">▣</span><strong>Sparade beräkningar</strong><p>Spara och hitta dina beräkningar</p><b>Visa instruktion →</b></button>
       </div>
       <div class="hero-bottom"><span>BYGGKUNSKAP PÅ KUNDENS SIDA.</span><span class="scroll-hint">ENKLARE ARBETSDAG <b>↓</b></span></div>
     </section>
+    <dialog class="manual-dialog" id="manual-dialog" aria-labelledby="manual-title">
+      <div class="manual-dialog-head"><span class="eyebrow">BYGGKALK / SNABBMANUAL</span><button class="manual-close" type="button" aria-label="Stäng instruktionen">×</button></div>
+      <h2 id="manual-title"></h2><div class="manual-content" id="manual-content"></div>
+      <div class="manual-dialog-foot"><span>BYGGKUNSKAP PÅ KUNDENS SIDA.</span><button class="manual-close manual-close-text" type="button">Stäng</button></div>
+    </dialog>
+
 
     <section class="intro section-wrap" id="enkelhet">
       <div class="section-kicker">01 / TANKEN BAKOM</div>
