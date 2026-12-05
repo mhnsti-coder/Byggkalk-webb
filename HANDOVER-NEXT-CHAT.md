@@ -3,41 +3,63 @@
 Den här filen är överlämningen till nästa ChatGPT-chatt. Läs först STATUS.md och därefter denna fil.
 
 ## Projekt
-Vi arbetar med ByggKalks publika webbplats.
-
 - GitHub: mhnsti-coder/Byggkalk-webb
-- Arbetsgren: byggkalk-hemsida-v1
-- Cloudflare Pages: byggkalk-webb
-- Preview: https://byggkalk-webb.pages.dev
-- Tänkt produktionsdomän: https://byggkalk.se
+- Aktiv utvecklingsgren: byggkalk-hemsida-fortsatt-utveckling
+- Cloudflare Pages-projekt: byggkalk-webb
+- Produktion: https://byggkalk.se
+- Preview: öppna den deployment som är märkt **Preview** i Cloudflare → Workers & Pages → byggkalk-webb → Deployments. Använd den deploymentens egen URL.
 
-## Viktig arbetsregel
-Arbeta vidare på byggkalk-hemsida-v1. Ändra inte main, slå inte ihop PR, gör ingen DNS-ändring och ändra inte Cloudflare-produktion utöver uttryckligen godkända steg. Användaren vill ha noggrann verifiering och tydlig skillnad mellan kodad, deployad och manuellt testad funktion.
+## ABSOLUT VIKTIGT – produktion och Preview är två olika saker
 
-## Användarens senaste beslut
-Till dess ByggKalk lanseras på riktigt ska produktionssidan byggkalk.se visa en enda stor helskärmsbild: en realistisk, stökig och smutsig byggarbetsplats med bräder huller om buller, damm och en sliten ByggKalk-skylt mitt i röran. Bilden ska täcka hela hemsidan/viewporten. Bilden som användaren visade och godkände innehåller ByggKalk-loggan samt texten ”ARBETE PÅGÅR – UNDER CONSTRUCTION – Här bygger vi något nytt!”.
-Användaren sa uttryckligen att detta ska gälla tills ni kör igång webbplatsen på allvar.
+### Produktion: byggkalk.se
+Användaren har visat att https://byggkalk.se nu visar den godkända tillfälliga helskärmsbilden med en stökig byggarbetsplats och ByggKalk-skylten:
+”ARBETE PÅGÅR – UNDER CONSTRUCTION – Här bygger vi något nytt!”
 
-## Nuvarande källkod
-Den senast avlästa index.html på arbetsgrenen är en full presentationshemsida, inte en helskärms-hållsida. Den har en CSS-byggillustration i hero. Implementationen av den godkända fotografiska byggarbetsplatsbilden som helsidesbakgrund saknas i den avlästa filen.
-Ordinarie presentationshemsida ska inte kastas bort. Den ska bevaras för framtida lansering, exempelvis bakom separat fil/sektion eller genom tydlig och reversibel växling.
+**Den här sidan är rätt och ska lämnas helt orörd.**
+Ändra inte produktionssidans kod, Cloudflare Production, domänkoppling eller DNS. Rör inte MX, SPF, DKIM eller DMARC. Ändra inte www-domänen. Ingen produktionssättning, merge eller ändring av Production utan uttryckligt godkännande.
 
-## Befintligt innehåll
-Webbplatsen beskriver ByggKalk som ”en kalkylator för material till bygget”. Den har introduktion, steg-för-steg-sektion, tio verktygsbeskrivningar, om-sektion och kontakt.
-Verktygsrutorna öppnar förklarande texter med länken/uppmaningen ”Läs om verktyget”. Tonen är praktisk och beskriver nyttan, inte en teknisk manual. Popupen Fönster & dörrar nämner fasadfoton och att markera varje öppning direkt på bilden.
-Kontaktformulär finns i index.html/script.js och skickar till /api/contact.
+### Preview: presentationshemsidan
+Användaren öppnade Preview-raden i Cloudflare Deployments och visade en skärmbild från mobilen. Den visade den ordinarie ByggKalk-presentationshemsidan med logotyp, huvudbudskapet ”Du kan byggjobbet. Vi hjälper dig att räkna.”, texten ”ByggKalk – en kalkylator för material till bygget.”, knappar och hero-illustration.
 
-## Cloudflare-domän
-Användaren har själv lagt till byggkalk.se via Cloudflare Pages → Custom domains och tryckt Activate domain.
-Senaste skärmbilden efter aktivering visade:
-- meddelande: ”byggkalk.se is being set up. It may take up to 48 hours for DNS records to update and for your site to become viewable by visitors.”
-- status: Initializing.
-Det betyder att aktiveringen är påbörjad, inte att domänen är färdig eller verifierad. Kontrollera statusen igen innan ytterligare DNS-åtgärder. Rör inte e-postrelaterade DNS-poster.
+**Det är den här presentationshemsidan vi ska fortsätta utveckla.** Alla ändringar ska göras på utvecklingsgrenen och kontrolleras i Preview. Den får inte publiceras över byggkalk.se.
 
-## Kontaktformulär – kvar att verifiera
-Cloudflare Pages Function finns i functions/api/contact.js. Den kräver secret RESEND_API_KEY.
-Koden anger avsändare kontakt@byggkalk.se och mottagare micke@byggkalk.se. Det är inte bekräftat att secret finns i Cloudflare eller att kontakt@byggkalk.se är verifierad som avsändare i Resend. Testa inte genom att exponera nyckeln i chatten. Först när secret och avsändare är bekräftade ska ett test skickas och mottagandet verifieras.
+## Arbetsregler
+1. Arbeta endast på grenen byggkalk-hemsida-fortsatt-utveckling.
+2. Ändra inte main eller byggkalk-hemsida-v1.
+3. Ändra inte Cloudflare Production, byggkalk.se eller DNS.
+4. Slå inte ihop PR och gör ingen produktionssättning utan uttryckligt godkännande.
+5. Kontrollera att Cloudflare-raden är märkt **Preview** innan du öppnar eller testar en deployment.
+6. Efter kodändringar: invänta Preview-deployment och testa den via dess egen URL på mobil och desktop.
+7. Dokumentera tydligt vad som är kodat, deployat och faktiskt manuellt testat.
+8. Om branch-/deploymentkopplingen är oklar, kontrollera den innan du ändrar kod eller inställningar.
+
+## Produktens positionering
+ByggKalk ska beskrivas som **en kalkylator för material till bygget**. Enkelhet, praktisk nytta och förståelse för byggvardagen är kärnan. Beskriv inte produkten som ett komplett affärs- eller projektsystem.
+
+## Presentationshemsidans innehåll
+Enligt tidigare kodgranskning finns:
+- Introduktion, steg-för-steg-sektion, verktyg, om ByggKalk och kontakt.
+- Tio verktygsbeskrivningar: Materialåtgång; Fönster & dörrar; Reglar, stomme & panel; Takberäkning; Staket; Fasad & panel; Trall; Smyg & foder; Projektarkiv; Sparade beräkningar.
+- Fönster & dörrar beskriver fotografering av fasader och markering av varje fönster/dörr direkt på bilden.
+- Verktygsrutorna öppnar förklarande texter med uppmaningen ”Läs om verktyget”.
+- Kontaktformulär finns i index.html/script.js och skickar till /api/contact.
+
+## Kontaktformulär – ännu inte verifierat end-to-end
+Cloudflare Pages Function finns i functions/api/contact.js och kräver secret RESEND_API_KEY. Koden använder avsändaren kontakt@byggkalk.se och mottagaren micke@byggkalk.se.
+- Be aldrig användaren klistra in API-nyckeln i chatten.
+- Kontrollera att secret finns i Cloudflare och att avsändaren är godkänd i Resend.
+- Beskriv inte formuläret som fungerande förrän ett riktigt test från Preview har skickats och mejlet har kommit fram.
+
+## Senast verifierat 2026-12-06
+- Cloudflare Workers & Pages visar projektet byggkalk-webb och både Preview- och Production-deployments.
+- Preview-länken öppnades av användaren och visade presentationshemsidan i mobilvy.
+- https://byggkalk.se öppnades av användaren och visade den avsedda helskärmsbilden. Produktionssidan är alltså visuellt korrekt och ska lämnas orörd.
+- Skärmbilderna visar inte hela Preview-URL:en; hämta den vid behov från Preview-raden i Cloudflare.
+- Fullständig funktionstestning, desktoptest och end-to-end-test av kontaktformuläret är inte bekräftade.
+- Branch/commit-kopplingen för respektive Cloudflare deployment behöver kontrolleras innan ytterligare deployantaganden görs.
 
 ## Startinstruktion till nästa chatt
-Börja med att läsa STATUS.md och HANDOVER-NEXT-CHAT.md från GitHub på grenen byggkalk-hemsida-v1. Kontrollera därefter verkligt nuläge mot GitHub och Cloudflare-status som användaren kan visa. Börja inte med att ändra kod direkt.
-Prioriterad uppgift: implementera den godkända helskärms-hållsidan med den befintliga godkända byggarbetsplatsbilden, responsivt på mobil och dator, och bevara ordinarie hemsida för senare lansering.
+1. Läs STATUS.md och denna HANDOVER-NEXT-CHAT.md på grenen byggkalk-hemsida-fortsatt-utveckling.
+2. Gör en avstämning av GitHub branch HEAD och Cloudflare Preview/Production deployment utan att ändra några inställningar.
+3. Bekräfta att byggkalk.se fortfarande visar den godkända hållsidan, men gör inga ändringar där.
+4. Fortsätt därefter endast med presentationshemsidan i Preview på byggkalk-hemsida-fortsatt-utveckling.
