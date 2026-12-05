@@ -4,16 +4,44 @@ Senast avstämd: 2026-12-06
 
 ## Repo och arbetsyta
 - Repository: mhnsti-coder/Byggkalk-webb
-- Arbetsgren: byggkalk-hemsida-v1
+- Aktiv utvecklingsgren: byggkalk-hemsida-fortsatt-utveckling
+- Äldre/annan arbetsgren: byggkalk-hemsida-v1
 - Cloudflare Pages-projekt: byggkalk-webb
-- Förhandsvisning: https://byggkalk-webb.pages.dev
-- Registrerad domän: byggkalk.se
-- Arbetet ska fortsätta på arbetsgrenen. Ändra inte main eller produktionsinställningar utan uttryckligt godkännande.
+- Preview: använd Preview-deploymentens egen URL från Cloudflare → Workers & Pages → byggkalk-webb → Deployments. Den öppnade Preview-versionen visade presentationshemsidan.
+- Produktionsdomän: https://byggkalk.se
+- Projektets pages.dev-domän är kopplad till Cloudflare Pages. Använd den specifika Preview-länken från deploymentlistan när en förhandsvisning ska testas.
+- Fortsätt utvecklingen endast på byggkalk-hemsida-fortsatt-utveckling. Ändra inte main eller byggkalk-hemsida-v1 och gör inga ändringar i Cloudflare Production eller DNS utan uttryckligt godkännande.
+
+## VIKTIGT – två separata webbversioner
+
+### 1. Produktion: https://byggkalk.se
+<status>SKA LÄMNAS HELT ORÖRD</status>
+
+Användaren har bekräftat med en aktuell mobilskärmbild att byggkalk.se visar den godkända tillfälliga helskärmsbilden:
+- realistisk, stökig byggarbetsplats
+- sliten ByggKalk-skylt med logotyp
+- texten ”ARBETE PÅGÅR – UNDER CONSTRUCTION – Här bygger vi något nytt!”
+
+Den här produktionssidan är korrekt och ska ligga kvar exakt som den är tills användaren uttryckligen beslutar om lansering eller ändring.
+
+**Rör inte** produktionssidans kod, Cloudflare Production-deployment, domänkoppling eller DNS. Ändra inte MX, SPF, DKIM eller DMARC. Lägg inte till eller ändra www-domän.
+
+### 2. Utveckling/förhandsvisning: Cloudflare Preview
+Användaren öppnade Preview-raden i Cloudflare Deployments och visade en mobilskärmbild av den ordinarie presentationshemsidan. Följande syntes visuellt:
+- ByggKalk-logotyp och sidhuvud
+- huvudbudskapet ”Du kan byggjobbet. Vi hjälper dig att räkna.”
+- beskrivningen ”ByggKalk – en kalkylator för material till bygget.”
+- introduktionstext och knappar
+- den ordinarie hero-illustrationen
+
+Detta är den version vi ska fortsätta utveckla och testa. Den ska inte ersätta produktionssidan på byggkalk.se.
+
+Använd alltid Preview-deploymentens länk från Cloudflare när den ska kontrolleras. Skilj på Preview och Production i Cloudflare; välj aldrig Production för utveckling.
 
 ## Syfte och positionering
 ByggKalk ska beskrivas som **en kalkylator för material till bygget**. Enkelhet, praktisk nytta och förståelse för byggvardagen är kärnan. Webbplatsen ska inte beskriva produkten som ett komplett affärs- eller projektsystem.
 
-## Vad som finns i koden
+## Vad som finns i presentationshemsidan enligt tidigare kodgranskning
 - Svenskspråkig responsiv presentationshemsida.
 - Startsida med budskapet ”Du kan byggjobbet. Vi hjälper dig att räkna.”
 - Sektioner för introduktion, hur appen fungerar, verktyg, om ByggKalk och kontakt.
@@ -24,36 +52,36 @@ ByggKalk ska beskrivas som **en kalkylator för material till bygget**. Enkelhet
 - Avsändare i funktionen: ByggKalk <kontakt@byggkalk.se>; mottagare: micke@byggkalk.se; svar går till besökarens e-post.
 - Ikon finns i icon.svg.
 
-## Viktig skillnad: kod kontra önskat tillfälligt produktionsläge
-Den senast avlästa index.html innehåller den vanliga presentationshemsidan. Hero-bilden är för närvarande en CSS-illustration (photo-scene/beam-element), inte användarens valda fotografiska byggarbetsplatsbild.
-Den valda bilden visar en smutsig byggarbetsplats med bräder, damm och en sliten ByggKalk-skylt med texten ”ARBETE PÅGÅR / UNDER CONSTRUCTION”. Användaren har uttryckligen bestämt att denna bild tills vidare ska täcka hela webbplatsen på produktionsdomänen, tills ByggKalk lanseras på allvar.
-Detta helskärmsläge är **inte verifierat i den avlästa källkoden**. Implementera det på arbetsgrenen och behåll den ordinarie hemsidan intakt för senare återställning/lansering. Bildfilen måste finnas i repot; hitta inte på en sökväg.
-
-## Cloudflare och domän – status enligt användarens skärmbilder
-- Cloudflare Pages-projektet heter byggkalk-webb.
-- Cloudflare-vyn visade automatiska deployments aktiverade och domänen byggkalk-webb.pages.dev.
-- Produktionsraden visade commit-prefix 635d851 med commitmeddelandet avklippt som ”Add light ByggKalk under cons...”; källgrenen visades avklippt som ”byggkalk-hemsi...”. Detta ska kontrolleras mot GitHub innan slutsats dras om exakt deployad commit.
-- Användaren lade till byggkalk.se under Custom domains och tryckte Activate domain.
-- Senaste skärmbilden visade meddelandet att byggkalk.se håller på att konfigureras och statusen **Initializing**. Cloudflare angav att DNS-uppdatering och tillgänglighet kan ta upp till 48 timmar.
-- Domänen är alltså tillagd men ännu inte bekräftad som Active. Besökarnas åtkomst och SSL är inte verifierade.
-- Användaren har tidigare fungerande e-post på byggkalk.se. Ändra inte befintliga DNS-poster, MX, SPF, DKIM eller DMARC utan uttryckligt godkännande.
-- Lägg inte till/ändra www-domän utan att först stämma av.
-
 ## Kontaktformulär – ej end-to-end-verifierat
-Koden kräver Cloudflare Pages secret med namnet RESEND_API_KEY. Det är inte bekräftat i denna avstämning att secret är konfigurerad för Pages-projektet eller att formuläret har testats efter deployment. Fråga inte efter API-nyckeln i chatten. Användaren ska själv lägga in den i Cloudflare om det saknas.
-Funktionen använder from-adressen kontakt@byggkalk.se. Kontrollera att just denna avsändaradress är godkänd i Resend innan end-to-end-test.
-Formuläret får inte beskrivas som fungerande förrän ett test skickats från den publicerade webbplatsen och mejlet har kommit fram.
+Koden kräver Cloudflare Pages secret med namnet RESEND_API_KEY. Det är inte bekräftat att secret finns i Cloudflare eller att kontakt@byggkalk.se är verifierad som avsändare i Resend.
+- Fråga inte efter API-nyckeln i chatten.
+- Användaren ska själv lägga in secret i Cloudflare om den saknas.
+- Kontrollera avsändarbehörighet i Resend innan test.
+- Formuläret får inte beskrivas som fungerande förrän ett test skickats från den publicerade Preview-versionen och mejlet har kommit fram.
 
-## Verifieringsstatus
-- GitHub-filerna index.html, script.js, style.css, functions/api/contact.js, wrangler.jsonc och icon.svg har lästs på arbetsgrenen.
-- Ingen lokal build, automatiserad testsvit eller fullständig webbläsarverifiering har körts i denna avstämning.
-- Webbadresserna pages.dev och byggkalk.se kunde inte verifieras via extern sidöppning i denna avstämning.
-- Användarens skärmbilder är evidens för Cloudflare-gränssnittets status vid den tidpunkten, inte för att domänen nu är aktiv.
+## Verifieringsstatus per 2026-12-06
+- Cloudflare Workers & Pages visar projektet byggkalk-webb.
+- Cloudflare Deployments visar både en rad märkt Preview och en rad märkt Production.
+- Användaren öppnade Preview-radens länk. Den visade presentationshemsidan i mobilvy. Detta är manuell visuell verifiering av den öppnade Preview-versionen, inte en fullständig funktionstestning.
+- Användaren öppnade https://byggkalk.se. Den visade den godkända helskärmsbilden för ”ARBETE PÅGÅR / UNDER CONSTRUCTION”. Detta är manuell visuell verifiering av produktionssidans aktuella utseende.
+- Produktionssidan är därmed bekräftad som korrekt visuellt och ska inte ändras.
+- Den exakta Preview-URL:en är inte fullt läsbar i skärmbilderna; hämta den från Preview-raden i Cloudflare vid behov.
+- Den exakta kopplingen mellan Cloudflare-deploymentens branch och senaste GitHub-HEAD ska kontrolleras innan kodändringar eller antaganden om deployflödet.
+- Ingen end-to-end-testning av kontaktformuläret är bekräftad.
+- Ingen fullständig desktopkontroll eller automatiserad testsvit är bekräftad.
+
+## Arbetsregler
+1. Arbeta endast på byggkalk-hemsida-fortsatt-utveckling.
+2. Gör ändringar och verifiera dem i Preview.
+3. Lämna byggkalk.se och Cloudflare Production helt orörda.
+4. Ändra inte main, byggkalk-hemsida-v1, DNS eller e-postrelaterade DNS-poster utan uttryckligt godkännande.
+5. Slå inte ihop PR eller gör produktionssättning utan uttryckligt godkännande.
+6. Var tydlig med skillnaden mellan kodad, deployad och manuellt testad funktion.
+7. Om Cloudflare visar flera deploymenttyper, kontrollera noga att vald rad är märkt Preview innan du öppnar eller testar den.
 
 ## Nästa steg
-1. Kontrollera GitHub branch HEAD och Cloudflare Production deployment så att de matchar.
-2. Implementera helskärmsbilden som tillfällig hållsida på arbetsgrenen. Bilden ska täcka hela viewporten på mobil och dator, med lämplig cover/cropping och utan att förlora läsbarheten i skyltens budskap.
-3. Bevara ordinarie hemsida och dess verktygspopups som lanseringsversion, lätt att återställa.
-4. Kontrollera preview efter deployment i mobil- och desktopvy.
-5. Kontrollera byggkalk.se när Custom domain-status är Active; testa HTTPS.
-6. Kontrollera RESEND_API_KEY och avsändarbehörighet i Resend, och testa kontaktformuläret end-to-end.
+1. Kontrollera vilken GitHub-gren och commit som Cloudflare använder för Preview, och vilken som används för Production. Gör inga inställningsändringar.
+2. Fortsätt utvecklingen av presentationshemsidan på byggkalk-hemsida-fortsatt-utveckling.
+3. Efter varje ändring: invänta Preview-deployment och testa via dess Preview-länk på mobil och desktop.
+4. Lämna byggkalk.se exakt som den är.
+5. Separat, när användaren vill: verifiera kontaktformulärets secret, Resend-avsändare och mottagande end-to-end.
