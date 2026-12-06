@@ -29,6 +29,7 @@
 .feature-hotspot{position:absolute;z-index:2;left:4.7%;top:12%;width:44.5%;height:15.5%;border:2px solid transparent;border-radius:13px;background:transparent;cursor:pointer}
 .feature-hotspot:hover,.feature-hotspot:focus-visible{border-color:var(--red);background:#d9343420;outline:none}
 .feature-hotspot-window{left:51%;width:44.5%}
+.feature-hotspot-framing{left:4.7%;top:29.2%;width:44.5%;height:15.5%}
 .feature-detail-images{display:grid;gap:14px;max-height:78vh;overflow:auto}
 .feature-detail-images img{max-height:none;object-fit:contain}
 @media(max-width:760px){.feature-detail-images{max-height:55dvh}.feature-detail-images img{max-height:none}}
@@ -109,6 +110,7 @@
         <img src="/bilder/byggkalk-app-startvy-funktionsoversikt.png" alt="ByggKalks startsida med översikt över appens tio verktyg och funktioner" loading="eager">
         <button class="feature-hotspot" type="button" aria-label="Visa information om Materialåtgång" aria-controls="material-detail" aria-expanded="false"></button>
         <button class="feature-hotspot feature-hotspot-window" type="button" aria-label="Visa information om Fönster och dörrar" aria-controls="windows-detail" aria-expanded="false"></button>
+        <button class="feature-hotspot feature-hotspot-framing" type="button" aria-label="Visa information om Reglar, stomme och panel" aria-controls="framing-detail" aria-expanded="false"></button>
       </div>
       <figcaption class="feature-hint">Tryck på Materialåtgång i bilden för att läsa mer.</figcaption>
     </figure>
@@ -152,6 +154,19 @@
         </article>
         <p class="windows-detail-note">Bilder och mått sparas i projektet. När du är klar kan du skapa en PDF som underlag.</p>
         <button class="feature-detail-close" type="button">Stäng</button>
+      </div>
+    </section>
+    <section class="feature-detail" id="framing-detail" aria-labelledby="framing-detail-title" aria-hidden="true">
+      <div class="feature-detail-card" role="dialog" aria-modal="true">
+        <img src="/IMG_2342.jpeg" alt="Skärmbild av verktyget Reglar, stomme och panel med väggmått, centrumavstånd och val av stomdelar">
+        <div>
+          <span class="feature-number">VERKTYG 03</span>
+          <h3 id="framing-detail-title">Reglar, stomme &amp; panel</h3>
+          <p>Här räknar du material för en vägg eller gavel i taget. Ange väggens längd och höjd samt önskat centrumavstånd mellan reglarna.</p>
+          <p>Välj vilka stomdelar som ska ingå i beräkningen, till exempel syll, hammarband och bärlina. Du kan även ange om det gäller en gavelspets.</p>
+          <p>Lägg till fler väggar eller gavlar i samma beräkning för att samla materialåtgången för hela projektet.</p>
+          <button class="feature-detail-close" type="button">Stäng</button>
+        </div>
       </div>
     </section>
   </section>
