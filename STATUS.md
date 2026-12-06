@@ -96,3 +96,13 @@ Användaren har godkänt sidan ”Om ByggKalk” som klar: enkel, snygg och utan
 - Assistenten gav felaktigt användaren instruktion att leta efter/ev. skapa en ny Resend-nyckel innan denna kontroll. Gör inte om det. Be inte användaren skapa eller rotera nyckel och skicka inte användaren till Resend igen i onödan.
 - Nästa tekniska kontroll: i Cloudflare Pages-projektet `byggkalk-webb`, Settings > Variables and Secrets, kontrollera om `RESEND_API_KEY` finns under Preview och/eller Production. Ändra inget befintligt värde. Om den redan finns i Production men saknas i Preview, förklara skillnaden och be om uttryckligt godkännande innan eventuell kopiering/konfiguration. Om den saknas helt, först ta reda på var den fungerande tidigare Resend-integrationen har sin nyckel innan användaren ombeds agera.
 - Ingen DNS, Resend-domän, API-nyckel eller production setting har ändrats under denna felsökning.
+
+## Kontaktformulär – separat databasinkorg (6 dec 2026)
+- Användaren godkände alternativet att spara kontaktmeddelanden i en separat inkorg i databasen i stället för att skicka mejl via Resend.
+- Ny, fristående tabell: `public.website_contact_messages` i Supabase-projektet `More-maskiner` (`gjjtavsxpznxcuzfoqfq`). Tabellen innehåller namn, e-post, ämne, meddelande, status och tidsstämpel.
+- RLS är aktiverat. `anon` och `authenticated` har inga tabellrättigheter; endast `service_role` har åtkomst. Inga befintliga app-tabeller eller data ändrades.
+- Ny Edge Function: `website-contact-inbox`, aktiv version 1, `verify_jwt=false`. Funktionen validerar fälten, använder Supabases automatiskt tillgängliga servernyckel och sparar meddelanden. Tillåtna webborigins är byggkalk.se, www.byggkalk.se och den stabila arbetsgrenens Cloudflare-preview.
+- Cloudflare Pages Function `functions/api/contact.js` är ändrad till en server-till-server-proxy till Edge Function. Ingen Resend-nyckel krävs längre för formulärets lagring.
+- GitHub-commit för proxyändringen: `b36da4254b24b4bc9ffcfc39fdd6a6c18fe1b9cd`. Kontrollera Cloudflare-deployment/check-run innan du säger att den är deployad.
+- Viktigt: formulärets databasflöde är ännu inte end-to-end-testat från den publika previewn. Markera inte som helt verifierat förrän ett testmeddelande har skickats och lästs tillbaka. Meddelanden kan hämtas via Supabase SQL/connector; bygg ingen publik läsväg eller adminvy utan separat godkännande.
+- Produktionens webbplatskod/domän och DNS har inte ändrats. Databasschemat har fått en enda additiv tabell och en ny separat Edge Function.
