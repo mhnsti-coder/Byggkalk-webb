@@ -124,3 +124,13 @@ Användaren har godkänt sidan ”Om ByggKalk” som klar: enkel, snygg och utan
 ### Korrigering av kontaktfunktionens slutliga kod
 - Efter kodgranskning korrigerades regex-validering och radbrytningar i e-posttexten. Senaste kodcommit är `66d6d780ec3c332fbf05573cc35f86de6c0d12ac`; denna ersätter tidigare angiven `5824cb18...` som senaste funktionskod.
 - E-post till `mhnsti@gmail.com` är avsedd primär leverans. Resend-secret `RESEND_API_KEY` och faktisk e-postleverans är fortfarande inte verifierade. Invanta Cloudflare-check och kontrollera Preview-secret innan användartest.
+
+
+## Senaste åtgärd – Resend-nyckel och ny Preview-deployment (6 dec 2026)
+- Användaren har skapat en ny Resend API-nyckel med namnet `ByggKalk Website`, behörigheten `Sending access` och domänbegränsningen `byggkalk.se`.
+- Användaren har lagt in nyckeln i Cloudflare Pages-projektet `byggkalk-webb` som Secret med namnet `RESEND_API_KEY` och sparat den. Själva nyckelvärdet får aldrig skrivas i Git, dokumentation eller chatt.
+- Cloudflare meddelar att ändringen träder i kraft vid nästa deployment. En ny commit på arbetsgrenen ska därför trigga en ny branch-preview deployment.
+- Viktigt: exakt miljöomfattning (Preview kontra Production) för den sparade variabeln är ännu inte oberoende verifierad. Kontrollera deploymentens environment och funktionens faktiska åtkomst till secret innan e-postflödet bedöms fungera. Ändra inte Production-inställningar.
+- Senaste kodversion för e-postfunktionen är commit `66d6d780ec3c332fbf05573cc35f86de6c0d12ac`; den skickar till `mhnsti@gmail.com` från `kontakt@byggkalk.se` och gör därefter en sekundär databasbackup.
+- Nästa steg: trigga deployment enbart från `byggkalk-aterstallning-varm`, kontrollera Cloudflare-check-run och testa därefter `/api/contact` på branch-preview. Bekräfta faktisk leverans i Resend och mottagarens inkorg innan formuläret markeras som fungerande.
+- Användaren har uttryckligen begränsat arbetet till hemsidan. Rör inte appens kod eller Supabase-appens tabeller, funktioner, Auth, behörigheter eller data. Produktion, `main`, DNS och e-postposter ska lämnas orörda.
