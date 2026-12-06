@@ -8,7 +8,7 @@ Senast avstämd: 2026-12-06
 - Cloudflare Pages: `byggkalk-webb`
 - Stabil branch preview: https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev
 - Produktion: https://byggkalk.se (orörd)
-- Senaste kodcommit: `2ffa0db441feeed2d927097a86d4c7f5a03a9b69`
+- Senaste startsidescommit: `5c9713bbac419c4389680125f1373d811f1a90fa`
 - Cloudflare-check för senaste committen var fortfarande `in_progress` vid avstämningen. Kontrollera innan du säger att den är deployad.
 - `main`, DNS och produktionsinställningar är orörda.
 
@@ -19,8 +19,9 @@ Startsidan ska vara en ren entré/förstasida där besökaren sedan klickar sig 
 ## Ny startsida kodad
 I senaste versionen:
 - En kompakt, centrerad logotypyta med den befintliga ByggKalk-symbolen, ordmärket BYGGKALK och den grafiska ramen.
-- Kort slogan: ”Byggkunskap på kundens sida.”
-- En kort rad som förklarar att det är digitala verktyg för byggbranschen.
+- Huvudbudskap: ”Räkna rätt. Beställ rätt.”
+- Förklarande rad: beräkna materialåtgång, skapa materiallistor och ta fram tydliga PDF-underlag till bygghandeln.
+- Logotypens grafiska rad ändrad från ”RÄKNA / PLANERA / BYGG” till ”RÄKNA / SAMMANSTÄLL”.
 - Tydliga menyval: Om ByggKalk, Så fungerar det, Utforska funktionerna, Kontakt.
 - Ingen lång introduktion, inga långa informationssektioner och ingen scrollbaserad landningssida.
 - Svart bas med röda och guldfärgade detaljer.
@@ -34,3 +35,6 @@ Viktigt: de fyra menylänkarna pekar för närvarande på separata HTML-sökväg
 - Skilj på kodad, deployad och manuellt testad.
 - Uppdatera STATUS och HANDOVER efter varje arbetspass.
 - Nästa chatt ska läsa dessa dokument och kontrollera aktuell branch head samt Cloudflare deployment.
+
+## Positionering som ska styra allt innehåll
+ByggKalk är en materialkalkylator och ett hjälpmedel för byggvardagen – inte ett planeringsverktyg. Kärnnyttan är att räkna materialåtgång, förenkla vardagen, ta fram materiallistor och skapa kompletta beställningsunderlag till bygghandeln. Exempel på särskiljande funktion: PDF för fönster-/dörrbeställning med husets fasadbild, markerade öppningar samt mått och sammanställande lista. Verifiera detaljer mot appen innan fördjupningssidor publiceras.
