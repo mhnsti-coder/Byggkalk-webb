@@ -341,3 +341,12 @@ Fyra funktioner är inlagda:
 - Funktionell commit `151303b298d24afcd1196ce07beff560137ca808`; `funktioner.html` blob `b02f9cb556a9386195659fd925a5bec932f3af93`.
 - GitHub verifierat. Cloudflare Preview för denna commit ej verifierad. STATUS.md uppdaterad efter kodcommitten.
 - Fortsätt enligt överenskommelsen: en funktion i taget, endast hemsidan och rätt arbetsgren, använd endast originalbilder som användaren laddat upp till GitHub.
+
+
+## Senaste tillägg – Funktion 08 Smyg & foder (6 december 2026)
+- Funktion 08 **Smyg & foder** är tillagd i `funktioner.html` med hotspot `trim-detail` och modal.
+- Originalbild `/IMG_2350.jpeg` verifierad i repo-roten, blob `8fd8d2f104fa16eab83dfb75fe3277618739da48`.
+- Texten beskriver val av typ, bredd, höjd, antal och foderbredd; upp till 25 rader; påslag per ifylld rad; inköpsförslagets tillägg per fönster/dörr; PDF och utskrift.
+- Kodcommit `a190852a14b05e519fbe9eadb7c38d6c74f7bef8`; `funktioner.html` blob `2393a89260820b693b077f8119bf0f72d8533ccb`.
+- GitHub verifierat. Cloudflare Preview för denna commit ej verifierad. STATUS.md uppdaterad efter kodcommitten.
+- Fortsätt en funktion i taget med användarens originalbilder på aktuell arbetsgren. Endast hemsidan; rör inte app, Supabase, main eller produktion.
