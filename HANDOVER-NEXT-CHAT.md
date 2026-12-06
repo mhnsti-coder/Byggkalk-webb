@@ -135,3 +135,28 @@ Rör inte produktion, DNS eller e-postposter utan uttryckligt godkännande. Skil
 - Efter deployment: kontrollera Cloudflare check-run för branch head, kontrollera att kontaktsidan och `/api/contact` svarar, och genomför ett enda kontrollerat formulärtest. Bekräfta faktisk leverans i Resend och till `mhnsti@gmail.com`. Ett lyckat bygg/deploy räcker inte som bevis för e-postleverans.
 - Arbeta endast med webbplatsen på `byggkalk-aterstallning-varm`. Rör inte appen eller Supabase-appens tabeller, Edge Functions, Auth, behörigheter eller data. Ändra inte `main`, produktion, DNS eller e-postposter.
 - Uppdatera både `STATUS.md` och denna fil efter verifieringen.
+
+## Senaste överlämning – kontaktformulärets runtime-secret (6 dec 2026)
+Börja nästa arbetspass här. Läs även senaste avsnittet i `STATUS.md`.
+
+### Verifierat nuläge
+- Branch: `byggkalk-aterstallning-varm`. Senaste dokumentationscommit efter denna avstämning: `ab6f871976ed205befe58ddf2869593baeb57205` (uppdaterade STATUS.md). Senaste funktionella Preview-deployment är fortfarande commit `aec34f9`, deployment-ID `38731729-aa57-4271-93de-40687994c19d`, status success.
+- Preview-alias: https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev
+- Deploymentens Functions-flik bekräftar GET och POST på `/api/contact`, båda routade till `functions/api/contact.js`.
+- GET-test på Preview returnerade `configured: false`, `resendBindingNames: []`, branch `byggkalk-aterstallning-varm`. Runtime-funktionen får alltså inte `RESEND_API_KEY` i den testade instansen.
+- Användarens Settings-skärmbild visar `Variables and secrets` med Type `Secret`, Name `RESEND_API_KEY`, värdet krypterat. Skärmbilden bevisar inte secretens Preview/Production-scope.
+- Ingen nyckel har skapats, roterats, raderats eller ändrats i detta arbetspass.
+
+### Viktiga korrigeringar – upprepa inte tidigare felsteg
+- Be inte användaren skapa en ny Resend-nyckel eller gå igenom samma Cloudflare-menyer igen utan ett nytt, konkret skäl.
+- Påstå inte att Secret-raden under Settings automatiskt är en build-only variable. Den är uttryckligen av typen `Secret`; Pages Functions ska läsa runtime secrets från `env`.
+- Lägg inte till någon Resend resource binding under Bindings. Resend API-nyckeln är en secret, inte en Cloudflare resource binding.
+- Vi vet ännu inte varför den synliga secret-raden inte kommer in i Preview runtime. Fastställ miljöomfattning/runtime injection innan någon ändring. Om UI:t inte exponerar scope, undersök med Cloudflare dokumentation/loggar eller stöd i stället för att gissa.
+- Be aldrig om själva API-nyckelvärdet och skriv det aldrig i Git eller chatt.
+
+### Nästa steg
+1. Kontrollera aktuell branch head och senaste Cloudflare Preview-deployment; dokumentationscommitten kan ha triggat en ny deployment efter `aec34f9`.
+2. Fortsätt riktad felsökning av varför `RESEND_API_KEY` saknas i Preview runtime trots att projektinställningarna visar en Secret med exakt det namnet.
+3. När GET-kontrollen returnerar `configured: true`, skicka ett enda kontrollerat formulärtest och verifiera faktisk leverans till `mhnsti@gmail.com` från `kontakt@byggkalk.se`. E-postleverans är fortfarande INTE verifierad.
+4. Håll dig till webbplatsen och arbetsgrenen `byggkalk-aterstallning-varm`. Rör inte `main`, Production, domän/DNS/e-postposter eller appens/Supabases befintliga funktioner och data.
+5. Uppdatera både `STATUS.md` och denna fil efter nästa arbetspass.
