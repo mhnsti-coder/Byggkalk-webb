@@ -360,3 +360,44 @@ Fyra funktioner är inlagda:
 - HTML-commit `5cab94ee7b17e9c2ce2f572db2fb67d9f468f24e`; `funktioner.html` blob `e79d61d36d96260424b5d2b10ff86f4bb1ca6019`. GitHub verifierat för båda panelerna, bilderna och hotspots.
 - STATUS.md uppdaterad efter HTML-commiten. Cloudflare Preview för denna commit ej verifierad.
 - Därmed är tio funktioner inlagda på Funktioner-sidan. Fortsätt endast med ytterligare ändringar efter användarens instruktion; en funktion i taget. Endast hemsidan och aktuell branch, aldrig app/Supabase/main/produktion.
+
+
+---
+
+## NY ÖVERLÄMNING – Så fungerar det med videosekvens (6 december 2026, kväll)
+
+### Användarens beslut
+- Startsidan har redan en box Så fungerar det. När besökaren trycker på boxen ska en egen undersida öppnas.
+- Undersidan ska ha samma visuella stil som ByggKalks övriga sidor.
+- Videon ska visas på sidan, men besökaren startar den själv. Ingen autoplay och ingen loop.
+
+### Genomfört på GitHub
+- Repo: mhnsti-coder/Byggkalk-webb
+- Arbetsgren: byggkalk-aterstallning-varm
+- Startsidan index.html hade redan länken /sa-fungerar-det.html; den lämnades orörd.
+- Video i repo-roten: ByggKalk_Fonster_Dorrar_stillbildssekvens_v9.mp4, blob beae353f880db8c70dcb289fb9efb42f385d09c1, 17 749 085 byte.
+- Ny sida: sa-fungerar-det.html, blob bd5d27a388831dfaf340a0699c7d54fa8d17df37.
+- CSS tillagd sist i style.css, blob ead3e7270f73e3a2f09b4900763939e453a6a889.
+- Kodcommits: video uppladdad cf3b7e350dd4e99e5fcbcc5a5f4ee697d982d9ba; sida skapad 88da94a3dc6a8a0b9fbf3d017f3de8aefe1e09bb; CSS f9d76b45adf36c578bae2fcf38b880f122cf2c85.
+- Branch HEAD före dokumentationsuppdateringen: f9d76b45adf36c578bae2fcf38b880f122cf2c85. Kontrollera aktuell HEAD efter dokumentationscommits.
+
+### Implementering
+- Sidan återanvänder gemensam header, meny, footer och ByggKalks svarta/röda/guldiga profil.
+- HTML5-video med controls, playsinline och preload=metadata.
+- Videokälla: /ByggKalk_Fonster_Dorrar_stillbildssekvens_v9.mp4.
+- Ingen autoplay, ingen loop.
+- Startsidan ändrades inte eftersom boxens länk redan pekade på rätt filnamn.
+
+### Nästa steg – obligatoriskt
+1. Kontrollera aktuell branch HEAD.
+2. Kontrollera Cloudflare Pages Preview för samma HEAD och invänta status success.
+3. Öppna den stabila previewadressen: https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev/sa-fungerar-det.html.
+4. Testa videon på mobil: den ska visas med play-kontroll, starta först efter besökarens tryck och spela upp korrekt från början till slut. Kontrollera även desktop om möjligt.
+5. Be användaren granska sidan och ge feedback innan fler ändringar görs.
+6. Uppdatera STATUS och HANDOVER med faktisk deployment och teststatus. Beskriv inte videon som live eller fungerande förrän den är verifierad i Preview.
+
+### Skyddsräcken
+- Endast hemsidan och byggkalk-aterstallning-varm.
+- Rör inte appen, appkod, Supabase, tabeller, Edge Functions, Auth eller data.
+- Ändra inte main, produktion/byggkalk.se, DNS, MX/SPF/DKIM/DMARC eller Cloudflare production settings.
+- Behåll startsidans godkända utseende. Gör inga andra sidändringar utan uttrycklig instruktion.
