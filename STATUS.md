@@ -5,9 +5,10 @@ Senast avstämd: 2026-12-06
 ## Verifierat nuläge
 - Repo: `mhnsti-coder/Byggkalk-webb`
 - Arbetsgren: `byggkalk-aterstallning-varm`
-- Senaste branch head vid avstämning: `6ac46b28f7a7979ba0508ec282bcebce214ed859`
+- Senaste verifierade startsides-/innehållscommit: `538f2e5c8c5447e72483af5c185dbb21fbd40514`
 - Cloudflare Pages-projekt: `byggkalk-webb`
 - Senaste verifierade Cloudflare-deployment för startsidans kod: check `146010206084`, completed / success.
+- Status- och överlämningsfilerna uppdaterades därefter i separata dokumentationscommits; kontrollera aktuell branch head i GitHub vid nästa arbetspass.
 - Deployment-preview: https://79fa6fcb.byggkalk-webb.pages.dev
 - Stabil branch preview: https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev
 - Produktion `https://byggkalk.se` är orörd. `main`, DNS och produktionsinställningar är orörda.
