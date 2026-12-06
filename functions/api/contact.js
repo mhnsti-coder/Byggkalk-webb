@@ -85,7 +85,7 @@ export async function onRequestPost({ request, env }) {
     return json({ error: "Meddelandet kunde inte skickas via e-post. Försök igen senare." }, 502);
   }
 
-  // Keep the private database copy as a secondary record.
+  // Keep the private database copy as a secondary record; email delivery is primary.
   try {
     await fetch("https://gjjtavsxpznxcuzfoqfq.supabase.co/functions/v1/website-contact-inbox", {
       method: "POST",
