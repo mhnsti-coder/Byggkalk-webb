@@ -326,3 +326,11 @@ Fortsätt med nästa funktion när användaren har laddat upp dess bild(er) till
 - Beskrivningen tar upp val av tralldimension, långsida/kortsida eller valfri area, trallbrädor kant i kant utan mellanrum, automatiskt centrumavstånd för bjälkar och skruvåtgång från vald dimension samt fem separata längdalternativ för brädorna.
 - Ändringen är committad i `151303b298d24afcd1196ce07beff560137ca808`; `funktioner.html` blob `b02f9cb556a9386195659fd925a5bec932f3af93`.
 - GitHub verifierat för panel, hotspot, bildväg och beskrivning. Cloudflare Preview för denna commit är inte verifierad.
+
+
+## Funktion 08 – Smyg & foder (6 december 2026)
+- Användarens originalbild `IMG_2350.jpeg` verifierad i repo-roten på aktuell arbetsgren, blob `8fd8d2f104fa16eab83dfb75fe3277618739da48`.
+- `funktioner.html` har fått hotspot `trim-detail` och modal för **Smyg & foder** med originalbilden `/IMG_2350.jpeg`.
+- Beskrivningen tar upp val av typ, bredd, höjd, antal och foderbredd; upp till 25 olika rader; påslag per ifylld rad; inköpsförslagets tillägg per fönster/dörr; PDF och utskrift.
+- Kodcommit `a190852a14b05e519fbe9eadb7c38d6c74f7bef8`; `funktioner.html` blob `2393a89260820b693b077f8119bf0f72d8533ccb`.
+- GitHub verifierat för modal, hotspot, bildväg och text. Cloudflare Preview för denna commit ej verifierad.
