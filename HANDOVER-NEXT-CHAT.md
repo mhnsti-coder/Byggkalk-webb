@@ -263,3 +263,53 @@ Kontaktformuläret är borttaget i webbplatskoden och ersatt med en klickbar e-p
 - E-postleverans till `mhnsti@gmail.com` har aldrig verifierats end-to-end från den nya webbplatsfunktionen.
 - Lämna samtliga tidigare app/Supabase-resurser orörda. Ingen mer Resend- eller Supabase-ändring har godkänts genom detta dokumentationsarbete.
 
+
+
+---
+
+# NY AKTUELL ÖVERLÄMNING – Funktioner på hemsidan (6 december 2026, kväll)
+
+**Läs detta avsnitt först.** Det ersätter äldre instruktioner om att undersidorna eller Funktioner-sidan ännu inte finns. Äldre historik längre upp bevaras som historik.
+
+## Exakt uppdrag och skyddsräcken
+- Arbeta endast med ByggKalks HEMSIDA i repo `mhnsti-coder/Byggkalk-webb` på branch `byggkalk-aterstallning-varm`.
+- Preview: `https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev/`.
+- Appen är färdig. Rör inte appen, appkod, Supabase, tabeller, Edge Functions, Auth eller data.
+- Rör inte `main`, produktion/`byggkalk.se`, DNS, MX/SPF/DKIM/DMARC eller Cloudflare production settings. Ingen production deploy eller merge.
+- Användaren laddar själv upp originalskärmbilder direkt till GitHub. Assistenten ska kontrollera filnamn och att bilden finns i aktuell arbetsgren innan HTML ändras.
+- Använd bara användarens egna originalbilder. Inga genererade, stock- eller ersättningsbilder.
+
+## Aktuell status för Funktioner-sidan
+Fil: `funktioner.html`. Startsidan och andra sidor ska inte ändras om användaren inte uttryckligen ber om det.
+
+Översiktsbilden `/bilder/byggkalk-app-startvy-funktionsoversikt.png` innehåller transparenta klickbara hotspots. Klick öppnar en stor responsiv modal. Modalen kan stängas med Stäng-knapp, klick utanför eller Escape; fokus återgår till hotspotten och bakgrundens scroll låses medan den är öppen.
+
+Fyra funktioner är inlagda:
+1. **Materialåtgång** – originalbild `/IMG_2333.jpeg`. Beskrivning av materialgrupp/dimension, yta, spill, längd per bräda/reg el, Visa resultat, spara/PDF/utskrift.
+2. **Fönster & dörrar** – bilder `/IMG_2339.jpeg` och `/IMG_2340.jpeg`. Viktig ordning: först välj/skapa projekt; efter att projektet skapats går man till nästa vy, fotograferar fasader eller väljer bilder, markerar fönster/dörrar och anger modulmått. Bilderna visas bredvid varandra på desktop med respektive stegtext direkt under bilden; på mobil staplas de. Användaren tyckte denna layout blev bättre – återanvänd den som mall vid behov.
+3. **Reglar, stomme & panel** – originalbild `/IMG_2342.jpeg`. Beskriv vägg/gavel-för-vägg/gavel, längd, höjd, centrumavstånd, val av stomdelar som syll/hammarband/bärlina, gavelspets och att flera väggar/gavlar kan läggas till i samma beräkning.
+4. **Takberäkning** – originalbild `/IMG_2343.jpeg`. Beskriv takpannor, nock, läkt och råspont; val av takpannetyp och underlag; nocklängd och takfot till nock; längder för ströläkt, bärläkt, lös råspont och råspontlucka; Visa resultat.
+
+## Senaste kod- och dokumentationsläge
+- Senaste funktionella webbplatscommit: `5c52b7c18d37a295a489e46cebd596206b3c6247` – `Lägg till Takberäkning i funktionsöversikten`.
+- Senaste `funktioner.html` blob efter den committen: `d40f8ec515e28ce730455ebbfd5490181826ff47`.
+- `IMG_2342.jpeg` finns i repo-roten, blob `3ffa6a667d5e444faf6d0a1039885077f0d59112`.
+- `IMG_2343.jpeg` finns i repo-roten, blob `e893f09fd3d570ebf905876c310023336688bddf`.
+- `STATUS.md` har därefter uppdaterats i dokumentationscommit `1c1bea66659b1095c8eb8d92ff00d28299f12d99`.
+- Denna HANDOVER-fil uppdateras nu. Kontrollera branch HEAD efter denna commit och uppdatera uppgifterna om nödvändigt.
+- GitHub har verifierats för HTML och bildvägar. Cloudflare Preview för senaste kodcommit `5c52b7c...` har INTE verifierats. Skilj alltid på kod committad, deployment klar och visuell kontroll.
+
+## Fortsättningsflöde – en funktion i taget
+1. Vänta på att användaren laddar upp nästa originalbild(er) till GitHub och säger att vi ska fortsätta.
+2. Kontrollera aktuell branch HEAD och att bildfilen finns i trädet på `byggkalk-aterstallning-varm`. Notera exakt namn och SHA.
+3. Läs senaste `funktioner.html` och dess SHA innan ändring. Lägg endast till den nya funktionens hotspot och modal i denna fil.
+4. Följ samma visuella/modal-mönster som de fyra befintliga. Om funktionen har flera bilder: bilder sida vid sida med egen text direkt under respektive bild på desktop; stapla responsivt på mobil.
+5. Beskriv bara funktioner som framgår av användarens bild och beskrivning. Hitta inte på funktionalitet.
+6. Verifiera uppdaterad fil i GitHub och branch HEAD. Rapportera ärligt att Cloudflare-preview inte är verifierad om du inte faktiskt kontrollerat deploymenten.
+7. Uppdatera både `STATUS.md` och `HANDOVER-NEXT-CHAT.md` efter arbetspasset.
+
+## Viktigt om kommunikation
+- Användaren vill inte behöva upprepa beslut, filnamn eller scope. Läs överlämningen först.
+- Var konkret och gör arbetet noggrant. Inga sidospår till appen.
+- Gör inte större omdesign av redan godkänd layout utan att användaren ber om det.
+- Nästa naturliga arbete är nästa funktion efter Takberäkning, när användarens nästa originalbild finns i GitHub.
