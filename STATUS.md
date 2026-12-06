@@ -99,6 +99,12 @@ Koden kräver Cloudflare Pages secret med namnet RESEND_API_KEY. Det är inte be
 - Detta är en kodmässig robusthetsåtgärd. Cloudflare Preview har ännu inte bekräftats byggd för committen och den renderade sidan är inte manuellt godkänd.
 - Nästa tekniska grind: kontrollera Cloudflare Pages → byggkalk-webb → Deployments och verifiera att Preview visar commit 826297e. Hämta den exakta deployment-URL:en därifrån. Gissa inte URL.
 
+## Senaste Cloudflare Preview-URL avläst från användarens Cloudflare-export 2026-12-06
+- Preview-raden med commit 16dcdfb visar exakt URL: https://b140d77a.byggkalk-webb.pages.dev/
+- Detta är den deployment som innehåller den atomära inline-CSS-ändringen. Den tidigare URL https://ef2ca18f.byggkalk-webb.pages.dev/ hör till den äldre commit 1de50e8 och ska inte användas för den senaste versionen.
+- Production pekar fortsatt på commit 4983380 och domänerna byggkalk.se samt byggkalk-webb.pages.dev. Rör inte production.
+- URL:en har lästs ur PDF:ens klickbara länkannotationer; extern rendering kunde inte öppnas i webbläsarverktyget, så visuell QA av den nya deploymenten är fortfarande ej bekräftad.
+
 ## Verifieringsstatus per 2026-12-06
 - Cloudflare Workers & Pages visar projektet byggkalk-webb.
 - Cloudflare Deployments visar både en rad märkt Preview och en rad märkt Production.
