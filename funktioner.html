@@ -23,7 +23,8 @@
 .feature-overview{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(280px,.92fr);gap:42px;align-items:center;padding:30px;border:1px solid #3b3b38;background:linear-gradient(145deg,#1d1f22,#141619);position:relative}
 .feature-overview:before{content:"";position:absolute;left:0;top:0;width:48px;height:2px;background:var(--red)}
 .feature-screenshot{margin:0;padding:12px;background:#0d0e10;border:1px solid #45413a;box-shadow:0 20px 55px #0006}
-.feature-screenshot img{display:block;width:100%;height:auto}
+.feature-screenshot-window{position:relative;aspect-ratio:0.52;overflow:hidden;background:#101113}
+.feature-screenshot-window img{position:absolute;top:-11.6%;left:0;display:block;width:100%;height:auto}
 .feature-copy .feature-number{color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.2em}
 .feature-copy h2{font-family:Manrope,sans-serif;font-size:clamp(27px,3vw,38px);line-height:1.12;letter-spacing:-.05em;margin:18px 0 17px}
 .feature-copy p{color:#a9acab;font-size:13px;line-height:1.9;margin:0 0 13px}
@@ -60,7 +61,7 @@
   </section>
   <section class="feature-overview" aria-labelledby="overview-title">
     <figure class="feature-screenshot">
-      <img src="/bilder/byggkalk-app-startvy-funktionsoversikt.png" alt="ByggKalks startsida med översikt över appens tio verktyg och funktioner" loading="eager">
+      <div class="feature-screenshot-window"><img src="/bilder/byggkalk-app-startvy-funktionsoversikt.png" alt="ByggKalks startsida med översikt över appens tio verktyg och funktioner" loading="eager"></div>
     </figure>
     <div class="feature-copy">
       <span class="feature-number">01 / ÖVERSIKT</span>
