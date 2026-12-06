@@ -2,66 +2,61 @@
 
 Senast avstämd: 2026-12-06
 
-## Aktuellt repo- och deployläge
-- Repository: mhnsti-coder/Byggkalk-webb
+## Verifierat nuläge i GitHub och Cloudflare
+- Repository: `mhnsti-coder/Byggkalk-webb`
 - Aktiv arbetsgren: `byggkalk-aterstallning-varm`
-- Arbetsgrenens bas/aktuella webbversion: commit `4e3b2fcde5eef7332340d1ad30614baf92ff3d26`
+- Senaste kodändring före denna dokumentationsavstämning: `8331909e15052a8e7d0988872ce11d06e5cbaeff` – `Replace abstract hero artwork with ByggKalk logo`
 - Cloudflare Pages-projekt: `byggkalk-webb`
-- Cloudflare deployment: lyckad (check run 145891886346, conclusion: success)
-- Preview: https://2ca23abd.byggkalk-webb.pages.dev
-- Grenens preview: https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev
-- Produktionsdomän: https://byggkalk.se – inte ändrad i detta arbete.
-- Produktionsgrenen `main` är inte ändrad. Inga DNS- eller produktionsändringar har gjorts.
+- Cloudflare-check för kodcommitten: ID `145894361857`, status `completed`, conclusion `success`
+- Hashad deployment-preview: https://95e71523.byggkalk-webb.pages.dev
+- Stabil branch preview (använd denna för löpande granskning): https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev
+- Produktionsdomän: https://byggkalk.se – inte ändrad.
+- `main` är inte ändrad i detta arbete. Inga DNS- eller produktionsinställningar har ändrats.
 
-## Beslutad arbetsriktning
-Den varma, ljusa presentationssidan från commit `4e3b2fc` är den version vi ska fortsätta från. Användaren har granskat previewn på mobil och bedömer att den är ”hyfsad” och att vi nu är nära en bra sida. Återgå inte till den äldre app-liknande mörka startsidan från commit `f9adce5`, och börja inte om från noll.
+OBS: Den hashade URL:en hör till en specifik deployment. Branch preview-URL:en är den fasta adressen att använda framöver och pekar på senaste deployment för grenen.
 
-Grundton och uttryck:
-- Ljus, varm och välkomnande webbplats – inte appens mörka gränssnitt.
-- Tydlig, lättbegriplig och säljande presentation av vad ByggKalk gör.
-- Praktiskt språk med förståelse för byggvardagen.
-- Enkelheten är ett viktigt säljargument.
-- Behåll den befintliga röda ByggKalk-accenten och den officiella ikonen.
+## Beslutad grund och designriktning
+Användaren har granskat den återställda sidan och bedömer den som ”hyfsad” och nära en bra grund. Fortsätt från nuvarande ljusa, varma version. Börja inte om och återinför inte den äldre mörka/app-liknande designen.
 
-## Viktig visuell anmärkning från användarens senaste granskning
-Användaren skickade en mobilskärmbild av den återställda sidan. Hero-bilden visar en abstrakt beige/brun illustration med korsande brädliknande former, en cirkel och en röd symbol/platta samt en liten ByggKalk-etikett. Användaren känner inte igen motivet och undrar vad bilden föreställer. Den upplevs alltså inte som en självklar eller förklarande bild för produkten.
+- Ljus, varm och välkomnande presentationssida.
+- Tydligt och jordnära språk; enkelheten är ett viktigt säljargument.
+- Behåll typografi, layout och röd ByggKalk-accent om det inte finns ett konkret skäl att ändra.
+- Huvudbudskap: ”Du kan byggjobbet. Vi hjälper dig att räkna.”
+- Positionering: ByggKalk – en kalkylator för material till bygget.
 
-**Genomförd ändring:** den abstrakta hero-illustrationen är utbytt mot den befintliga logotypbilden `/icon.svg`, placerad i en ljus, centrerad logotypyta med BYGGKALK-ordmärke och produktbeskrivning. `icon.svg` är en kvadratisk symbol med byggmotiv, inte ett inbyggt ordmärke; ordmärket sätts därför som text intill/under originalbilden. Ingen ny logotypbild har hittats på.
+## Senast genomförda kodändring
+I commit `8331909e15052a8e7d0988872ce11d06e5cbaeff`:
+- Den abstrakta beige/bruna hero-illustrationen togs bort.
+- Hero-ytan använder nu `/icon.svg`, ByggKalk-symbolen, med ordmärket BYGGKALK som text och en kort produktbeskrivning.
+- `index.html`, `style.css`, `STATUS.md` och `HANDOVER-NEXT-CHAT.md` ändrades i arbetet.
+- Cloudflare bekräftade deployment success för kodcommitten.
+- Den visuella lösningen är inte ännu manuellt godkänd av användaren efter ändringen. Be användaren granska branch preview.
 
-I användarens mobilbild ser även rubrikens överkant ut att hamna nära/under den fasta navigeringen. Kontrollera mobilens allra översta läge och säkerställ att hero-rubriken inte täcks av headern. Kontrollera även att mobilmenyn/headern fungerar och inte tar oproportionerligt mycket plats.
-
-## Innehåll och funktioner som finns i återställd version
-Commit `4e3b2fc` innehåller:
-- Ljus presentationshemsida med huvudbudskapet: ”Du kan byggjobbet. Vi hjälper dig att räkna.”
-- Underrubrik/positionering: ByggKalk – en kalkylator för material till bygget.
-- Förklaring av materialåtgång, inköpsplanering och beräkningsunderlag.
-- CTA-knappar för att upptäcka ByggKalk och se verktygen.
+## Webbplatsens innehåll/funktioner i grunden
+- Hero med huvudbudskap och CTA.
 - Sektioner för hur det fungerar, verktygen, om ByggKalk och kontakt.
-- Tio verktygsbeskrivningar med interaktioner/popuptexter.
-- Officiell ikon i `icon.svg`.
-- Kontaktformulär i `index.html` och hantering i `script.js`.
-- Cloudflare Pages Function i `functions/api/contact.js`.
+- Tio verktygskort med förklarande popuptexter.
+- Kontaktformulär i `index.html`, hantering i `script.js` och Pages Function i `functions/api/contact.js`.
+- CSS-baserade produkt-/appillustrationer i vissa sektioner är visuella exempel, inte faktiska skärmbilder från en fungerande app.
 
-## Kontaktformulär – kod finns, leverans inte verifierad
-Formuläret innehåller namn, e-post, ämne och meddelande och skickar till `/api/contact`. Pages-funktionen använder Resend, mottagare `micke@byggkalk.se` och avsändare `ByggKalk <kontakt@byggkalk.se>`.
-- `RESEND_API_KEY` måste finnas som secret i Cloudflare Pages.
-- Avsändaren `kontakt@byggkalk.se` måste vara godkänd/verifierad hos Resend.
-- Det är inte verifierat att ett riktigt formulärmeddelande har skickats och kommit fram.
-- Beskriv därför inte formuläret som end-to-end-fungerande ännu.
+## Kontaktformulär – ej end-to-end-verifierat
+Koden skickar till `/api/contact` via Cloudflare Pages Function och Resend. Mottagare: `micke@byggkalk.se`. Avsändare: `ByggKalk <kontakt@byggkalk.se>`.
+- Kräver `RESEND_API_KEY` som Cloudflare Pages secret och verifierad avsändare i Resend.
+- Det finns inget bekräftat test där ett riktigt formulärmeddelande skickats och mottagits.
+- Påstå inte att formuläret fungerar hela vägen förrän ett testmeddelande faktiskt kommit fram.
 - Be aldrig användaren klistra in API-nyckeln i chatten.
 
-## Viktiga skyddsregler
-- Arbeta endast på `byggkalk-aterstallning-varm` tills användaren uttryckligen säger annat.
-- Ändra inte `main`, produktionsdomänen, Cloudflare production settings eller DNS utan uttryckligt godkännande.
-- Rör inte MX-, SPF-, DKIM- eller DMARC-poster; användaren har befintlig e-post på domänen.
-- Ändra inte domänkopplingar eller aktivera publicering till byggkalk.se av misstag.
-- Skilj alltid på kodad funktion, lyckad preview-deploy och manuellt verifierad funktion.
+## Nästa steg
+1. Användaren granskar den senaste branch previewn på mobil och desktop, särskilt nya hero-logotypytan.
+2. Kontrollera mobilheadern och att hero-rubriken inte täcks av fast navigering; detta är en tidigare observerad risk och måste verifieras.
+3. Kontrollera mobilresponsivitet, meny och CTA-flöde.
+4. Gör små, avgränsade ändringar på arbetsgrenen och kontrollera Cloudflare-checken för varje sammanhållen ändring.
+5. Testa kontaktformuläret separat när Resend-konfigurationen är redo.
+6. Ingen produktionssättning utan användarens uttryckliga godkännande.
 
-## Nästa steg – i rätt ordning
-1. Fortsätt från den återställda ljusa versionen, inte från den tillfälliga helskärmshållsidan eller den äldre mörka appstartsidan.
-2. Kontrollera den nya hero-kompositionen med `/icon.svg` och ordmärket på mobil och desktop. Om användaren har en separat fullständig logotypbild kan den ersätta den sammansatta lösningen.
-3. Kontrollera och justera mobilens header/hero så att rubriken inte hamnar bakom navigeringen.
-4. Kontrollera resten av startsidans mobilresponsivitet och CTA-flöde.
-5. Gör ändringarna på arbetsgrenen och verifiera Cloudflare preview efter varje sammanhållen ändring.
-6. Be användaren granska preview innan något förs över till produktion.
-7. Separat: kontrollera Resend/Cloudflare-konfiguration och gör ett godkänt end-to-end-test av kontaktformuläret.
+## Obligatoriska skyddsregler
+- Arbeta endast på `byggkalk-aterstallning-varm` tills användaren uttryckligen godkänner annat.
+- Ändra inte `main`, byggkalk.se, DNS eller Cloudflare production settings utan uttryckligt godkännande.
+- Rör inte MX-, SPF-, DKIM- eller DMARC-poster.
+- Skilj alltid på kodändring, lyckad deployment och manuellt verifierad funktion.
+- Håll dessa två dokument uppdaterade efter varje arbetspass och före överlämning.
