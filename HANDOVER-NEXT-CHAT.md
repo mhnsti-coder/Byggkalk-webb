@@ -322,3 +322,13 @@ Fyra funktioner är inlagda:
 - Funktionell commit: `d261487d8875e1095c0dec17b9d23ea74f2eb6cd`; `funktioner.html` blob `295f6b2bb7bc6fe3657aebb4cda30cad8b4d60b0`.
 - STATUS.md har uppdaterats efteråt. Cloudflare Preview för kodcommitten är inte verifierad.
 - Nästa steg: invänta användarens nästa originalbild(er) i GitHub och fortsätt en funktion i taget enligt arbetsflödet ovan.
+
+
+## Senaste korrigering – separata funktioner Staket och Fasad & panel (6 december 2026)
+- Användaren upptäckte att Staket-boxen och Fasad & panel-boxen är två separata funktioner. Behandla dem aldrig som en gemensam beräkning eller som ett enda alternativval.
+- Funktion 05 **Staket** använder nu `/IMG_2347.jpeg` och beskriver enbart stående staketbrädor. Den gamla formuleringen om att välja mellan Staket och panel med lockläkt är borttagen.
+- Funktion 06 **Fasad & panel** är tillagd som egen hotspot/modal och använder `/IMG_2348.jpeg`. Den beskriver panelbrädor och lockläkt, väggmått, materialdimensioner, spill och separata inköpslängder.
+- Båda originalbilderna finns i repo-roten på aktuell arbetsgren. IMG_2347 blob `f3e6a6041c3ba39b24ed0ee6d5b8c391e8088eed`; IMG_2348 blob `4bbd20d7ed8248ae0682a567020a5ed40516924c`.
+- HTML-ändringen är commit `750c329b652200f4c9a118e9f85406a983d0e569`, `funktioner.html` blob `d62477e26f3882cb1615bbd776616b9da6a09ce0`. GitHub kontrollerat för korrekt bild, modal och hotspot.
+- STATUS.md har uppdaterats efter HTML-commiten. Cloudflare Preview för HTML-commiten är ännu inte verifierad.
+- Nästa arbete fortsätter en funktion i taget. Användarens originalbilder är enda bildkälla. Endast hemsidan och `byggkalk-aterstallning-varm`; rör inte app, Supabase, main eller produktion.
