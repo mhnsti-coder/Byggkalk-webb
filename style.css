@@ -90,14 +90,14 @@
 .about-story-grid{grid-template-columns:1fr;gap:20px}
 .about-story h2,.about-purpose h2,.about-principle h2{font-size:clamp(38px,9vw,49px)}
 .about-copy{font-size:12px}.about-copy .about-lead{font-size:15px}
-.about-purpose{padding:65px 22px 72px}
+.about-purpose{padding:58px 22px 34px}
 .about-purpose>.about-section-label,.about-purpose>h2,.about-purpose-grid{max-width:none}
 .about-purpose h2{margin-bottom:27px}
 .about-purpose-grid{grid-template-columns:1fr;gap:10px}
 .about-purpose-card{min-height:165px;padding:20px}
 .about-purpose-card h3{margin:20px 0 8px;font-size:17px}
-.about-principle{padding-top:72px;padding-bottom:75px;grid-template-columns:1fr;gap:4px}
-.about-principle-mark{font-size:110px;line-height:.9}
+.about-principle{padding-top:32px;padding-bottom:52px;grid-template-columns:1fr;gap:0}
+.about-principle-mark{font-size:68px;line-height:.85;margin-bottom:12px}
 .about-principle h2{margin-bottom:17px}
 .about-principle-copy>p{font-size:12px}
 }
