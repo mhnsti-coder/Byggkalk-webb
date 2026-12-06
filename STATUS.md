@@ -355,3 +355,34 @@ Fortsätt med nästa funktion när användaren har laddat upp dess bild(er) till
 - Branch HEAD efter kodändringarna: f9d76b45adf36c578bae2fcf38b880f122cf2c85.
 - GitHub har verifierats för HTML, CSS och videofilens exakta sökväg. Cloudflare Preview och faktisk videouppspelning i webbläsare är ännu INTE verifierade. Testa först när deployment för denna branch HEAD är klar.
 - Skyddsräcken: endast webbplatsen och grenen byggkalk-aterstallning-varm. Ingen ändring av startsidans layout, main, produktion, DNS, Cloudflare production settings eller app/Supabase.
+
+
+## AVSTÄMNING – Startsidan och samtliga fyra boxar klara (6 december 2026)
+
+### Beslutad omfattning och nuläge
+Användaren har bekräftat att alla fyra boxarna på startsidan nu är uppdaterade och att denna del av hemsidearbetet är klar. Detta avsnitt är den aktuella avstämningen och ersätter äldre statusrader i dokumentet som säger att Så fungerar det-sidan eller dess deployment återstår.
+
+De fyra boxarna och respektive undersida är:
+1. Om ByggKalk → /om-byggkalk.html
+2. Så fungerar det → /sa-fungerar-det.html
+3. Utforska funktionerna → /funktioner.html
+4. Kontakt → /kontakt.html
+
+### Verifierat i GitHub
+- Repo: mhnsti-coder/Byggkalk-webb
+- Arbetsgren: byggkalk-aterstallning-varm
+- Alla fyra målsidor finns i aktuell arbetsgren och har verifierats via GitHub.
+- index.html innehåller redan länken till /sa-fungerar-det.html. Startsidan behövde inte ändras för videouppgiften.
+- Så fungerar det-sidan använder videon /ByggKalk_Fonster_Dorrar_stillbildssekvens_v9.mp4 med HTML5-kontroller. Ingen autoplay och ingen loop.
+- Videofilen finns i repo-roten, 17 749 085 byte.
+
+### Cloudflare Preview
+- Cloudflare Pages-check för aktuell branch HEAD 5b724e40dc907a16a460255bf96cae97a1da113c har status completed och conclusion success (Deployed successfully).
+- Detta bekräftar lyckad deployment till Preview för den committen. Det är inte en verifiering eller publicering till produktionsdomänen byggkalk.se.
+- Visuell manuell kontroll av videouppspelning på användarens iPhone är inte dokumenterad som genomförd i denna avstämning. Skilj fortsatt på lyckad deployment och faktisk användartestning.
+
+### Startpunkt för nästa arbetspass
+- Den här deluppgiften är klar: samtliga fyra startsidesboxar och deras undersidor är på plats.
+- Nästa arbetspass ska börja med att läsa STATUS.md och HANDOVER-NEXT-CHAT.md samt kontrollera aktuell branch HEAD innan någon kod ändras.
+- Bevara nuvarande godkända startsida och sidstruktur. Gör inga ändringar i dessa fyra sidor utan en ny, uttrycklig instruktion.
+- Fortsätt endast på byggkalk-aterstallning-varm. Rör inte main, produktionssajten, DNS, Cloudflare production settings, appen eller Supabase.
