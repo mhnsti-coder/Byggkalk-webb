@@ -301,3 +301,11 @@ Kontaktformuläret är borttaget i webbplatskoden och ersatt med en klickbar e-p
 
 ## Nästa steg
 Fortsätt med nästa funktion när användaren har laddat upp dess bild(er) till GitHub och anger att det är dags. Kontrollera först filnamn och branch. Ingen annan webbplatsdel ska ändras utan uttrycklig instruktion.
+
+
+## Funktion 05 – Staket (6 december 2026)
+- Användarens originalbild `IMG_2344.jpeg` verifierad i repo-roten på `byggkalk-aterstallning-varm`, blob `523e65ac35687dd3aa0c6f0b4d6cd815cbd3c151`.
+- `funktioner.html` har fått hotspot `fence-detail` och modal för **Staket & panel med lockläkt**. Bilden används från `/IMG_2344.jpeg`.
+- Beskrivningen tar upp val mellan staket och panel med lockläkt, mått för stående staketbrädor (längd, höjd, bredd, mellanrum, inköpslängd och spill), resultat och PDF-underlag.
+- Funktionell commit: `d261487d8875e1095c0dec17b9d23ea74f2eb6cd`; `funktioner.html` blob `295f6b2bb7bc6fe3657aebb4cda30cad8b4d60b0`.
+- GitHub verifierat. Cloudflare Preview för denna commit ej verifierad.
