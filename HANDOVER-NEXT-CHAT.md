@@ -160,3 +160,38 @@ Börja nästa arbetspass här. Läs även senaste avsnittet i `STATUS.md`.
 3. När GET-kontrollen returnerar `configured: true`, skicka ett enda kontrollerat formulärtest och verifiera faktisk leverans till `mhnsti@gmail.com` från `kontakt@byggkalk.se`. E-postleverans är fortfarande INTE verifierad.
 4. Håll dig till webbplatsen och arbetsgrenen `byggkalk-aterstallning-varm`. Rör inte `main`, Production, domän/DNS/e-postposter eller appens/Supabases befintliga funktioner och data.
 5. Uppdatera både `STATUS.md` och denna fil efter nästa arbetspass.
+
+
+---
+
+## Överlämning 6 december 2026 – kontaktformuläret ska avvecklas
+
+**Viktigast först:** Användaren har beslutat att lägga ned kontaktformuläret helt. Fortsätt inte felsöka Resend eller Cloudflare-secret. Uppgiften nu är att avveckla formulärfunktionen på webbplatsens arbetsgren på ett kontrollerat sätt.
+
+### Vad som är känt
+- Repo: `mhnsti-coder/Byggkalk-webb`
+- Arbetsgren: `byggkalk-aterstallning-varm`
+- Cloudflare Pages-projekt: `byggkalk-webb`
+- Preview-alias: https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev
+- Kontaktformulärets endpoint `/api/contact` och `functions/api/contact.js` finns i den dokumenterade koden.
+- Preview GET på `/api/contact` returnerade `configured: false`, `resendBindingNames: []`, branch `byggkalk-aterstallning-varm`. E-postleverans har aldrig verifierats.
+- Cloudflare visade en krypterad Secret med namnet `RESEND_API_KEY`, men den testade Pages Function-instansen fick inte variabeln.
+- Användaren har redan genomfört upprepade kontroller och återinskrivit befintlig nyckel. Be inte om samma steg igen.
+- Det finns en separat Supabase-tabell `website_contact_messages` och Edge Function `website-contact-inbox` i projektet More-maskiner. Rör dem inte. Ändra inte appens Supabase-projekt, appkod, Auth, tabeller, funktioner, behörigheter eller data.
+
+### Konkret arbetsplan
+1. Läs aktuell `STATUS.md`, denna fil och kontrollera aktuell branch head innan kodändring.
+2. Inspektera `kontakt.html`, `script.js`, `functions/api/contact.js` och eventuella formulärspecifika CSS-regler.
+3. Ta bort formuläret från kontaktsidan och ersätt det med en enkel klickbar e-postkontakt till `micke@byggkalk.se`. Behåll sidans befintliga visuella identitet och gemensamma navigation/footer.
+4. Ta bort formulärspecifik JavaScript och Pages Function endast efter att beroenden kontrollerats. Radera inte generella funktioner som används av andra sidor.
+5. Ta bort formulärspecifika CSS-regler om de inte längre används.
+6. Gör ändringarna endast på `byggkalk-aterstallning-varm`, kontrollera diff och branch preview.
+7. Uppdatera båda dokumentationsfilerna med commit och faktisk Preview-status.
+
+### Skyddsräcken
+- Ändra inte `main`, Production, byggkalk.se, DNS, MX/SPF/DKIM/DMARC eller Cloudflare production settings.
+- Skapa inte API-token eller nya/roterade Resend-nycklar.
+- Ändra inte Supabase eller appen; lämna tabellen och Edge Function ovan orörda.
+- Användaren har endast mobil. Undvik terminal-/desktopinstruktioner.
+- Säg inte att formuläret är borttaget förrän ändringen är committad och Preview har kontrollerats.
+- Användaren är med rätta mycket besviken efter lång felsökning. Var saklig, ta ansvar och undvik löften eller spekulativa sidospår.
