@@ -62,6 +62,9 @@ Cloudflare Pages Function finns i functions/api/contact.js och kräver secret RE
 ## Senaste kodändring 2026-12-06
 En första större omarbetning av presentationshemsidan har committats på byggkalk-hemsida-fortsatt-utveckling. Den ger sidan en ljus, varm och välkomnande visuell riktning, ny hero, tre steg som förklarar flödet, tio verktygskort, varumärkes-/löftessektion och kontaktsektion. Den befintliga JS-funktionen för meny, verktygspopups och kontaktformulär har behållits. Kontrollera den nya versionen i Cloudflare Preview innan ytterligare designjusteringar. Inget har ändrats på byggkalk.se eller i Cloudflare Production.
 
+## Aktuell Preview-adress
+Cloudflare-exporten visar att commit 16dcdfb publicerats på https://b140d77a.byggkalk-webb.pages.dev/. Den gamla ef2ca18f-adressen hör till äldre commit 1de50e8. Extern visuell verifiering av den nya URL:en är ännu inte möjlig i webbläsarverktyget.
+
 ## Senaste robusthetsåtgärd 2026-12-06
 Efter att Preview visat en kollapsad layout har hela CSS:en bäddats in direkt i index.html så att hemsidans layout inte längre är beroende av att Cloudflare levererar style.css separat. Separat style.css behålls i repot. Detta är committat atomärt i 826297ebe6ef92d4ea8c7a3cedf3abefeff43522. Kontrollera i Cloudflare Deployments att Preview har byggt just denna commit och hämta deploymentens exakta URL. Den nya renderingen är ännu inte manuellt verifierad. Produktion byggkalk.se är orörd.
 
