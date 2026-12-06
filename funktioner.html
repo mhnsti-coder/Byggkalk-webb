@@ -33,6 +33,7 @@
 .feature-hotspot-roof{left:51%;top:29.2%;width:44.5%;height:15.5%}
 .feature-hotspot-fence{left:4.7%;top:46.4%;width:44.5%;height:15.5%}
 .feature-hotspot-facade{left:51%;top:46.4%;width:44.5%;height:15.5%}
+.feature-hotspot-deck{left:4.7%;top:63.6%;width:44.5%;height:15.5%}
 .feature-detail-images{display:grid;gap:14px;max-height:78vh;overflow:auto}
 .feature-detail-images img{max-height:none;object-fit:contain}
 @media(max-width:760px){.feature-detail-images{max-height:55dvh}.feature-detail-images img{max-height:none}}
@@ -117,6 +118,7 @@
         <button class="feature-hotspot feature-hotspot-roof" type="button" aria-label="Visa information om Takberäkning" aria-controls="roof-detail" aria-expanded="false"></button>
         <button class="feature-hotspot feature-hotspot-fence" type="button" aria-label="Visa information om Staket och panel med lockläkt" aria-controls="fence-detail" aria-expanded="false"></button>
         <button class="feature-hotspot feature-hotspot-facade" type="button" aria-label="Visa information om Fasad och panel" aria-controls="facade-detail" aria-expanded="false"></button>
+        <button class="feature-hotspot feature-hotspot-deck" type="button" aria-label="Visa information om Trall" aria-controls="deck-detail" aria-expanded="false"></button>
       </div>
       <figcaption class="feature-hint">Tryck på Materialåtgång i bilden för att läsa mer.</figcaption>
     </figure>
@@ -210,6 +212,19 @@
           <p>Beräkna panelbrädor och lockläkt för fasaden utifrån väggens mått och materialens dimensioner.</p>
           <p>Ange väggens längd och höjd, panelbrädans bredd och det fria mellanrummet. Fyll även i lockläktens bredd och spill.</p>
           <p>Du väljer inköpslängd separat för panelbrädorna och lockläkten. Resultatet visar materialåtgången och kan sammanställas i ett PDF-underlag.</p>
+          <button class="feature-detail-close" type="button">Stäng</button>
+        </div>
+      </div>
+    </section>
+    <section class="feature-detail" id="deck-detail" aria-labelledby="deck-detail-title" aria-hidden="true">
+      <div class="feature-detail-card" role="dialog" aria-modal="true">
+        <img src="/IMG_2349.jpeg" alt="Skärmbild av trallberäkningen med val av dimension, långsida, kortsida eller area samt beräkning av trallbrädor, bjälkar och skruv">
+        <div>
+          <span class="feature-number">VERKTYG 07</span>
+          <h3 id="deck-detail-title">Trall</h3>
+          <p>Beräkna material till trall med trallbrädor, bjälkar och skruv. Välj tralldimension och ange altanens långsida och kortsida. Du kan också ange arean direkt om du vill.</p>
+          <p>Trallbrädorna räknas kant i kant utan mellanrum. Bjälkarnas centrumavstånd och skruvåtgång hämtas automatiskt från den valda dimensionen.</p>
+          <p>Resultatet redovisar fem olika längdalternativ för trallbrädorna separat, så att du kan jämföra materialåtgången.</p>
           <button class="feature-detail-close" type="button">Stäng</button>
         </div>
       </div>
