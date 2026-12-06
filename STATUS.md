@@ -261,3 +261,43 @@ Kontaktformuläret är borttaget i webbplatskoden och ersatt med en klickbar e-p
 - E-postleverans till `mhnsti@gmail.com` har aldrig verifierats end-to-end från den nya webbplatsfunktionen.
 - Lämna samtliga tidigare app/Supabase-resurser orörda. Ingen mer Resend- eller Supabase-ändring har godkänts genom detta dokumentationsarbete.
 
+
+
+---
+
+# Aktuell avstämning – Funktioner på hemsidan (6 december 2026, kväll)
+
+## Arbetsmiljö och skydd
+- Repo: `mhnsti-coder/Byggkalk-webb`
+- Endast arbetsgren: `byggkalk-aterstallning-varm`
+- Preview-adress: `https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev/`
+- Uppdragets aktuella omfattning är ENDAST hemsidan. ByggKalk-appen är färdig och får inte ändras eller undersökas inom detta arbete.
+- Ändra inte `main`, produktion/`byggkalk.se`, DNS, e-postposter eller Cloudflare production settings. Ingen Supabase-/appändring.
+
+## Funktioner-sidan – nuvarande utförande
+- Fil: `funktioner.html`.
+- Översiktsbild: `/bilder/byggkalk-app-startvy-funktionsoversikt.png` med klickbara hotspots för de funktioner som hittills lagts in.
+- Varje funktion öppnas i en stor responsiv modal med originalskärmbild, förklarande text och Stäng-knapp. Samma öppnings-/stängningsbeteende används för alla.
+- Första funktionen Materialåtgång använder `/IMG_2333.jpeg`.
+- Andra funktionen Fönster & dörrar använder `/IMG_2339.jpeg` och `/IMG_2340.jpeg`. De visas sida vid sida på större skärm med respektive stegtext direkt under bilden; på mobil staplas de i ordning. Användaren har sagt att denna layout blev bättre och den ska vara mall för funktioner som har flera bilder.
+- Tredje funktionen Reglar, stomme & panel använder `/IMG_2342.jpeg`. Beskrivningen tar upp beräkning vägg/gavel för vägg/gavel, längd/höjd, centrumavstånd, val av stomdelar (t.ex. syll, hammarband och bärlina), gavelspets samt möjlighet att lägga till flera väggar/gavlar i samma beräkning.
+- Fjärde funktionen Takberäkning använder `/IMG_2343.jpeg`. Beskrivningen tar upp takpannor, nock, läkt och råspont; takpannetyp och underlag; nocklängd och takfot till nock; längder för ströläkt, bärläkt, lös råspont och råspontlucka; Visa resultat.
+
+## Senaste verifierade GitHub-läge
+- Branch HEAD: `5c52b7c18d37a295a489e46cebd596206b3c6247` – commitmeddelande: `Lägg till Takberäkning i funktionsöversikten`.
+- `funktioner.html` blob: `d40f8ec515e28ce730455ebbfd5490181826ff47`.
+- `IMG_2342.jpeg` finns i repo-roten, blob `3ffa6a667d5e444faf6d0a1039885077f0d59112`.
+- `IMG_2343.jpeg` finns i repo-roten, blob `e893f09fd3d570ebf905876c310023336688bddf`.
+- GitHub-kontroll har bekräftat att `funktioner.html` innehåller panelen `roof-detail`, hotspotten `aria-controls="roof-detail"` och bildvägen `/IMG_2343.jpeg`. Samma kontroll har gjorts för Reglar/stomme/panel med `IMG_2342.jpeg`.
+- Cloudflare Pages Preview för HEAD `5c52b7c...` har INTE verifierats i detta arbetspass. Säg inte att senaste ändringarna är live förrän deploymenten kontrollerats.
+
+## Arbetsflöde för kommande funktioner
+- Användaren laddar själv upp originalbilderna direkt till GitHub-repot och meddelar när de finns där.
+- Kontrollera exakt filnamn och att bilden finns i rätt branch innan den används.
+- Lägg sedan till en funktion i taget i `funktioner.html`, med korrekt hotspot, modal, originalbild och kort, saklig text som följer användarens beskrivning.
+- Använd endast användarens originalbilder. Skapa, ersätt eller hämta inte påhittade skärmbilder.
+- För flera bilder: använd layouten från Fönster & dörrar – bilder sida vid sida med respektive text under, responsivt staplat på mobil.
+- Uppdatera STATUS och HANDOVER efter arbetspass. Kontrollera alltid aktuell branch HEAD och fil-SHA före ändring.
+
+## Nästa steg
+Fortsätt med nästa funktion när användaren har laddat upp dess bild(er) till GitHub och anger att det är dags. Kontrollera först filnamn och branch. Ingen annan webbplatsdel ska ändras utan uttrycklig instruktion.
