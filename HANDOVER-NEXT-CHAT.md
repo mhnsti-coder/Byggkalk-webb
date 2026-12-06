@@ -1,43 +1,49 @@
 # HANDOVER – ByggKalk webb
 
-Den här filen är överlämningen till nästa ChatGPT-chatt. Läs först STATUS.md och därefter denna fil.
+Läs först STATUS.md och därefter denna fil. Dokumentationen uppdaterades 2026-12-06 efter avstämning med användaren.
 
 ## Projekt
-Vi arbetar med ByggKalks publika webbplats.
-
 - GitHub: mhnsti-coder/Byggkalk-webb
 - Arbetsgren: byggkalk-hemsida-v1
-- Cloudflare Pages: byggkalk-webb
-- Preview: https://byggkalk-webb.pages.dev
-- Tänkt produktionsdomän: https://byggkalk.se
+- Cloudflare Pages-projekt: byggkalk-webb
+- Aktuell preview som användaren arbetar med: https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev/
+- Produktionsdomän: https://byggkalk.se (aktuell status ej verifierad)
 
-## Viktig arbetsregel
-Arbeta vidare på byggkalk-hemsida-v1. Ändra inte main, slå inte ihop PR, gör ingen DNS-ändring och ändra inte Cloudflare-produktion utöver uttryckligen godkända steg. Användaren vill ha noggrann verifiering och tydlig skillnad mellan kodad, deployad och manuellt testad funktion.
+## Uppdraget nu
+ByggKalk är klar som produkt. Uppdraget gäller enbart hemsidan.
+Startsidan som användaren visat har huvudbilden med budskapet ”Räkna rätt. Beställ rätt.” och fyra boxar under bilden:
+1. Om ByggKalk
+2. Så fungerar det
+3. Utforska funktionerna
+4. Kontakt
 
-## Användarens senaste beslut
-Till dess ByggKalk lanseras på riktigt ska produktionssidan byggkalk.se visa en enda stor helskärmsbild: en realistisk, stökig och smutsig byggarbetsplats med bräder huller om buller, damm och en sliten ByggKalk-skylt mitt i röran. Bilden ska täcka hela hemsidan/viewporten. Bilden som användaren visade och godkände innehåller ByggKalk-loggan samt texten ”ARBETE PÅGÅR – UNDER CONSTRUCTION – Här bygger vi något nytt!”.
-Användaren sa uttryckligen att detta ska gälla tills ni kör igång webbplatsen på allvar.
+Användaren har uttryckligen förklarat att när man klickar på respektive box ska en separat sida öppnas med information som hör till boxens rubrik. Det är dessa fyra undersidor och deras innehåll vi ska arbeta med nu. Fråga inte igen om boxarna ska leda till separata sidor. Behåll startsidans nuvarande upplägg.
 
-## Nuvarande källkod
-Den senast avlästa index.html på arbetsgrenen är en full presentationshemsida, inte en helskärms-hållsida. Den har en CSS-byggillustration i hero. Implementationen av den godkända fotografiska byggarbetsplatsbilden som helsidesbakgrund saknas i den avlästa filen.
-Ordinarie presentationshemsida ska inte kastas bort. Den ska bevaras för framtida lansering, exempelvis bakom separat fil/sektion eller genom tydlig och reversibel växling.
+## Kontakt – fast beslut
+Kontaktformuläret är nedlagt eftersom det inte fungerade. Det ska inte återinföras.
+Ingen Resend-konfiguration, kontakt-API eller formulärtest ska ingå i arbetet. Kontaktundersidan ska ge besökaren en kontaktväg utan formulär. Tidigare angiven e-postadress: micke@byggkalk.se.
+Äldre formulärkod finns fortfarande i äldre källkod i repot. Den är inte ett krav och får inte aktiveras.
 
-## Befintligt innehåll
-Webbplatsen beskriver ByggKalk som ”en kalkylator för material till bygget”. Den har introduktion, steg-för-steg-sektion, tio verktygsbeskrivningar, om-sektion och kontakt.
-Verktygsrutorna öppnar förklarande texter med länken/uppmaningen ”Läs om verktyget”. Tonen är praktisk och beskriver nyttan, inte en teknisk manual. Popupen Fönster & dörrar nämner fasadfoton och att markera varje öppning direkt på bilden.
-Kontaktformulär finns i index.html/script.js och skickar till /api/contact.
+## Teknisk avvikelse att reda ut före kodändring
+Användarens skärmbild av den aktuella previewn visar startsidan med de fyra boxarna ovan.
+Men GitHub-grenen byggkalk-hemsida-v1 som lästes 2026-12-06 innehåller:
+- index.html: helskärmsbild-hållsida.
+- index-launch.html: äldre presentationshemsida med sektioner på samma sida, tio verktygskort och kontaktformulär/dialog.
+- style.css och script.js: resurser för den äldre presentationssidan.
 
-## Cloudflare-domän
-Användaren har själv lagt till byggkalk.se via Cloudflare Pages → Custom domains och tryckt Activate domain.
-Senaste skärmbilden efter aktivering visade:
-- meddelande: ”byggkalk.se is being set up. It may take up to 48 hours for DNS records to update and for your site to become viewable by visitors.”
-- status: Initializing.
-Det betyder att aktiveringen är påbörjad, inte att domänen är färdig eller verifierad. Kontrollera statusen igen innan ytterligare DNS-åtgärder. Rör inte e-postrelaterade DNS-poster.
+De avlästa GitHub-filerna matchar alltså inte fullt ut startsidan/boxnavigeringen som användaren visade. Den preview-URL användaren uppgav är https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev/. Kontrollera vilken branch/commit och vilka filer som faktiskt ligger bakom denna preview innan implementation. Gissa inte och skriv inte över fel version.
 
-## Kontaktformulär – kvar att verifiera
-Cloudflare Pages Function finns i functions/api/contact.js. Den kräver secret RESEND_API_KEY.
-Koden anger avsändare kontakt@byggkalk.se och mottagare micke@byggkalk.se. Det är inte bekräftat att secret finns i Cloudflare eller att kontakt@byggkalk.se är verifierad som avsändare i Resend. Testa inte genom att exponera nyckeln i chatten. Först när secret och avsändare är bekräftade ska ett test skickas och mottagandet verifieras.
+## Säker arbetsordning
+1. Kontrollera branchens aktuella HEAD och identifiera vilken deployment/commit som driver den angivna previewn.
+2. Inspektera koden som producerar startsidan med de fyra boxarna och kontrollera om undersidor redan finns eller är påbörjade.
+3. Arbeta därefter med innehållet på de fyra separata undersidorna, en i taget.
+4. Behåll startsidans befintliga layout och huvudbild. Ändra inte sådant som användaren inte bett om.
+5. Uppdatera både STATUS.md och denna överlämning när verkliga projektbeslut eller implementation ändras.
 
-## Startinstruktion till nästa chatt
-Börja med att läsa STATUS.md och HANDOVER-NEXT-CHAT.md från GitHub på grenen byggkalk-hemsida-v1. Kontrollera därefter verkligt nuläge mot GitHub och Cloudflare-status som användaren kan visa. Börja inte med att ändra kod direkt.
-Prioriterad uppgift: implementera den godkända helskärms-hållsidan med den befintliga godkända byggarbetsplatsbilden, responsivt på mobil och dator, och bevara ordinarie hemsida för senare lansering.
+## Säkerhetsregler
+- Arbeta på byggkalk-hemsida-v1 om inte användaren uttryckligen säger annat.
+- Ändra inte main, slå inte ihop PR och ändra inte Cloudflare-produktion eller DNS utan uttryckligt godkännande.
+- Rör inte MX, SPF, DKIM eller DMARC.
+- Gör inga ändringar i appen; detta uppdrag gäller hemsidan.
+- Var tydlig med vad som är verifierat respektive inte verifierat.
+- Påstå inte att något är ändrat eller deployat innan det faktiskt har skett.
