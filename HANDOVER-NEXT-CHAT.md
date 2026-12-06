@@ -125,3 +125,13 @@ Rör inte produktion, DNS eller e-postposter utan uttryckligt godkännande. Skil
 - Slutlig korrigerad `functions/api/contact.js`: commit `66d6d780ec3c332fbf05573cc35f86de6c0d12ac`. Den korrigerar e-postvalidering och radbrytningar. Detta är den version som ska verifieras.
 - E-post till `mhnsti@gmail.com` är primär leverans via Resend; databaskopian är sekundär. Kräver Cloudflare Pages Preview secret `RESEND_API_KEY`.
 - Kontrollera Cloudflare check-run för senaste branch head och Preview-secret. Testa inte och säg inte att det fungerar förrän mejlet faktiskt kommit fram. Rör inte appen eller Supabase mer.
+
+
+## Aktuell fortsättning – kontaktformulärets Resend-secret (6 dec 2026)
+- Senaste korrigerade kod för `functions/api/contact.js`: commit `66d6d780ec3c332fbf05573cc35f86de6c0d12ac`. Primärt mejl ska skickas till `mhnsti@gmail.com` från `kontakt@byggkalk.se`; databasbackup är sekundär.
+- Användaren har skapat Resend-nyckeln `ByggKalk Website` med `Sending access` och domän `byggkalk.se`, och sparat den i Cloudflare Pages som Secret `RESEND_API_KEY`. Skriv aldrig nyckelvärdet i Git eller chatt.
+- Cloudflare anger att secret-ändringen gäller från nästa deployment. En dokumentationscommit görs på arbetsgrenen för att trigga ny Preview-deployment.
+- Miljöomfattningen (Preview/Production) för secret är inte oberoende bekräftad. Kontrollera vilken environment deploymenten använder och verifiera att Preview Function får secret. Rör inte Production.
+- Efter deployment: kontrollera Cloudflare check-run för branch head, kontrollera att kontaktsidan och `/api/contact` svarar, och genomför ett enda kontrollerat formulärtest. Bekräfta faktisk leverans i Resend och till `mhnsti@gmail.com`. Ett lyckat bygg/deploy räcker inte som bevis för e-postleverans.
+- Arbeta endast med webbplatsen på `byggkalk-aterstallning-varm`. Rör inte appen eller Supabase-appens tabeller, Edge Functions, Auth, behörigheter eller data. Ändra inte `main`, produktion, DNS eller e-postposter.
+- Uppdatera både `STATUS.md` och denna fil efter verifieringen.
