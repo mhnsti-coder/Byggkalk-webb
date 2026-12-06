@@ -334,3 +334,12 @@ Fortsätt med nästa funktion när användaren har laddat upp dess bild(er) till
 - Beskrivningen tar upp val av typ, bredd, höjd, antal och foderbredd; upp till 25 olika rader; påslag per ifylld rad; inköpsförslagets tillägg per fönster/dörr; PDF och utskrift.
 - Kodcommit `a190852a14b05e519fbe9eadb7c38d6c74f7bef8`; `funktioner.html` blob `2393a89260820b693b077f8119bf0f72d8533ccb`.
 - GitHub verifierat för modal, hotspot, bildväg och text. Cloudflare Preview för denna commit ej verifierad.
+
+
+## Funktion 09 och 10 – Projektarkiv och Sparade beräkningar (6 december 2026)
+- Användarens originalbilder verifierade i repo-roten på aktuell arbetsgren: `IMG_2351.jpeg` blob `73339e89b4c53570227138fe84161860e80632d7`; `IMG_2352.jpeg` blob `a8a8894b0bec3c66c878c04d3dfaf8f04c1ae3eb`.
+- **Funktion 09 – Projektarkiv:** egen hotspot/modal `projects-detail`, originalbild `/IMG_2351.jpeg`. Beskrivning av att skapa projekt med projektnamn, kund, adress och anteckningar samt lista och öppna sparade projekt.
+- **Funktion 10 – Sparade beräkningar:** egen hotspot/modal `saved-detail`, originalbild `/IMG_2352.jpeg`. Beskrivning av sök, namn/typ/datum, PDF/utskrift, JSON-export, borttagning och företagets gemensamma arbetsyta för behöriga medlemmar.
+- Funktionerna är två separata boxar, inte en gemensam Projektarkiv-funktion.
+- HTML-commit `5cab94ee7b17e9c2ce2f572db2fb67d9f468f24e`; `funktioner.html` blob `e79d61d36d96260424b5d2b10ff86f4bb1ca6019`. GitHub verifierat för båda panelerna, bilderna och hotspots.
+- Cloudflare Preview för denna commit är inte verifierad.
