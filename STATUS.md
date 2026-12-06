@@ -152,3 +152,33 @@ Användaren har godkänt sidan ”Om ByggKalk” som klar: enkel, snygg och utan
 - Användaren bekräftade att redigeringsfältet stängdes/försvann efter inmatningen (tolkat som att UI:t accepterade ändringen). Cloudflare visade därefter fortsatt `Value encrypted`; själva värdet kan inte verifieras visuellt.
 - Nästa steg är en ny Preview-deployment för att få den sparade secret-konfigurationen laddad. Efter deployment ska GET på `/api/contact` testas. Förväntat positivt resultat: `configured: true`. Om fortsatt false, sluta upprepa inskrivningen och utred secret scope/runtime injection med Cloudflare-stöd/loggar.
 - Rör inte Production, main, DNS, domänens e-postposter eller app/Supabase. Skapa inte ny Resend-nyckel. Hemlighetsvärdet ska aldrig efterfrågas eller skrivas i Git/chatt.
+
+
+---
+
+## Beslut 6 december 2026 – kontaktformuläret läggs ned
+
+Användaren har beslutat att lägga ned kontaktformuläret helt efter upprepade misslyckade försök att få Cloudflare Pages Preview att exponera Resend-hemligheten.
+
+### Beslut och verifierat nuläge
+- Kontaktformuläret ska inte längre vara en funktion som vi försöker få igång.
+- E-postleverans via Resend är **inte verifierad**. Preview-testet av `/api/contact` returnerade `configured: false` och `resendBindingNames: []`; den testade Pages Function-instansen fick alltså inte `RESEND_API_KEY`.
+- Den befintliga Resend-secret-raden syntes i Cloudflare som krypterad Secret med namnet `RESEND_API_KEY`, men dess faktiska Preview-scope/runtime-injektion kunde inte verifieras.
+- Ingen säker, tillräckligt snävt begränsad Cloudflare-åtkomstväg har identifierats för att ändra Pages-projektet via API. Skapa inte en bred Pages Write-token.
+- Koden för kontaktformuläret och `functions/api/contact.js` ligger fortfarande i repot vid denna dokumentationsavstämning. **Nedläggningen är beslutad men kodmässigt ännu inte genomförd.**
+- Inget har ändrats i Production, `main`, DNS, e-postposter eller appen i samband med detta beslut.
+
+### Nästa arbetssteg
+1. Ta bort kontaktformulärets UI från webbplatsen på arbetsgrenen `byggkalk-aterstallning-varm`.
+2. Ta bort formulärets submit-kod från `script.js` om den inte längre används av någon annan funktion.
+3. Ta bort Pages Function `functions/api/contact.js` och eventuell annan kod som enbart hör till formulärets Resend-/databasflöde. Granska beroenden innan borttagning.
+4. Behåll en enkel kontaktväg på kontaktsidan, i första hand en klickbar e-postlänk till `micke@byggkalk.se`. Ändra inte telefonuppgifter eller hitta på kontaktuppgifter.
+5. Ta inte bort eller ändra den befintliga Supabase-tabellen `website_contact_messages` eller Edge Function `website-contact-inbox` i detta arbete. De ligger i projektet More-maskiner och användaren har uttryckligen förbjudit ändringar i appens/Supabases befintliga miljö. Låt dem vara orörda.
+6. Verifiera ändringen på branch preview. Rör inte Production eller `main`. Behandla inte formuläret som borttaget förrän kodändringen är genomförd och previewn kontrollerad.
+
+### Arbetsregler och kommunikation
+- Arbeta endast med webbplatsen på `byggkalk-aterstallning-varm`.
+- Ingen mer felsökning av Resend/Cloudflare-secret för kontaktformuläret; beslutet är att avveckla formuläret.
+- Be inte användaren upprepa tidigare Cloudflare-kontroller eller skapa/rotera API-nycklar.
+- Användaren arbetar från mobil. Gör själv allt som kan göras via GitHub-verktygen och be bara om en konkret nödvändig åtgärd.
+- Håll isär beslutad nedläggning, genomförd kodändring och verifierad Preview.
