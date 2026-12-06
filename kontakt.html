@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101113">
+<meta name="description" content="Kontakta ByggKalk. Skicka en fråga eller ett meddelande så återkommer vi.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=contact-page-1">
+<title>Kontakt – ByggKalk</title>
+</head>
+<body class="contact-page">
+<header class="site-header">
+  <a class="brand" href="/" aria-label="ByggKalk startsida"><img src="/icon.svg" alt="" class="brand-mark"><span>BYGG<span class="brand-accent">KALK</span></span></a>
+  <button class="menu-toggle" type="button" aria-label="Öppna meny" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span></button>
+  <nav class="desktop-nav" id="main-navigation" aria-label="Huvudmeny">
+    <a href="/om-byggkalk.html">Om ByggKalk</a>
+    <a href="/sa-fungerar-det.html">Så fungerar det</a>
+    <a href="/funktioner.html">Funktioner</a>
+    <a class="nav-cta active" href="/kontakt.html" aria-current="page">Kontakt <span>↗</span></a>
+  </nav>
+</header>
+<main class="contact-main">
+  <section class="contact-intro">
+    <div class="about-kicker"><span></span> KONTAKTA OSS</div>
+    <h1>Vi hjälper dig<br><em>gärna vidare.</em></h1>
+    <p>Har du en fråga om ByggKalk eller vill veta mer? Skicka ett meddelande så återkommer vi.</p>
+    <a class="contact-direct" href="mailto:micke@byggkalk.se">micke@byggkalk.se <span>↗</span></a>
+  </section>
+  <section class="contact-form-panel" aria-labelledby="contact-form-title">
+    <div class="contact-form-heading">
+      <span class="contact-form-index">SKRIV TILL OSS</span>
+      <h2 id="contact-form-title">Skicka ett meddelande</h2>
+      <p>Fyll i formuläret nedan. Fält markerade med * behöver fyllas i.</p>
+    </div>
+    <form id="contact-form" class="contact-form">
+      <div class="contact-field-grid">
+        <label class="contact-field"><span>Namn <b>*</b></span><input name="name" type="text" autocomplete="name" maxlength="100" required placeholder="Ditt namn"></label>
+        <label class="contact-field"><span>E-post <b>*</b></span><input name="email" type="email" autocomplete="email" maxlength="254" required placeholder="namn@exempel.se"></label>
+      </div>
+      <label class="contact-field"><span>Ämne <b>*</b></span><input name="subject" type="text" maxlength="150" required placeholder="Vad gäller ditt meddelande?"></label>
+      <label class="contact-field"><span>Meddelande <b>*</b></span><textarea name="message" rows="6" maxlength="5000" required placeholder="Skriv ditt meddelande här…"></textarea></label>
+      <div class="contact-honeypot" aria-hidden="true"><label>Fyll inte i detta fält<input name="company" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <div class="contact-submit-row">
+        <button id="contact-submit" class="contact-submit" type="submit">Skicka meddelande <span>→</span></button>
+        <p id="contact-status" class="contact-status" role="status" aria-live="polite"></p>
+      </div>
+      <p class="contact-privacy">Uppgifterna används bara för att kunna svara på ditt meddelande.</p>
+    </form>
+  </section>
+</main>
+<footer class="site-footer">
+  <a class="brand footer-brand" href="/" aria-label="ByggKalk startsida"><img src="/icon.svg" alt="" class="brand-mark"><span>BYGG<span class="brand-accent">KALK</span></span></a>
+  <span>Byggkunskap på kundens sida.</span>
+  <a class="footer-email" href="mailto:micke@byggkalk.se">micke@byggkalk.se</a>
+  <span class="copyright">© <span id="year">2026</span> BYGGKALK</span>
+</footer>
+<script src="/script.js" defer></script>
+</body>
+</html>
