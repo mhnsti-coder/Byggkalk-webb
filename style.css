@@ -77,13 +77,7 @@
 .about-principle-copy>p{color:#a9acab;font-size:13px;line-height:1.9}
 .about-text-link{display:inline-flex;gap:12px;margin-top:12px;color:var(--gold-light);font-size:11px;font-weight:800}
 .about-text-link span{color:var(--red);font-size:16px}
-.about-bottom{padding:75px 24px 82px;text-align:center;background:linear-gradient(115deg,#251b1b 0%,#171719 53%,#211d16 100%);border-top:1px solid #a17d4633}
-.about-bottom .about-kicker{justify-content:center}
-.about-bottom h2{margin:24px 0 16px;font-size:clamp(48px,5.5vw,70px)}
-.about-bottom>p:not(.about-kicker){max-width:430px;margin:0 auto 24px;color:#b4b4b0;font-size:13px;line-height:1.8}
-.about-button{display:inline-flex;align-items:center;gap:20px;min-height:50px;padding:0 20px;background:var(--red);border:1px solid var(--red);border-radius:3px;font-size:11px;font-weight:800;transition:background .2s,transform .2s}
-.about-button:hover{background:#b92229;transform:translateY(-2px)}
-.about-button span{font-size:17px}
+
 @media(max-width:700px){
 .about-hero,.about-story,.about-principle{padding-left:22px;padding-right:22px}
 .about-hero{padding-top:52px;padding-bottom:55px}
