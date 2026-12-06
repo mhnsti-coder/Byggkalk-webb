@@ -27,14 +27,23 @@
 .feature-screenshot-window img{position:absolute;top:-11.6%;left:0;display:block;width:100%;height:auto}
 .feature-hotspot{position:absolute;z-index:2;left:4.7%;top:12%;width:44.5%;height:15.5%;border:2px solid transparent;border-radius:13px;background:transparent;cursor:pointer}
 .feature-hotspot:hover,.feature-hotspot:focus-visible{border-color:var(--red);background:#d9343420;outline:none}
-.feature-detail{display:none;grid-column:1/-1;margin-top:8px;padding:24px;border:1px solid #49433a;background:#17191b}
-.feature-detail.is-open{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px;align-items:center}
-.feature-detail img{display:block;width:100%;height:auto;border:1px solid #393a3d}
-.feature-detail h3{font-family:Manrope,sans-serif;font-size:clamp(25px,3vw,36px);margin:0 0 12px}
-.feature-detail p{color:#a9acab;font-size:14px;line-height:1.85;margin:0 0 16px}
-.feature-detail-close{justify-self:start;border:1px solid #555;background:#242629;color:#f5f4f1;padding:10px 16px;font:inherit;cursor:pointer}
+.feature-detail{display:none;position:fixed;z-index:1000;inset:0;box-sizing:border-box;padding:clamp(14px,3vw,30px);background:#08090af2;backdrop-filter:blur(8px);align-items:center;justify-content:center}
+.feature-detail.is-open{display:flex}
+.feature-detail-card{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr);gap:clamp(20px,3vw,38px);align-items:center;width:min(1080px,100%);max-height:100%;overflow:auto;padding:clamp(18px,3vw,34px);border:1px solid #514a3e;background:#17191b;box-shadow:0 24px 90px #000b}
+.feature-detail img{display:block;width:100%;max-height:78vh;object-fit:contain;object-position:center;border:1px solid #393a3d;background:#101113}
+.feature-detail h3{font-family:Manrope,sans-serif;font-size:clamp(28px,4vw,44px);line-height:1.1;margin:12px 0}
+.feature-detail p{color:#b4b6b6;font-size:15px;line-height:1.85;margin:0 0 22px}
+.feature-detail-close{border:1px solid #625b50;background:#242629;color:#f5f4f1;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer}
+.feature-detail-close:hover{border-color:var(--gold);color:var(--gold-light)}
 .feature-hint{color:#a9acab;font-size:11px;margin:12px 0 0}
-@media(max-width:760px){.feature-detail.is-open{grid-template-columns:1fr;gap:18px}.feature-detail{padding:16px}.feature-detail img{max-width:460px;margin:auto}}
+@media(max-width:760px){
+.feature-detail{padding:12px;align-items:center}
+.feature-detail-card{display:flex;flex-direction:column;align-items:stretch;gap:14px;width:100%;max-height:94dvh;padding:14px;overflow-y:auto}
+.feature-detail img{width:100%;max-height:64dvh;object-fit:contain}
+.feature-detail h3{font-size:30px;margin:7px 0}
+.feature-detail p{font-size:13px;line-height:1.65;margin:0 0 14px}
+.feature-detail-close{align-self:flex-start;padding:10px 18px}
+}
 .feature-copy .feature-number{color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.2em}
 .feature-copy h2{font-family:Manrope,sans-serif;font-size:clamp(27px,3vw,38px);line-height:1.12;letter-spacing:-.05em;margin:18px 0 17px}
 .feature-copy p{color:#a9acab;font-size:13px;line-height:1.9;margin:0 0 13px}
@@ -84,12 +93,14 @@
       <p>Varje funktion har sin egen plats, så att du enkelt kan komma igång med den beräkning du behöver.</p>
     </div>
     <section class="feature-detail" id="material-detail" aria-labelledby="material-detail-title" aria-hidden="true">
-      <img src="/IMG_2333.jpeg" alt="Skärmbild av verktyget Materialåtgång med val av materialgrupp, dimension, yta, spill och längd">
-      <div>
-        <span class="feature-number">VERKTYG 01</span>
-        <h3 id="material-detail-title">Materialåtgång</h3>
-        <p>Beräkna åtgång av virke och byggmaterial. Välj materialgrupp och dimension, ange yta, spill och längd per bräda eller regel – och visa sedan beräkningsresultatet.</p>
-        <button class="feature-detail-close" type="button">Stäng</button>
+      <div class="feature-detail-card" role="dialog" aria-modal="true">
+        <img src="/IMG_2333.jpeg" alt="Skärmbild av verktyget Materialåtgång med val av materialgrupp, dimension, yta, spill och längd">
+        <div>
+          <span class="feature-number">VERKTYG 01</span>
+          <h3 id="material-detail-title">Materialåtgång</h3>
+          <p>Beräkna åtgång av virke och byggmaterial. Välj materialgrupp och dimension, ange yta, spill och längd per bräda eller regel – och visa sedan beräkningsresultatet.</p>
+          <button class="feature-detail-close" type="button">Stäng</button>
+        </div>
       </div>
     </section>
   </section>
@@ -106,13 +117,25 @@
   const panel = document.getElementById('material-detail');
   const close = document.querySelector('.feature-detail-close');
   if (!trigger || !panel || !close) return;
+  const card = panel.querySelector('.feature-detail-card');
   const setOpen = (open) => {
     panel.classList.toggle('is-open', open);
     panel.setAttribute('aria-hidden', String(!open));
     trigger.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+    if (open) close.focus();
   };
-  trigger.addEventListener('click', () => setOpen(!panel.classList.contains('is-open')));
+  trigger.addEventListener('click', () => setOpen(true));
   close.addEventListener('click', () => { setOpen(false); trigger.focus(); });
+  panel.addEventListener('click', (event) => {
+    if (!card.contains(event.target)) { setOpen(false); trigger.focus(); }
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && panel.classList.contains('is-open')) {
+      setOpen(false);
+      trigger.focus();
+    }
+  });
 })();
 </script>
 <script src="/script.js" defer></script>
