@@ -33,6 +33,11 @@ Formuläret postar till /api/contact. Pages Function functions/api/contact.js kr
 ## Aktuell kodstatus
 index.html är omarbetad till en ljus, responsiv och säljande sida med en verklig appbild. /icon.svg används som logotyp. script.js och functions/api/contact.js har bevarats. Ny version behöver deployas och testas i Preview på mobil och desktop. Kodad är inte samma sak som deployad eller godkänd. Produktion byggkalk.se är orörd.
 
+## Senaste commit
+- `21e5f40a6fbe6d23147bcbc7490ba0d8d0047d7a` – Rebuild ByggKalk presentation with real app screenshot and handover docs.
+- Uppdaterade `index.html`, båda överlämningsdokumenten och lade till `assets/byggkalk-app-start.webp`.
+- GitHub-grenens HEAD är verifierad. Cloudflare Preview för den nya committen och manuell visuell QA återstår.
+
 ## Arbetsregler
 1. Arbeta endast på byggkalk-hemsida-fortsatt-utveckling.
 2. Rör inte main, byggkalk-hemsida-v1, byggkalk.se, Cloudflare Production eller DNS.
