@@ -106,3 +106,16 @@ Användaren har godkänt sidan ”Om ByggKalk” som klar: enkel, snygg och utan
 - GitHub-commit för proxyändringen: `b36da4254b24b4bc9ffcfc39fdd6a6c18fe1b9cd`. Kontrollera Cloudflare-deployment/check-run innan du säger att den är deployad.
 - Viktigt: formulärets databasflöde är ännu inte end-to-end-testat från den publika previewn. Markera inte som helt verifierat förrän ett testmeddelande har skickats och lästs tillbaka. Meddelanden kan hämtas via Supabase SQL/connector; bygg ingen publik läsväg eller adminvy utan separat godkännande.
 - Produktionens webbplatskod/domän och DNS har inte ändrats. Databasschemat har fått en enda additiv tabell och en ny separat Edge Function.
+
+
+## Kritisk avstämning – kontaktformulär återställt till e-post som primär kanal (6 dec 2026)
+- Användaren har uttryckligen klargjort att kontaktformuläret ska leverera meddelanden till `mhnsti@gmail.com`. En databasinkorg utan e-postavisering uppfyller INTE kravet.
+- Misstaget i föregående arbete: `functions/api/contact.js` byttes från Resend-utskick till enbart proxy mot Supabase Edge Function. Formuläret visade därför tackmeddelande utan att skicka e-post.
+- Senaste ändringen på ENDAST arbetsgrenen `byggkalk-aterstallning-varm`: commit `5824cb18a3495a6931a0464228fc50feb4e222be`. `functions/api/contact.js` skickar nu via Resend till `mhnsti@gmail.com` från `kontakt@byggkalk.se`, med `reply_to` satt till formulärets avsändare. Den privata Supabase-inkorgen behålls endast som sekundär kopia efter lyckat e-postutskick.
+- Koden kräver Cloudflare Pages secret `RESEND_API_KEY`. Hemligheten kan inte läsas ut via GitHub-verktyget. Tidigare test visade 503 när funktionen inte fick nyckeln; det är INTE verifierat att rätt secret finns i Preview-miljön.
+- Därför får e-postleverans INTE beskrivas som återställd/fungerande förrän Cloudflare deployment är klar OCH ett nytt testmeddelande faktiskt kommit fram till `mhnsti@gmail.com`.
+- Nästa chatt ska först kontrollera Cloudflare check-run för commit `5824cb18a3495a6931a0464228fc50feb4e222be`. Därefter verifiera att `RESEND_API_KEY` är tillgänglig för Preview i Cloudflare Pages-projektet `byggkalk-webb`. Ändra/rotera inte befintlig nyckel och be inte användaren skapa en ny i onödan. Om nyckeln saknas i Preview, förklara exakt detta och be om godkännande innan någon konfigurationsändring.
+- Testa sedan via stabil branch preview `https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev/kontakt.html`. Kontrollera att meddelandet kommer till `mhnsti@gmail.com`. Användaren ska inte behöva testa förrän deployment och secret-kontroll är klara.
+- Testmeddelandet från användaren (ämne `Testar formulär`, text `Formulärets.`) sparades i `public.website_contact_messages` vid 2026-12-06 09:16:46 UTC. Det skickades INTE via e-post av den dåvarande versionen.
+- Skyddsregel från användaren: arbeta ENBART med hemsidan. Rör inte appens kod, tabeller, Edge Functions, Auth, behörigheter eller data. Ändra inte Supabase-projektet för appens skull. Tidigare skapades en separat kontaktmeddelandetabell och Edge Function i samma Supabase-projekt; de är bara en sekundär backup för webbformuläret och ska inte utökas eller kopplas till appen.
+- Produktion, `main`, DNS och e-postposter får inte ändras. Arbeta bara på arbetsgrenen.
