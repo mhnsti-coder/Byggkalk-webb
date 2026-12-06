@@ -4,133 +4,52 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101113">
-<meta name="description" content="ByggKalk är ett digitalt verktyg för byggbranschen. Räkna materialåtgång, samla beräkningar och få bättre överblick över byggjobben.">
+<meta name="description" content="ByggKalk – smarta digitala verktyg för byggbranschen.">
 <meta property="og:title" content="ByggKalk – bygg smartare, räkna rätt">
-<meta property="og:description" content="Ett digitalt verktyg utvecklat med byggvardagen i åtanke.">
-<meta property="og:type" content="website">
+<meta property="og:description" content="Byggkunskap på kundens sida.">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=black-red-gold-home-1">
+<link rel="stylesheet" href="/style.css?v=front-door-2">
 <title>ByggKalk – bygg smartare, räkna rätt</title>
 </head>
-<body>
+<body class="home-page">
 <header class="site-header">
   <a class="brand" href="/" aria-label="ByggKalk startsida">
     <img src="/icon.svg" alt="" class="brand-mark">
     <span>BYGG<span class="brand-accent">KALK</span></span>
   </a>
-  <button class="menu-toggle" type="button" aria-label="Öppna meny" aria-expanded="false"><span></span><span></span></button>
-  <nav class="desktop-nav" aria-label="Huvudmeny">
-    <a href="#om-byggkalk">Om ByggKalk</a>
-    <a href="#appen">Upptäck appen</a>
-    <a href="#funktioner">Vad du kan göra</a>
-    <a class="nav-cta" href="#kontakt">Ta reda på mer <span>↗</span></a>
+  <button class="menu-toggle" type="button" aria-label="Öppna meny" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span></button>
+  <nav class="desktop-nav" id="main-navigation" aria-label="Huvudmeny">
+    <a href="/om-byggkalk.html">Om ByggKalk</a>
+    <a href="/sa-fungerar-det.html">Så fungerar det</a>
+    <a href="/funktioner.html">Funktioner</a>
+    <a href="/kontakt.html" class="nav-cta">Kontakt <span>↗</span></a>
   </nav>
 </header>
-<main>
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-copy">
-      <p class="eyebrow"><span></span> DIGITALA VERKTYG FÖR BYGGBRANSCHEN</p>
-      <h1 id="hero-title">Bygg smartare.<br><span>Räkna rätt.</span></h1>
-      <p class="hero-lead">ByggKalk samlar praktiska beräkningsverktyg som hjälper dig att räkna materialåtgång och få bättre ordning på underlagen. Utvecklat med byggvardagen i åtanke.</p>
-      <div class="hero-actions">
-        <a class="button button-primary" href="#appen">Upptäck ByggKalk <span>→</span></a>
-        <a class="button button-quiet" href="#om-byggkalk">Vad är ByggKalk?</a>
-      </div>
-      <div class="hero-note"><span class="note-mark"></span> Enklare beräkningar. Bättre överblick.</div>
+<main class="home-main">
+  <section class="home-hero" aria-labelledby="home-title">
+    <div class="home-brand-art">
+      <div class="home-art-top"><span>BYGGKALK / DIGITALA BYGGVERKTYG</span><span>EST. 2026</span></div>
+      <div class="home-art-grid"></div>
+      <div class="home-logo-diamond"><img src="/icon.svg" alt="ByggKalks logotyp" class="home-logo"></div>
+      <h1 id="home-title">BYGG<span>KALK</span></h1>
+      <div class="home-art-tagline"><span>RÄKNA</span><i></i><span>PLANERA</span><i></i><span>BYGG</span></div>
+      <span class="home-art-corner corner-tl"></span><span class="home-art-corner corner-br"></span>
     </div>
-    <div class="hero-visual" aria-label="ByggKalks logotyp och visuella identitet">
-      <div class="visual-frame">
-        <div class="visual-top"><span>BYGGKALK / DIGITALA BYGGVERKTYG</span><span class="visual-index">01 — 03</span></div>
-        <div class="visual-grid"></div>
-        <div class="visual-logo-wrap"><img src="/icon.svg" alt="ByggKalks symbol" class="visual-logo"></div>
-        <div class="visual-wordmark">BYGG<span>KALK</span></div>
-        <div class="visual-baseline"><span>RÄKNA</span><i></i><span>PLANERA</span><i></i><span>BYGG</span></div>
-        <div class="visual-corner visual-corner-a"></div><div class="visual-corner visual-corner-b"></div>
-      </div>
-      <div class="visual-caption"><span class="caption-dot"></span> BYGGT FÖR VERKLIGHETEN PÅ BYGGET</div>
-    </div>
-    <div class="hero-scroll"><span></span> SCROLLA FÖR ATT UPPTÄCKA</div>
-  </section>
-
-  <section class="signal-bar" aria-label="ByggKalk i korthet">
-    <div><span>01</span><b>Räkna materialåtgång</b></div>
-    <div><span>02</span><b>Samla beräkningar</b></div>
-    <div><span>03</span><b>Skapa tydliga underlag</b></div>
-  </section>
-
-  <section class="intro section-wrap" id="om-byggkalk">
-    <div class="section-label"><span>01</span> VAD ÄR BYGGKALK?</div>
-    <div class="intro-grid">
-      <h2>Ett smartare sätt<br>att <em>hålla koll.</em></h2>
-      <div class="intro-copy">
-        <p class="intro-lead">ByggKalk är ett digitalt arbetsverktyg för dig som vill göra materialberäkningarna enklare och få bättre överblick över jobbet.</p>
-        <p>I stället för att uppskatta, leta bland anteckningar eller börja om från början kan du använda samlade verktyg för olika byggmoment och få beräkningar som är enklare att arbeta vidare med.</p>
-        <a class="gold-link" href="#appen">Lär känna appen <span>↗</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="discovery" id="appen">
-    <div class="section-wrap">
-      <div class="section-label"><span>02</span> UPPTÄCK BYGGKALK</div>
-      <div class="discovery-head">
-        <h2>Verktyg som gör<br><em>skillnad i vardagen.</em></h2>
-        <p>ByggKalk är uppbyggt kring tydliga beräkningsverktyg. Välj det du behöver, fyll i uppgifterna och arbeta vidare med resultatet.</p>
-      </div>
-      <div class="discovery-cards">
-        <a class="discovery-card" href="#funktioner">
-          <span class="card-number">01 / BERÄKNA</span>
-          <span class="card-icon">＋</span>
-          <h3>Räkna på materialet</h3>
-          <p>Samla beräkningar för vanliga byggmoment och få en tydligare bild av materialåtgången.</p>
-          <span class="card-action">Utforska möjligheterna <b>↗</b></span>
-        </a>
-        <a class="discovery-card" href="#funktioner">
-          <span class="card-number">02 / FÅ ÖVERBLICK</span>
-          <span class="card-icon">▤</span>
-          <h3>Håll ihop underlagen</h3>
-          <p>Arbeta vidare med beräkningar och projektinformation utan att tappa sammanhanget.</p>
-          <span class="card-action">Se hur det hänger ihop <b>↗</b></span>
-        </a>
-        <a class="discovery-card" href="#funktioner">
-          <span class="card-number">03 / GÅ VIDARE</span>
-          <span class="card-icon">↗</span>
-          <h3>Ta resultatet vidare</h3>
-          <p>Skapa tydliga underlag som du kan spara, skriva ut eller använda i nästa steg.</p>
-          <span class="card-action">Upptäck funktionerna <b>↗</b></span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="feature-tease section-wrap" id="funktioner">
-    <div class="section-label"><span>03</span> EN FÖRSTA TITT</div>
-    <div class="feature-tease-inner">
-      <div>
-        <p class="eyebrow"><span></span> BYGGKALK / APPEN</p>
-        <h2>Enkelt att komma igång.<br><em>Lättare att få överblick.</em></h2>
-      </div>
-      <div class="feature-tease-copy">
-        <p>Appen innehåller olika verktyg för materialberäkningar, projektunderlag och sparade beräkningar. Vi går igenom varje del separat så att du kan se hur ByggKalk är uppbyggt och vad de olika funktionerna gör.</p>
-        <p class="coming-note"><span></span> Fördjupad genomgång av appens delar presenteras härnäst.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="closing" id="kontakt">
-    <div class="closing-inner">
-      <p class="eyebrow"><span></span> VILL DU VETA MER?</p>
-      <h2>Nyfiken på<br><em>ByggKalk?</em></h2>
-      <p>Hör av dig så berättar vi mer om verktyget och utvecklingen framåt.</p>
-      <a class="button button-primary" href="mailto:micke@byggkalk.se">Kontakta ByggKalk <span>↗</span></a>
-    </div>
-    <div class="closing-mark">BK<span>.</span></div>
+    <p class="home-slogan">Byggkunskap på kundens sida.</p>
+    <p class="home-intro">Smarta och enkla digitala verktyg för dig i byggbranschen.</p>
+    <nav class="home-choices" aria-label="Utforska ByggKalk">
+      <a href="/om-byggkalk.html"><span class="choice-index">01</span><span class="choice-title">Om ByggKalk</span><span class="choice-arrow">↗</span></a>
+      <a href="/sa-fungerar-det.html"><span class="choice-index">02</span><span class="choice-title">Så fungerar det</span><span class="choice-arrow">↗</span></a>
+      <a href="/funktioner.html"><span class="choice-index">03</span><span class="choice-title">Utforska funktionerna</span><span class="choice-arrow">↗</span></a>
+      <a href="/kontakt.html"><span class="choice-index">04</span><span class="choice-title">Kontakt</span><span class="choice-arrow">↗</span></a>
+    </nav>
+    <div class="home-footer-note"><span></span> ENKLARE BERÄKNINGAR. BÄTTRE ÖVERBLICK.</div>
   </section>
 </main>
-<footer class="site-footer">
+<footer class="site-footer home-footer">
   <a class="brand footer-brand" href="/" aria-label="ByggKalk startsida"><img src="/icon.svg" alt="" class="brand-mark"><span>BYGG<span class="brand-accent">KALK</span></span></a>
   <span>Byggkunskap på kundens sida.</span>
   <a class="footer-email" href="mailto:micke@byggkalk.se">micke@byggkalk.se</a>
