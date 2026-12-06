@@ -54,3 +54,16 @@ Efter användarens skärmbild identifierades för stort vertikalt mellanrum mell
 
 ## Senaste användarstyrda ändring – Om ByggKalk
 Användaren bad uttryckligen att ta bort hela avsnittet ”Vår ambition” (dekorativ BK-markör, rubriken ”Praktisk hjälp. Utan krångel.”, brödtext och länken ”Se hur ByggKalk fungerar”). Endast denna `<section class="about-principle">` togs bort ur `om-byggkalk.html` i commit `d40422aaec20e7f51d6f844f311393517e01e09c`. Inget annat innehåll eller CSS ändrades i denna ändring. Övriga delar ska lämnas orörda tills användaren ger ny feedback. Kontrollera Cloudflare-deployment för aktuell branch head innan du anger att ändringen är live.
+
+
+## Avslut och godkännande – Om ByggKalk
+Sidan ”Om ByggKalk” är nu färdig och uttryckligen godkänd av användaren: enkel, snygg och utan onödigt jox. Behåll den i befintligt skick.
+- Endast det avslutande avsnittet ”Vår ambition” togs bort på användarens begäran; resten av sidans innehåll och footer behölls.
+- Slutlig sida: `om-byggkalk.html`.
+- Cloudflare deployment check `146013893773`: completed / success.
+- Stabil preview: https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev/om-byggkalk.html
+- Senaste deployment-specifika preview: https://878f4732.byggkalk-webb.pages.dev/om-byggkalk.html
+- Användaren har själv granskat och sagt att sidan är klar. Ändra inte sidan om inte användaren ber om det.
+
+## Nästa arbetsfas
+Fortsätt med nästa undersida enligt tidigare plan, lämpligen ”Så fungerar det”. Innan innehåll skrivs ska appens verkliga funktioner och flöden verifieras. Behåll samma visuella grund som startsidan och Om-sidan: svart/rött/guld, tydligt, kortfattat och utan utfyllnad. Använd riktiga appskärmbilder, inte mockups presenterade som appbilder.
