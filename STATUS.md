@@ -386,3 +386,12 @@ De fyra boxarna och respektive undersida är:
 - Nästa arbetspass ska börja med att läsa STATUS.md och HANDOVER-NEXT-CHAT.md samt kontrollera aktuell branch HEAD innan någon kod ändras.
 - Bevara nuvarande godkända startsida och sidstruktur. Gör inga ändringar i dessa fyra sidor utan en ny, uttrycklig instruktion.
 - Fortsätt endast på byggkalk-aterstallning-varm. Rör inte main, produktionssajten, DNS, Cloudflare production settings, appen eller Supabase.
+
+
+## Att-göra inför produktionssättning – besöksstatistik
+- [ ] Aktivera Cloudflare Web Analytics för ByggKalk när appens tester är klara och vi närmar oss produktionssättning.
+- [ ] Kontrollera att statistik samlas in på den publicerade produktionsdomänen https://byggkalk.se.
+- [ ] Gå igenom besökare, sidvisningar, utveckling över tid, trafikkällor, enheter och länder.
+- [ ] Undersök vid behov hur vi kan följa vilka funktionssidor som får mest trafik.
+- Aktiveringen ska göras som en del av produktionschecklistan – inte nu på Preview, så att testbesök inte blandas ihop med riktiga besökare.
+- Föredragen lösning: Cloudflare Web Analytics, eftersom webbplatsen redan driftas via Cloudflare. Kontrollera aktuell Cloudflare-meny och aktiveringsflöde vid lansering.
