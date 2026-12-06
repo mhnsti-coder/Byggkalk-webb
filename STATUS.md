@@ -38,6 +38,12 @@ Detta är den version vi ska fortsätta utveckla och testa. Den ska inte ersätt
 
 Använd alltid Preview-deploymentens länk från Cloudflare när den ska kontrolleras. Skilj på Preview och Production i Cloudflare; välj aldrig Production för utveckling.
 
+## Logotyp – användarens fastställda val 2026-12-06
+- Den uppladdade kvadratiska ByggKalk-ikonen (svart bakgrund, guldram, guldfärgat hustak, vit/guldfärgad ByggKalk-text, röd accent samt miniräknare/ritning) ska användas som webbplatsens logotyp.
+- Använd den här ikonen konsekvent i presentationshemsidans sidhuvud och där varumärkeslogotyp behövs. Skapa inte en ny textbaserad logotyp eller ersätt den med en annan symbol.
+- Kontrollera befintliga bild-/ikonfiler i repot innan implementation. Om den uppladdade originalbilden inte redan finns där behöver den läggas in som en repoasset med bibehållen kvalitet och proportioner. Hitta inte på en filväg.
+- Detta gäller presentationshemsidan i Preview. Produktionssidan byggkalk.se ska lämnas helt orörd.
+
 ## Visuell designriktning – användarens förtydligande 2026-12-06
 - Presentationshemsidan ska ha **ljus bakgrund**. Gör inte hela webbplatsen mörk.
 - Helhetskänslan ska vara **inbjudande, välkomnande, varm och professionell** – besökaren ska känna sig välkommen och snabbt förstå nyttan.
