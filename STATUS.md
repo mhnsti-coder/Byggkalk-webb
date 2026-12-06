@@ -66,3 +66,13 @@ Efter användarens skärmbild identifierades för stort vertikalt mellanrum mell
 
 ## Senaste användarstyrda ändring – Om ByggKalk
 Användaren bad uttryckligen att ta bort hela avsnittet ”Vår ambition” (dekorativ BK-markör, rubriken ”Praktisk hjälp. Utan krångel.”, brödtext och länken ”Se hur ByggKalk fungerar”). Endast denna `<section class="about-principle">` togs bort ur `om-byggkalk.html` i commit `d40422aaec20e7f51d6f844f311393517e01e09c`. Inget annat innehåll eller CSS ändrades i denna ändring. Övriga delar ska lämnas orörda tills användaren ger ny feedback. Kontrollera Cloudflare-deployment för aktuell branch head innan du anger att ändringen är live.
+
+
+## Avslut och godkännande – Om ByggKalk
+Användaren har godkänt sidan ”Om ByggKalk” som klar: enkel, snygg och utan onödiga dekorationer eller utfyllnad. Den uttryckliga ändringen var att ta bort hela avsnittet ”Vår ambition” inklusive BK-dekoration, rubrik, brödtext och länk. Övrigt innehåll lämnades orört.
+- Slutlig sida: `om-byggkalk.html`, blob `ffea0f7221d558c24bac439d55aefbe6d0ebf4c0`.
+- Slutlig kodcommit för borttagningen: `d40422aaec20e7f51d6f844f311393517e01e09c`.
+- Cloudflare-check för den publicerade branch previewn: ID `146013893773`, completed / success.
+- Preview: https://878f4732.byggkalk-webb.pages.dev/om-byggkalk.html
+- Stabil branch preview: https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev/om-byggkalk.html
+- Användaren har visuellt granskat den färdiga versionen och godkänt den. Sidan är klar; gör inga fler ändringar utan ny instruktion.
