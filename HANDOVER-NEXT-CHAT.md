@@ -50,3 +50,7 @@ Bygg en i taget efter användarens feedback på Om ByggKalk. Använd riktiga app
 
 ## Mobiljustering – Om ByggKalk
 Efter användarens skärmbild identifierades för stort vertikalt mellanrum mellan ”Vad vi vill” och ”Vår ambition”. Orsak: mobilens 72 px bottom-padding i about-purpose staplades med 72 px top-padding i about-principle, plus stor dekorativ BK-markör. CSS justerad i commit `3b78f06aaed6dca4d10c78df7b0c801418df0608`: purpose bottom-padding 34 px, principle top-padding 32 px, BK-markör mindre (68 px) och med mindre marginal. Kontrollera ny deployment och be användaren granska mobilflödet.
+
+
+## Senaste användarstyrda ändring – Om ByggKalk
+Användaren bad uttryckligen att ta bort hela avsnittet ”Vår ambition” (dekorativ BK-markör, rubriken ”Praktisk hjälp. Utan krångel.”, brödtext och länken ”Se hur ByggKalk fungerar”). Endast denna `<section class="about-principle">` togs bort ur `om-byggkalk.html` i commit `d40422aaec20e7f51d6f844f311393517e01e09c`. Inget annat innehåll eller CSS ändrades i denna ändring. Övriga delar ska lämnas orörda tills användaren ger ny feedback. Kontrollera Cloudflare-deployment för aktuell branch head innan du anger att ändringen är live.
