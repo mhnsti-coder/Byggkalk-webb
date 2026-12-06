@@ -32,7 +32,7 @@ export async function onRequestPost({ request, env }) {
   const message = typeof data.message === "string" ? data.message.trim() : "";
 
   if (!name || name.length > 100 ||
-      !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email) || email.length > 254 ||
+      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254 ||
       !subject || subject.length > 150 || !message || message.length > 5000) {
     return json({ error: "Kontrollera att alla fält är ifyllda korrekt." }, 400);
   }
@@ -41,7 +41,7 @@ export async function onRequestPost({ request, env }) {
     return json({ error: "E-postutskicket är inte konfigurerat. Försök igen senare." }, 503);
   }
 
-  const safeSubject = subject.replace(/[\\r\\n]+/g, " ");
+  const safeSubject = subject.replace(/[\r\n]+/g, " ");
   const mailText = [
     "Nytt meddelande via byggkalk.se",
     "",
@@ -51,9 +51,8 @@ export async function onRequestPost({ request, env }) {
     "",
     "Meddelande:",
     message
-  ].join("\\n");
+  ].join("\n");
 
-  // Email is the primary delivery channel requested by the site owner.
   let mailResponse;
   try {
     mailResponse = await fetch("https://api.resend.com/emails", {
@@ -78,7 +77,7 @@ export async function onRequestPost({ request, env }) {
     return json({ error: "Meddelandet kunde inte skickas via e-post. Försök igen senare." }, 502);
   }
 
-  // Keep the private database copy as a secondary record; email delivery remains primary.
+  // Keep the private database copy as a secondary record.
   try {
     await fetch("https://gjjtavsxpznxcuzfoqfq.supabase.co/functions/v1/website-contact-inbox", {
       method: "POST",
@@ -89,7 +88,7 @@ export async function onRequestPost({ request, env }) {
       body: JSON.stringify({ name, email, subject: safeSubject, message })
     });
   } catch {
-    // Do not report email delivery as failed if the backup copy is temporarily unavailable.
+    // Email delivery remains successful if the backup copy is temporarily unavailable.
   }
 
   return json({ ok: true });
