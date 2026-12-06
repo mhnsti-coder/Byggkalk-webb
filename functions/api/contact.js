@@ -10,6 +10,7 @@ const json = (body, status = 200) => new Response(JSON.stringify(body), {
 export async function onRequestGet({ env }) {
   return json({
     configured: Boolean(env?.RESEND_API_KEY),
+    resendBindingNames: Object.keys(env || {}).filter((key) => key.toUpperCase().includes("RESEND")),
     branch: env?.CF_PAGES_BRANCH || "unknown"
   });
 }
