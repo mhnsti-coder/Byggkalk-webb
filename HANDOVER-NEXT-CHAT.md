@@ -59,6 +59,9 @@ Cloudflare Pages Function finns i functions/api/contact.js och kräver secret RE
 - Kontrollera att secret finns i Cloudflare och att avsändaren är godkänd i Resend.
 - Beskriv inte formuläret som fungerande förrän ett riktigt test från Preview har skickats och mejlet har kommit fram.
 
+## Senaste kodändring 2026-12-06
+En första större omarbetning av presentationshemsidan har committats på byggkalk-hemsida-fortsatt-utveckling. Den ger sidan en ljus, varm och välkomnande visuell riktning, ny hero, tre steg som förklarar flödet, tio verktygskort, varumärkes-/löftessektion och kontaktsektion. Den befintliga JS-funktionen för meny, verktygspopups och kontaktformulär har behållits. Kontrollera den nya versionen i Cloudflare Preview innan ytterligare designjusteringar. Inget har ändrats på byggkalk.se eller i Cloudflare Production.
+
 ## Senast verifierat 2026-12-06
 - Cloudflare Workers & Pages visar projektet byggkalk-webb och både Preview- och Production-deployments.
 - Preview-länken öppnades av användaren och visade presentationshemsidan i mobilvy.
