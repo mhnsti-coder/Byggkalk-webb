@@ -445,3 +445,13 @@ Samtliga fyra målsidor finns verifierade i GitHub på rätt arbetsgren. Startsi
 - Rör inte appen, appkod, Supabase, Auth, databastabeller, Edge Functions eller användardata.
 - Behåll användarens godkända visuella profil och layout. Gör endast avgränsade ändringar enligt nästa instruktion.
 
+
+
+## Ny punkt på att-göra-listan inför lansering – besöksstatistik
+Användaren vill kunna följa hur många som besöker ByggKalks hemsida. Lägg till detta i produktionschecklistan:
+- [ ] Aktivera Cloudflare Web Analytics när appens tester är klara och vi närmar oss produktionssättning.
+- [ ] Efter publicering kontrollera att statistik samlas in på https://byggkalk.se.
+- [ ] Gå igenom antal besökare, sidvisningar, besök över tid, trafikkällor, enheter och länder.
+- [ ] Undersök om trafik till enskilda funktionssidor kan följas, så vi ser vilka funktioner som intresserar besökarna mest.
+- Gör inte aktiveringen på Preview nu; avvakta produktion så testtrafik inte blandas med riktiga besök.
+- Cloudflare Web Analytics är föreslagen lösning eftersom webbplatsen redan ligger hos Cloudflare. Verifiera aktuell meny/aktivering när det blir dags.
