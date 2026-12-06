@@ -5,7 +5,7 @@ Läs denna fil och `STATUS.md` innan du fortsätter. Kontrollera branch head och
 ## Repo och miljö
 - Repo: `mhnsti-coder/Byggkalk-webb`
 - Arbetsgren: `byggkalk-aterstallning-varm`
-- Senaste kodcommit: `2ffa0db441feeed2d927097a86d4c7f5a03a9b69`
+- Senaste startsidescommit: `5c9713bbac419c4389680125f1373d811f1a90fa`
 - Stabil preview: https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev
 - Cloudflare Pages project: `byggkalk-webb`
 - Senaste Cloudflare-check var `in_progress` när detta skrevs.
@@ -17,7 +17,9 @@ Användaren gillade den grafiska logotypbilden med svart/röd/guld uttryck. Beh�
 
 ## Kodad förstasida
 - Kompakt logotyp-/varumärkesyta i centrum.
-- Kort slogan och en rad om digitala byggverktyg.
+- Huvudbudskap: ”Räkna rätt. Beställ rätt.”
+- Kort förklaring: beräkna materialåtgång, skapa materiallistor och ta fram tydliga PDF-underlag till bygghandeln.
+- Logotypens rad använder ”RÄKNA / SAMMANSTÄLL” – inte ”PLANERA”.
 - Menyval: Om ByggKalk, Så fungerar det, Utforska funktionerna, Kontakt.
 - Svart bakgrund, rött och guld som accenter.
 - Anpassad för mobil och desktop; mobilmenyn öppnas med menyknappen.
@@ -34,3 +36,6 @@ Användaren gillade den grafiska logotypbilden med svart/röd/guld uttryck. Beh�
 - Arbeta bara på `byggkalk-aterstallning-varm`.
 - Rör inte `main`, produktion, DNS, e-postposter eller Cloudflare production settings utan uttryckligt godkännande.
 - Var tydlig med vad som är kodat, deployat och manuellt testat.
+
+## Produktens korrekta positionering
+ByggKalk är en materialkalkylator/hjälp i byggvardagen, inte ett planeringsverktyg. Huvudnytta: räkna materialåtgång, förenkla vardagen och skapa listor/underlag så kunden kommer förberedd till bygghandeln. En viktig funktion är fönster-/dörrunderlag som PDF med fasadbild, markerade öppningar, mått och en sammanställande lista. Kontrollera exakt funktionalitet mot appen innan detaljerade påståenden och undersidor publiceras.
