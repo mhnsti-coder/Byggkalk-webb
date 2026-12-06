@@ -34,6 +34,11 @@ Fyra uppladdade mobilbilder granskades 2026-12-06. De är i praktiken samma star
 - Kodad är inte samma sak som deployad eller manuellt godkänd. Den här versionen måste fortfarande kontrolleras i Cloudflare Preview på mobil och desktop.
 - Produktion byggkalk.se är inte ändrad.
 
+## Senaste commit
+- Commit: `21e5f40a6fbe6d23147bcbc7490ba0d8d0047d7a` – Rebuild ByggKalk presentation with real app screenshot and handover docs.
+- Ändrade filer: `index.html`, `STATUS.md`, `HANDOVER-NEXT-CHAT.md`; ny asset `assets/byggkalk-app-start.webp`.
+- GitHub branch HEAD är verifierad på ovanstående commit. GitHub rapporterar inga status checks. Cloudflare Preview har ännu inte verifierats för den här committen.
+
 ## Arbetsregler
 1. Endast byggkalk-hemsida-fortsatt-utveckling.
 2. Ingen ändring av main, byggkalk-hemsida-v1, Cloudflare Production, byggkalk.se eller DNS.
