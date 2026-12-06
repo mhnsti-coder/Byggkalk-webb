@@ -343,3 +343,15 @@ Fortsätt med nästa funktion när användaren har laddat upp dess bild(er) till
 - Funktionerna är två separata boxar, inte en gemensam Projektarkiv-funktion.
 - HTML-commit `5cab94ee7b17e9c2ce2f572db2fb67d9f468f24e`; `funktioner.html` blob `e79d61d36d96260424b5d2b10ff86f4bb1ca6019`. GitHub verifierat för båda panelerna, bilderna och hotspots.
 - Cloudflare Preview för denna commit är inte verifierad.
+
+
+## Så fungerar det – videospelare tillagd (6 december 2026, kväll)
+- Användarens önskemål: startsidans befintliga box Så fungerar det ska öppna en egen sida i samma visuella stil som övriga undersidor. Den sidan ska visa videon när besökaren själv väljer att starta den.
+- Startsidan index.html innehöll redan länken till /sa-fungerar-det.html; den behövde därför inte ändras.
+- Videofilen finns i repo-roten på arbetsgrenen: ByggKalk_Fonster_Dorrar_stillbildssekvens_v9.mp4, blob beae353f880db8c70dcb289fb9efb42f385d09c1, storlek 17 749 085 byte. Den laddades upp i commit cf3b7e350dd4e99e5fcbcc5a5f4ee697d982d9ba.
+- Ny sida sa-fungerar-det.html skapad i commit 88da94a3dc6a8a0b9fbf3d017f3de8aefe1e09bb, aktuell blob bd5d27a388831dfaf340a0699c7d54fa8d17df37.
+- Sidan återanvänder webbplatsens gemensamma header, navigering, sidfot, typsnitt och färgprofil. Den innehåller en responsiv HTML5-videospelare med kontroller och playsinline. Ingen autoplay och ingen loop – besökaren startar själv videon.
+- Sidans egna CSS-regler är tillagda sist i style.css, commit f9d76b45adf36c578bae2fcf38b880f122cf2c85, aktuell blob ead3e7270f73e3a2f09b4900763939e453a6a889.
+- Branch HEAD efter kodändringarna: f9d76b45adf36c578bae2fcf38b880f122cf2c85.
+- GitHub har verifierats för HTML, CSS och videofilens exakta sökväg. Cloudflare Preview och faktisk videouppspelning i webbläsare är ännu INTE verifierade. Testa först när deployment för denna branch HEAD är klar.
+- Skyddsräcken: endast webbplatsen och grenen byggkalk-aterstallning-varm. Ingen ändring av startsidans layout, main, produktion, DNS, Cloudflare production settings eller app/Supabase.
