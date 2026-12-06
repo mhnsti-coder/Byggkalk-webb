@@ -401,3 +401,47 @@ Fyra funktioner är inlagda:
 - Rör inte appen, appkod, Supabase, tabeller, Edge Functions, Auth eller data.
 - Ändra inte main, produktion/byggkalk.se, DNS, MX/SPF/DKIM/DMARC eller Cloudflare production settings.
 - Behåll startsidans godkända utseende. Gör inga andra sidändringar utan uttrycklig instruktion.
+
+
+---
+
+# ÖVERLÄMNING – NY STARTPUNKT: Startsidan och fyra boxar klara (6 december 2026)
+
+## Avslutad deluppgift
+Användaren har bekräftat att alla fyra boxarna på startsidan är uppdaterade. Den här delen av hemsidebygget är klar och ska betraktas som avslutad tills användaren ger en ny instruktion.
+
+### De fyra boxarna och sidorna
+1. **Om ByggKalk** → /om-byggkalk.html
+2. **Så fungerar det** → /sa-fungerar-det.html
+3. **Utforska funktionerna** → /funktioner.html
+4. **Kontakt** → /kontakt.html
+
+Samtliga fyra målsidor finns verifierade i GitHub på rätt arbetsgren. Startsidan index.html hade redan länken till sa-fungerar-det.html och behövde inte ändras för den uppgiften.
+
+## Så fungerar det – videon
+- Sidan sa-fungerar-det.html är skapad i samma visuella profil som övriga undersidor.
+- Videokälla: /ByggKalk_Fonster_Dorrar_stillbildssekvens_v9.mp4 (repo-roten; 17 749 085 byte).
+- HTML5-spelare med controls, playsinline och preload=metadata.
+- Ingen autoplay och ingen loop. Besökaren startar själv videon.
+
+## Senaste deploymentstatus
+- Arbetsgren: byggkalk-aterstallning-varm.
+- Cloudflare Pages-check för HEAD 5b724e40dc907a16a460255bf96cae97a1da113c är completed/success – Deployed successfully.
+- Detta är Preview-deployment, inte publicering till byggkalk.se.
+- Manuell kontroll av faktisk videouppspelning på användarens iPhone är inte dokumenterad som utförd. Deployment-success ska inte beskrivas som bevis för att användaren redan har testat videon.
+
+## Nästa arbetspass – startinstruktion
+1. Läs först STATUS.md och denna HANDOVER-NEXT-CHAT.md.
+2. Kontrollera aktuell branch HEAD och Cloudflare Preview-status innan kodändringar.
+3. Använd denna avstämning som startpunkt: startsidan och de fyra boxarna är klara.
+4. Ändra inte de fyra sidorna eller startsidans godkända layout om inte användaren uttryckligen ber om det.
+5. Fråga inte användaren att upprepa beslut som redan dokumenterats. Ta nästa uppgift från användarens nya instruktion.
+
+## Hårda skyddsräcken
+- Repo: mhnsti-coder/Byggkalk-webb.
+- Arbeta endast på byggkalk-aterstallning-varm.
+- Ändra aldrig main eller produktionssajten byggkalk.se utan ett separat, uttryckligt beslut.
+- Rör inte Cloudflare production settings, DNS eller e-postposter (MX/SPF/DKIM/DMARC).
+- Rör inte appen, appkod, Supabase, Auth, databastabeller, Edge Functions eller användardata.
+- Behåll användarens godkända visuella profil och layout. Gör endast avgränsade ändringar enligt nästa instruktion.
+
