@@ -455,3 +455,24 @@ Användaren vill kunna följa hur många som besöker ByggKalks hemsida. Lägg t
 - [ ] Undersök om trafik till enskilda funktionssidor kan följas, så vi ser vilka funktioner som intresserar besökarna mest.
 - Gör inte aktiveringen på Preview nu; avvakta produktion så testtrafik inte blandas med riktiga besök.
 - Cloudflare Web Analytics är föreslagen lösning eftersom webbplatsen redan ligger hos Cloudflare. Verifiera aktuell meny/aktivering när det blir dags.
+
+
+---
+
+## Senaste ändringar – ByggKalks budskap och igenkänning (6 december 2026)
+
+### Användarens godkända ändringar
+1. Sidfotens gamla formulering **”Byggkunskap på kundens sida.”** ska inte användas för ByggKalk. Den är ersatt på samtliga fem webbplatssidor med:
+   **”Smarta beräkningar. Enklare byggprojekt.”**
+2. På `om-byggkalk.html`, under **01 VÅR IDÉ**, har ett nytt stycke lagts in efter ingressen:
+   ”Vi vet hur det ofta ser ut ute på bygget. En brädbit får agera anteckningsblock, måtten skrivs ner lite snabbt och beräkningarna får göras när tillfälle ges. Det fungerar – men det kan lätt bli både rörigt och tidskrävande.”
+   Detta ska ge igenkänning från snickarens vardag utan att göra tonen skämtsam eller oprofessionell.
+
+### Berörda filer
+- `index.html`
+- `om-byggkalk.html`
+- `sa-fungerar-det.html`
+- `funktioner.html`
+- `kontakt.html`
+
+Alla ändringar är gjorda på arbetsgrenen `byggkalk-aterstallning-varm`. Ändra inte `main` eller produktion. Cloudflare Preview och visuell kontroll av dessa textändringar återstår.
