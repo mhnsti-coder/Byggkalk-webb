@@ -46,3 +46,7 @@ Bygg en i taget efter användarens feedback på Om ByggKalk. Använd riktiga app
 - Var tydlig med vad som är kodat, deployat och manuellt testat.
 - Uppdatera STATUS och HANDOVER efter varje arbetspass.
 - Nästa chatt börjar med att läsa dessa filer och verifiera aktuell branch head och deployment.
+
+
+## Mobiljustering – Om ByggKalk
+Efter användarens skärmbild identifierades för stort vertikalt mellanrum mellan ”Vad vi vill” och ”Vår ambition”. Orsak: mobilens 72 px bottom-padding i about-purpose staplades med 72 px top-padding i about-principle, plus stor dekorativ BK-markör. CSS justerad i commit `3b78f06aaed6dca4d10c78df7b0c801418df0608`: purpose bottom-padding 34 px, principle top-padding 32 px, BK-markör mindre (68 px) och med mindre marginal. Kontrollera ny deployment och be användaren granska mobilflödet.
