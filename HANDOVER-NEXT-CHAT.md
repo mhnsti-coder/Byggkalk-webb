@@ -195,3 +195,16 @@ Börja nästa arbetspass här. Läs även senaste avsnittet i `STATUS.md`.
 - Användaren har endast mobil. Undvik terminal-/desktopinstruktioner.
 - Säg inte att formuläret är borttaget förrän ändringen är committad och Preview har kontrollerats.
 - Användaren är med rätta mycket besviken efter lång felsökning. Var saklig, ta ansvar och undvik löften eller spekulativa sidospår.
+
+
+## Kontaktformuläret avvecklat – e-postlänk kvar (6 december 2026)
+- Användarens beslut: kontaktsidan ska endast visa e-postadressen som kontaktväg. Inget formulär.
+- Genomfört enbart i webbplatsrepot på grenen `byggkalk-aterstallning-varm`.
+- `kontakt.html`: formuläret borttaget. Sidan har kvar gemensam header, navigation, footer och kontaktadressen `micke@byggkalk.se` som klickbar `mailto:`-länk.
+- `script.js`: den separata submit-hanteraren för kontaktformuläret borttagen. Mobilmeny och årtalshantering kvar.
+- `style.css`: formulärspecifika stilar borttagna och ersatta med enkel layout för e-postkontakt.
+- `functions/api/contact.js`: borttagen från webbplatsens repo; endpointen `/api/contact` ska därmed inte längre finnas i nya Pages-deployments.
+- Bekräftat i GitHub på arbetsgrenen: `kontakt.html` saknar formulär, `script.js` saknar contactForm-handler, `style.css` saknar formulärstilar och `functions/api/contact.js` returnerar 404.
+- Ändringen är kodad och committad. Cloudflare Preview-deployment och den renderade sidan är ännu inte oberoende verifierade; kontrollera branch-preview innan den beskrivs som live.
+- Scope: endast webbplatsrepo och denna arbetsgren. Ingen ändring i ByggKalk-appen, appkod, Supabase, databaser, Auth, behörigheter, `main`, Production, DNS eller e-postposter.
+- Lämna eventuell befintlig separat Supabase-tabell och Edge Function orörda.
