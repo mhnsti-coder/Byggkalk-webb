@@ -182,3 +182,14 @@ Användaren har beslutat att lägga ned kontaktformuläret helt efter upprepade 
 - Be inte användaren upprepa tidigare Cloudflare-kontroller eller skapa/rotera API-nycklar.
 - Användaren arbetar från mobil. Gör själv allt som kan göras via GitHub-verktygen och be bara om en konkret nödvändig åtgärd.
 - Håll isär beslutad nedläggning, genomförd kodändring och verifierad Preview.
+
+
+## Kontaktformuläret avvecklat – e-post är enda kontaktvägen (6 december 2026)
+- På arbetsgrenen `byggkalk-aterstallning-varm` har formuläret tagits bort från `kontakt.html`. Kontaktsidan visar nu en enkel klickbar e-postlänk till `micke@byggkalk.se`.
+- Formulärets submit-hanterare har tagits bort ur `script.js`. Den formulärspecifika CSS:en har ersatts med enklare kontaktlayout i `style.css`.
+- Pages Function `functions/api/contact.js` har tagits bort. Därmed finns inte längre någon webbplatsroute för `/api/contact` i källkoden.
+- Gemensam mobilmeny, sidhuvud, sidfot och övriga JavaScript-funktioner har behållits.
+- Supabase-tabellen `website_contact_messages` och Edge Function `website-contact-inbox` har lämnats helt orörda. Ingen appkod eller appdata har ändrats.
+- Ändringarna är committade fil för fil på arbetsgrenen. Preview-deployment och visuell kontroll av den publicerade previewn är ännu inte verifierade; skilj detta från att koden är ändrad i GitHub.
+- Senaste kodcommits: HTML `771d4c66b49ec841bae4e116ae81152bcec37d5b`, JavaScript `69d6c06c005fd2f677633da37e4661a3c20bb03f`, CSS `65efadd6749dacd2b1f2c0195c0fc7e6021761b9`, borttagen Pages Function `3fa1891e3e8b96d77bf4d8e22e4be399b29c58d7`.
+- Skyddsregler gäller: rör inte `main`, Production, DNS, e-postposter eller appens/Supabases miljö.
