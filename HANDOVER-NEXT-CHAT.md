@@ -313,3 +313,12 @@ Fyra funktioner är inlagda:
 - Var konkret och gör arbetet noggrant. Inga sidospår till appen.
 - Gör inte större omdesign av redan godkänd layout utan att användaren ber om det.
 - Nästa naturliga arbete är nästa funktion efter Takberäkning, när användarens nästa originalbild finns i GitHub.
+
+
+## Fortsättning efter funktion 05 – Staket (6 december 2026)
+- Funktion 05 är nu tillagd i `funktioner.html`: **Staket & panel med lockläkt**.
+- Originalbild `IMG_2344.jpeg` verifierad i repo-roten, blob `523e65ac35687dd3aa0c6f0b4d6cd815cbd3c151`.
+- Hotspot `fence-detail` öppnar modalen; texten beskriver de två valen, staketets indata, materialresultat och PDF-underlag.
+- Funktionell commit: `d261487d8875e1095c0dec17b9d23ea74f2eb6cd`; `funktioner.html` blob `295f6b2bb7bc6fe3657aebb4cda30cad8b4d60b0`.
+- STATUS.md har uppdaterats efteråt. Cloudflare Preview för kodcommitten är inte verifierad.
+- Nästa steg: invänta användarens nästa originalbild(er) i GitHub och fortsätt en funktion i taget enligt arbetsflödet ovan.
