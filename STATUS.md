@@ -73,6 +73,16 @@ Koden kräver Cloudflare Pages secret med namnet RESEND_API_KEY. Det är inte be
 - Kontrollera avsändarbehörighet i Resend innan test.
 - Formuläret får inte beskrivas som fungerande förrän ett test skickats från den publicerade Preview-versionen och mejlet har kommit fram.
 
+## Senaste utvecklingsarbete – första visuella omarbetningen 2026-12-06
+- index.html och style.css har byggts om på utvecklingsgrenen för en mer välkomnande och professionell presentationshemsida.
+- Ny struktur: tydligare hero, praktisk introduktion, trestegsbeskrivning, verktygslåda med tio verktyg, varumärkes-/löftessektion och kontakt.
+- Designen använder ljus varm grund, vit yta, grafittext, röda accenter och diskreta gulddetaljer. Den är responsiv och har mobilmeny.
+- Befintligt script.js är bevarat för mobilmeny, verktygspopups och kontaktformulär. Kontakt-endpointen och functions/api/contact.js har inte ändrats.
+- Den befintliga icon.svg (hus-/kalkylator-symbol i svart, guld och rött) används i sidhuvud, hero, varumärkesyta och sidfot tillsammans med ordmärket ByggKalk.
+- Statisk kontroll: 10 verktygskort har matchande popupnycklar; inga duplicerade HTML-id:n hittades; kontaktformulärets endpoint är oförändrad.
+- Kodändringarna är committade på byggkalk-hemsida-fortsatt-utveckling. Cloudflare Preview-deployment och visuell kontroll av den nya versionen väntar fortfarande.
+- byggkalk.se och Cloudflare Production har inte ändrats.
+
 ## Verifieringsstatus per 2026-12-06
 - Cloudflare Workers & Pages visar projektet byggkalk-webb.
 - Cloudflare Deployments visar både en rad märkt Preview och en rad märkt Production.
