@@ -43,8 +43,8 @@
 .about-kicker,.about-section-label{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.2em}
 .about-kicker>span{width:26px;height:1px;background:var(--red)}
 .about-hero-grid{display:grid;grid-template-columns:1.05fr .75fr;align-items:center;gap:8%;margin-top:32px}
-.about-heading h1,.about-story h2,.about-purpose h2,.about-principle h2,.about-bottom h2{font-family:Manrope,sans-serif;font-size:clamp(48px,5.5vw,74px);line-height:1.02;letter-spacing:-.07em;font-weight:800;margin:0}
-.about-heading h1 em,.about-story h2 em,.about-purpose h2 em,.about-principle h2 em,.about-bottom h2 em{font-style:normal;color:var(--gold)}
+.about-heading h1,.about-story h2,.about-purpose h2,.about-principle h2{font-family:Manrope,sans-serif;font-size:clamp(48px,5.5vw,74px);line-height:1.02;letter-spacing:-.07em;font-weight:800;margin:0}
+.about-heading h1 em,.about-story h2 em,.about-purpose h2 em,.about-principle h2 em em{font-style:normal;color:var(--gold)}
 .about-heading>p{max-width:490px;margin:24px 0 0;color:#b8b9b6;font-size:16px;line-height:1.85}
 .about-emblem{width:min(100%,360px);aspect-ratio:1.08;justify-self:end;display:grid;place-items:center;position:relative;border:1px solid #a68a5633;background:radial-gradient(ellipse at center,#25231f 0%,#17191b 65%,#131416 100%);box-shadow:0 25px 70px #0007}
 .about-emblem:before{content:"";position:absolute;inset:15px;border:1px solid #c5a15a24}
@@ -100,7 +100,4 @@
 .about-principle-mark{font-size:110px;line-height:.9}
 .about-principle h2{margin-bottom:17px}
 .about-principle-copy>p{font-size:12px}
-.about-bottom{padding:62px 22px 68px}
-.about-bottom h2{font-size:clamp(47px,11vw,60px)}
-.about-bottom>p:not(.about-kicker){font-size:12px}
 }
