@@ -30,7 +30,9 @@ Verifiera detaljer mot den verkliga appen innan du beskriver specifika funktione
 - Formuleringarna undviker påståenden om företagshistoria, teamstorlek eller andra obekräftade fakta.
 - Tillhörande responsiv CSS finns sist i `style.css` under kommentaren About ByggKalk page.
 - Befintligt `script.js` hanterar mobilmenyn på sidan.
-- Nästa steg är att kontrollera Cloudflare-deployment och be användaren granska sidan.
+- Ett oombett avslutande kampanj-/CTA-block med rubriken ”Räkna rätt. Beställ rätt.” och knapp till Funktioner togs bort efter användarens invändning. Om-sidan ska nu gå från avsnittet ”Vår ambition” direkt till gemensam sidfot.
+- Borttagningens commits: `3b1abcce6a75817089a2e8bde4efa0fb292c2928` (HTML) och `b2d5fcf0c566ed08b3d197c3b10436f92dc31a59` (CSS).
+- Kontrollera Cloudflare-deployment för aktuell branch head och låt användaren granska den korrigerade sidan.
 
 ## Återstående undersidor
 - `sa-fungerar-det.html`
