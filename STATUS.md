@@ -193,3 +193,16 @@ Användaren har beslutat att lägga ned kontaktformuläret helt efter upprepade 
 - Ändringarna är committade fil för fil på arbetsgrenen. Preview-deployment och visuell kontroll av den publicerade previewn är ännu inte verifierade; skilj detta från att koden är ändrad i GitHub.
 - Senaste kodcommits: HTML `771d4c66b49ec841bae4e116ae81152bcec37d5b`, JavaScript `69d6c06c005fd2f677633da37e4661a3c20bb03f`, CSS `65efadd6749dacd2b1f2c0195c0fc7e6021761b9`, borttagen Pages Function `3fa1891e3e8b96d77bf4d8e22e4be399b29c58d7`.
 - Skyddsregler gäller: rör inte `main`, Production, DNS, e-postposter eller appens/Supabases miljö.
+
+
+## Kontaktformuläret avvecklat – e-postlänk kvar (6 december 2026)
+- Användarens beslut: kontaktsidan ska endast visa e-postadressen som kontaktväg. Inget formulär.
+- Genomfört enbart i webbplatsrepot på grenen `byggkalk-aterstallning-varm`.
+- `kontakt.html`: formuläret borttaget. Sidan har kvar gemensam header, navigation, footer och kontaktadressen `micke@byggkalk.se` som klickbar `mailto:`-länk.
+- `script.js`: den separata submit-hanteraren för kontaktformuläret borttagen. Mobilmeny och årtalshantering kvar.
+- `style.css`: formulärspecifika stilar borttagna och ersatta med enkel layout för e-postkontakt.
+- `functions/api/contact.js`: borttagen från webbplatsens repo; endpointen `/api/contact` ska därmed inte längre finnas i nya Pages-deployments.
+- Bekräftat i GitHub på arbetsgrenen: `kontakt.html` saknar formulär, `script.js` saknar contactForm-handler, `style.css` saknar formulärstilar och `functions/api/contact.js` returnerar 404.
+- Ändringen är kodad och committad. Cloudflare Preview-deployment och den renderade sidan är ännu inte oberoende verifierade; kontrollera branch-preview innan den beskrivs som live.
+- Scope: endast webbplatsrepo och denna arbetsgren. Ingen ändring i ByggKalk-appen, appkod, Supabase, databaser, Auth, behörigheter, `main`, Production, DNS eller e-postposter.
+- Lämna eventuell befintlig separat Supabase-tabell och Edge Function orörda.
