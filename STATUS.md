@@ -76,3 +76,13 @@ Användaren har godkänt sidan ”Om ByggKalk” som klar: enkel, snygg och utan
 - Preview: https://878f4732.byggkalk-webb.pages.dev/om-byggkalk.html
 - Stabil branch preview: https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev/om-byggkalk.html
 - Användaren har visuellt granskat den färdiga versionen och godkänt den. Sidan är klar; gör inga fler ändringar utan ny instruktion.
+
+
+## Kontaktformulär – första implementationen
+- Ny kontaktsida: `kontakt.html`, med samma svart/röd/guld-profil, gemensam header/footer och responsiv layout.
+- Fält: namn, e-post, ämne, meddelande samt dolt honeypot-fält för spam.
+- `script.js` skickar formuläret som JSON till `/api/contact`, visar skickar-/lyckades-/felstatus och låser skicka-knappen under sändning.
+- Befintlig Cloudflare Pages Function `functions/api/contact.js` validerar innehåll och skickar via Resend till `micke@byggkalk.se` från `kontakt@byggkalk.se` med svar till avsändarens e-postadress.
+- Koden är incheckad på arbetsgrenen. Cloudflare-check för kodcommit `0a45c34158045a9c90863923d1201c6302efd912` var `in_progress` vid senaste kontroll.
+- Viktigt: Cloudflare Pages secret `RESEND_API_KEY` och Resend-domän/sändaradress är inte verifierade från denna arbetsmiljö. Om nyckeln saknas svarar API:t med 503 och formuläret visar ett fel. E-postleverans får inte beskrivas som testad förrän ett verkligt provmeddelande kommit fram.
+- Nästa steg: invänta deployment, öppna kontaktsidan på branch preview, kontrollera formulärvalidering och API-svar. Därefter verifiera att `RESEND_API_KEY` finns i Cloudflare Pages Environment Variables/Secrets för rätt miljö och genomför ett testmeddelande. Be aldrig användaren klistra in nyckeln i chatten.
