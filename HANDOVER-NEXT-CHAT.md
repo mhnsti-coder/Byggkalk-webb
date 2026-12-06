@@ -350,3 +350,13 @@ Fyra funktioner är inlagda:
 - Kodcommit `a190852a14b05e519fbe9eadb7c38d6c74f7bef8`; `funktioner.html` blob `2393a89260820b693b077f8119bf0f72d8533ccb`.
 - GitHub verifierat. Cloudflare Preview för denna commit ej verifierad. STATUS.md uppdaterad efter kodcommitten.
 - Fortsätt en funktion i taget med användarens originalbilder på aktuell arbetsgren. Endast hemsidan; rör inte app, Supabase, main eller produktion.
+
+
+## Senaste tillägg – Funktion 09 Projektarkiv och Funktion 10 Sparade beräkningar (6 december 2026)
+- Användaren ville ha de två sista boxarna separata och uppdaterade i samma arbetspass.
+- Funktion 09 **Projektarkiv**: egen hotspot/modal `projects-detail`, originalbild `/IMG_2351.jpeg`; skapa projekt med projektnamn, kund, adress, anteckningar; lista och öppna sparade projekt.
+- Funktion 10 **Sparade beräkningar**: egen hotspot/modal `saved-detail`, originalbild `/IMG_2352.jpeg`; sök, se namn/typ/datum, PDF/utskrift, JSON-export, ta bort post, gemensam arbetsyta för behöriga medlemmar.
+- Bilderna är verifierade i repo-roten: IMG_2351 blob `73339e89b4c53570227138fe84161860e80632d7`; IMG_2352 blob `a8a8894b0bec3c66c878c04d3dfaf8f04c1ae3eb`.
+- HTML-commit `5cab94ee7b17e9c2ce2f572db2fb67d9f468f24e`; `funktioner.html` blob `e79d61d36d96260424b5d2b10ff86f4bb1ca6019`. GitHub verifierat för båda panelerna, bilderna och hotspots.
+- STATUS.md uppdaterad efter HTML-commiten. Cloudflare Preview för denna commit ej verifierad.
+- Därmed är tio funktioner inlagda på Funktioner-sidan. Fortsätt endast med ytterligare ändringar efter användarens instruktion; en funktion i taget. Endast hemsidan och aktuell branch, aldrig app/Supabase/main/produktion.
