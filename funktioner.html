@@ -31,6 +31,7 @@
 .feature-hotspot-window{left:51%;width:44.5%}
 .feature-hotspot-framing{left:4.7%;top:29.2%;width:44.5%;height:15.5%}
 .feature-hotspot-roof{left:51%;top:29.2%;width:44.5%;height:15.5%}
+.feature-hotspot-fence{left:4.7%;top:46.4%;width:44.5%;height:15.5%}
 .feature-detail-images{display:grid;gap:14px;max-height:78vh;overflow:auto}
 .feature-detail-images img{max-height:none;object-fit:contain}
 @media(max-width:760px){.feature-detail-images{max-height:55dvh}.feature-detail-images img{max-height:none}}
@@ -113,6 +114,7 @@
         <button class="feature-hotspot feature-hotspot-window" type="button" aria-label="Visa information om Fönster och dörrar" aria-controls="windows-detail" aria-expanded="false"></button>
         <button class="feature-hotspot feature-hotspot-framing" type="button" aria-label="Visa information om Reglar, stomme och panel" aria-controls="framing-detail" aria-expanded="false"></button>
         <button class="feature-hotspot feature-hotspot-roof" type="button" aria-label="Visa information om Takberäkning" aria-controls="roof-detail" aria-expanded="false"></button>
+        <button class="feature-hotspot feature-hotspot-fence" type="button" aria-label="Visa information om Staket och panel med lockläkt" aria-controls="fence-detail" aria-expanded="false"></button>
       </div>
       <figcaption class="feature-hint">Tryck på Materialåtgång i bilden för att läsa mer.</figcaption>
     </figure>
@@ -180,6 +182,19 @@
           <p>Beräkna material till taket – takpannor, nock, läkt och råspont. Välj takpannetyp och ange vilket underlag du har eller om du själv vill ange takmåtten.</p>
           <p>Fyll i nocklängd och måttet från takfot till nock. Välj sedan längder för ströläkt, bärläkt, lös råspont och råspontlucka.</p>
           <p>Tryck på <strong>Visa resultat</strong> för att få fram beräkningen direkt i verktyget.</p>
+          <button class="feature-detail-close" type="button">Stäng</button>
+        </div>
+      </div>
+    </section>
+    <section class="feature-detail" id="fence-detail" aria-labelledby="fence-detail-title" aria-hidden="true">
+      <div class="feature-detail-card" role="dialog" aria-modal="true">
+        <img src="/IMG_2344.jpeg" alt="Skärmbild av staketberäkningen med val mellan staket och panel med lockläkt samt mått för längd, höjd, brädbredd och mellanrum">
+        <div>
+          <span class="feature-number">VERKTYG 05</span>
+          <h3 id="fence-detail-title">Staket &amp; panel med lockläkt</h3>
+          <p>Beräkna materialåtgång för ett stående staket eller välj alternativet panel med lockläkt. Du väljer konstruktion och fyller i måtten för beräkningen.</p>
+          <p>För staketet anger du bland annat längd och höjd, brädans bredd, fritt mellanrum, inköpslängd och spill.</p>
+          <p>Resultatet visar beräknad materialåtgång och du kan skapa ett PDF-underlag.</p>
           <button class="feature-detail-close" type="button">Stäng</button>
         </div>
       </div>
