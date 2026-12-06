@@ -37,7 +37,8 @@ Verifiera appens exakta funktioner innan detaljerade funktionspåståenden publi
 - Sidan innehåller länkar vidare till Så fungerar det och Funktioner.
 - CSS för sidan ligger i slutet av `style.css` under kommentaren About ByggKalk page.
 - Mobilmenyn återanvänder befintligt `script.js`.
-- Sidan är kodad men ännu inte manuellt granskad av användaren. Deploymentstatus ska kontrolleras via Cloudflare-check för aktuell branch head.
+- Användaren reagerade på ett extra avslutande kampanj-/CTA-block (”Räkna rätt. Beställ rätt.” med knapp till Funktioner) som inte hörde hemma på Om-sidan. Blocket och dess CSS har tagits bort i commits `3b1abcce6a75817089a2e8bde4efa0fb292c2928` och `b2d5fcf0c566ed08b3d197c3b10436f92dc31a59`.
+- Sidan ska avslutas efter avsnittet ”Vår ambition” och därefter gå direkt till den gemensamma sidfoten. Användaren har ännu inte granskat den korrigerade versionen. Kontrollera deployment för aktuell branch head.
 
 ## Övriga undersidor
 - `sa-fungerar-det.html` – ännu inte skapad.
