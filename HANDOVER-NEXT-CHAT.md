@@ -2,51 +2,47 @@
 
 Läs denna fil och `STATUS.md` i början av nästa chatt. Verifiera aktuell branch head, filinnehåll och Cloudflare-status innan du gör ändringar.
 
-## 1. Repo och verifierat nuläge
+## Repo och miljö
 - Repo: `mhnsti-coder/Byggkalk-webb`
 - Arbetsgren: `byggkalk-aterstallning-varm`
-- Branch head vid senaste avstämning: `538f2e5c8c5447e72483af5c185dbb21fbd40514`
+- Branch head vid senaste avstämning: `6ac46b28f7a7979ba0508ec282bcebce214ed859`
 - Cloudflare Pages-projekt: `byggkalk-webb`
-- Senaste Cloudflare-check: ID `146010206084`, completed / success.
-- Specifik deployment-preview: https://79fa6fcb.byggkalk-webb.pages.dev
+- Senaste verifierade Cloudflare-check för startsidans kod: `146010206084`, completed / success.
+- Deployment-preview: https://79fa6fcb.byggkalk-webb.pages.dev
 - Stabil branch preview: https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev
-- Produktion `https://byggkalk.se` är orörd. `main` och DNS är orörda.
+- Produktion `https://byggkalk.se` är orörd; `main` och DNS är orörda.
 
-## 2. Startsidan är godkänd som grund
-Användaren har granskat mobilvyn och sagt: den ser bättre ut, är enkel, snygg och talar om vad ByggKalk gör. Senare bekräftade användaren att den nuvarande startsidan ser bra ut. Behåll denna riktning. Återgå inte till en lång, scrollande startsida.
+## Startsidan är godkänd
+Användaren har granskat mobilvyn och bekräftat: sidan ser bra ut, är enkel, snygg och talar om vad ByggKalk gör. Behåll den kompakta, logotypcentrerade förstasidan. Återgå inte till en lång scrollande startsida.
 
-Nuvarande uttryck:
-- Logotypbilden som huvudmotiv.
-- Svart grund med röda och guldfärgade detaljer.
-- Kort och tydligt huvudbudskap: ”Räkna rätt. Beställ rätt.”
+- Logotypbilden är huvudmotiv.
+- Svart bas med röda och guldfärgade detaljer.
+- Huvudbudskap: ”Räkna rätt. Beställ rätt.”
 - Kort förklaring om materialåtgång, materiallistor och PDF-underlag till bygghandeln.
-- Fyra tydliga navigeringsval: Om ByggKalk, Så fungerar det, Utforska funktionerna, Kontakt.
+- Menyval: Om ByggKalk, Så fungerar det, Utforska funktionerna, Kontakt.
 
-## 3. Vad ByggKalk faktiskt är
-ByggKalk är en materialkalkylator och hjälp för byggvardagen – inte ett planeringsverktyg. Användarens beskrivning av nyttan:
+## Produktdefinition
+ByggKalk är en materialkalkylator och ett hjälpmedel för byggvardagen – inte ett planeringsverktyg. Enligt användaren ska den hjälpa till att:
 - Beräkna materialåtgång.
 - Förenkla vardagen.
-- Få ut listor med hur mycket material som går åt.
-- Ta fram ett beställningsunderlag till bygghandeln.
-- För fönsterbeställning: en snygg PDF med husets fasad, fönster och dörrar uppmärkta på bilden, tillsammans med mått och en lista.
+- Ta fram listor över materialmängder.
+- Ge användaren ett färdigt och tydligt underlag till bygghandeln.
+- För fönster-/dörrbeställning skapa en snygg PDF med husets fasadbild, fönster och dörrar uppmärkta på bilden samt mått och en lista.
 
-Denna beskrivning är användarens produktdefinition. Verifiera appens exakta funktioner och detaljer innan du skriver fördjupade funktionsbeskrivningar eller lovar specifika egenskaper.
+Detta är användarens beskrivning av produkten. Verifiera exakt appfunktionalitet innan detaljerade påståenden publiceras.
 
-## 4. Undersidor återstår
-Startsidan länkar till `om-byggkalk.html`, `sa-fungerar-det.html`, `funktioner.html` och `kontakt.html`. Dessa sidor är ännu inte skapade. Länkarna är alltså avsedda navigeringsmål, inte färdiga sidor.
+## Undersidor återstår
+Startsidan länkar till `om-byggkalk.html`, `sa-fungerar-det.html`, `funktioner.html` och `kontakt.html`. Dessa undersidor är ännu inte skapade. Nästa arbetsfas är att gå igenom den faktiska appen och bygga separata sidor, en i taget:
+1. Om ByggKalk.
+2. Så fungerar det.
+3. Funktioner (beräkningsverktyg, materiallistor, fönster-/dörr-PDF).
+4. Kontakt.
 
-Nästa arbetsordning:
-1. Gå igenom den faktiska appen och dokumentera vad som finns.
-2. Skapa sidan ”Om ByggKalk”.
-3. Skapa ”Så fungerar det” med verkliga appbilder.
-4. Skapa ”Funktioner” med verifierade beräkningsverktyg, materiallistor och fönster-/dörr-PDF.
-5. Skapa kontaktsidan.
+Använd riktiga skärmbilder från appen, inte påhittade skärmbilder.
 
-Använd riktiga skärmbilder från appen. Presentera inte CSS-mockups eller genererade illustrationer som riktiga skärmbilder.
-
-## 5. Arbetsregler och säkerhet
-- Arbeta bara på `byggkalk-aterstallning-varm`.
+## Säkerhets- och arbetsregler
+- Arbeta endast på `byggkalk-aterstallning-varm`.
 - Ändra inte `main`, `byggkalk.se`, DNS, MX/SPF/DKIM/DMARC eller Cloudflare production settings utan uttryckligt godkännande.
-- Skilj mellan implementerad kod, lyckad deployment och manuellt testad funktion.
+- Skilj mellan kodad, deployad och manuellt testad.
 - Uppdatera alltid `STATUS.md` och `HANDOVER-NEXT-CHAT.md` efter arbetspass och före överlämning.
-- Nästa chatt börjar med att läsa dessa filer och kontrollera aktuell GitHub-branch och Cloudflare-deployment.
+- Nästa chatt börjar med att läsa filerna och kontrollera aktuell GitHub-branch och Cloudflare-deployment.
