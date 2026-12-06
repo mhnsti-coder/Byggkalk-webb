@@ -35,6 +35,8 @@
 .feature-hotspot-facade{left:51%;top:46.4%;width:44.5%;height:15.5%}
 .feature-hotspot-deck{left:4.7%;top:63.6%;width:44.5%;height:15.5%}
 .feature-hotspot-trim{left:51%;top:63.6%;width:44.5%;height:15.5%}
+.feature-hotspot-projects{left:4.7%;top:80.8%;width:44.5%;height:15.5%}
+.feature-hotspot-saved{left:51%;top:80.8%;width:44.5%;height:15.5%}
 .feature-detail-images{display:grid;gap:14px;max-height:78vh;overflow:auto}
 .feature-detail-images img{max-height:none;object-fit:contain}
 @media(max-width:760px){.feature-detail-images{max-height:55dvh}.feature-detail-images img{max-height:none}}
@@ -121,6 +123,8 @@
         <button class="feature-hotspot feature-hotspot-facade" type="button" aria-label="Visa information om Fasad och panel" aria-controls="facade-detail" aria-expanded="false"></button>
         <button class="feature-hotspot feature-hotspot-deck" type="button" aria-label="Visa information om Trall" aria-controls="deck-detail" aria-expanded="false"></button>
         <button class="feature-hotspot feature-hotspot-trim" type="button" aria-label="Visa information om Smyg och foder" aria-controls="trim-detail" aria-expanded="false"></button>
+        <button class="feature-hotspot feature-hotspot-projects" type="button" aria-label="Visa information om Projektarkiv" aria-controls="projects-detail" aria-expanded="false"></button>
+        <button class="feature-hotspot feature-hotspot-saved" type="button" aria-label="Visa information om Sparade beräkningar" aria-controls="saved-detail" aria-expanded="false"></button>
       </div>
       <figcaption class="feature-hint">Tryck på Materialåtgång i bilden för att läsa mer.</figcaption>
     </figure>
@@ -240,6 +244,30 @@
           <p>Beräkna smyg och foder för fönster och dörrar. Välj typ och ange bredd, höjd och antal för varje öppning. Du väljer även foderbredd.</p>
           <p>Lägg till upp till 25 olika rader i samma beräkning. Påslaget visas per ifylld rad och inköpsförslaget räknar tillägget per fönster eller dörr.</p>
           <p>Beräkningsresultatet kan sammanställas i ett PDF-underlag eller skrivas ut.</p>
+          <button class="feature-detail-close" type="button">Stäng</button>
+        </div>
+      </div>
+    </section>
+    <section class="feature-detail" id="projects-detail" aria-labelledby="projects-detail-title" aria-hidden="true">
+      <div class="feature-detail-card" role="dialog" aria-modal="true">
+        <img src="/IMG_2351.jpeg" alt="Skärmbild av Projektarkiv där projekt skapas med projektnamn, kund, adress och anteckningar och sparade projekt visas">
+        <div>
+          <span class="feature-number">VERKTYG 09</span>
+          <h3 id="projects-detail-title">Projektarkiv</h3>
+          <p>Samla projektets uppgifter på ett ställe. Skapa ett projekt med projektnamn, kund, adress och egna anteckningar.</p>
+          <p>Sparade projekt visas i en lista där du kan välja ett projekt och öppna det igen. Projektarkivet samlar projektinformationen och hör ihop med arbetet med bland annat fasadbilder, fönster och dörrar.</p>
+          <button class="feature-detail-close" type="button">Stäng</button>
+        </div>
+      </div>
+    </section>
+    <section class="feature-detail" id="saved-detail" aria-labelledby="saved-detail-title" aria-hidden="true">
+      <div class="feature-detail-card" role="dialog" aria-modal="true">
+        <img src="/IMG_2352.jpeg" alt="Skärmbild av företagets arkiv med sparade beräkningar, sökfält, PDF, JSON-export och möjlighet att ta bort poster">
+        <div>
+          <span class="feature-number">VERKTYG 10</span>
+          <h3 id="saved-detail-title">Sparade beräkningar</h3>
+          <p>Samla företagets sparade beräkningar i en gemensam arbetsyta. Sök bland beräkningarna och se namn, beräkningstyp och datum.</p>
+          <p>Du kan öppna PDF/utskrift, exportera beräkningar som JSON eller ta bort en sparad post. Arkivet kan nås av behöriga medlemmar på flera enheter.</p>
           <button class="feature-detail-close" type="button">Stäng</button>
         </div>
       </div>
