@@ -32,6 +32,26 @@
 .feature-detail-images{display:grid;gap:14px;max-height:78vh;overflow:auto}
 .feature-detail-images img{max-height:none;object-fit:contain}
 @media(max-width:760px){.feature-detail-images{max-height:55dvh}.feature-detail-images img{max-height:none}}
+.windows-detail-card{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto auto;align-items:start;gap:18px 24px;max-width:1120px}
+.windows-detail-heading{grid-column:1/-1}
+.windows-detail-heading h3{margin-bottom:0}
+.window-step{min-width:0;border:1px solid #393a3d;background:#111315;padding:12px}
+.window-step img{width:100%;height:clamp(280px,48vh,520px);max-height:none;object-fit:contain;object-position:center;background:#0b0c0e}
+.window-step-copy{padding:14px 5px 3px}
+.window-step-copy h4{font-family:Manrope,sans-serif;font-size:18px;line-height:1.3;margin:0 0 8px;color:#f2f0eb}
+.window-step-copy p{font-size:13px;line-height:1.75;margin:0;color:#b4b6b6}
+.windows-detail-note{grid-column:1/-1;margin:0!important}
+.windows-detail-card>.feature-detail-close{grid-column:1/-1;justify-self:start}
+@media(max-width:760px){
+.windows-detail-card{display:flex;flex-direction:column;gap:14px}
+.windows-detail-heading{width:100%}
+.window-step{width:100%;box-sizing:border-box;padding:8px}
+.window-step img{height:auto;max-height:48dvh}
+.window-step-copy{padding:11px 4px 3px}
+.window-step-copy h4{font-size:16px}
+.window-step-copy p{font-size:12px;line-height:1.65}
+.windows-detail-note{font-size:12px!important}
+}
 .feature-detail{display:none;position:fixed;z-index:1000;inset:0;box-sizing:border-box;padding:clamp(14px,3vw,30px);background:#08090af2;backdrop-filter:blur(8px);align-items:center;justify-content:center}
 .feature-detail.is-open{display:flex}
 .feature-detail-card{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr);gap:clamp(20px,3vw,38px);align-items:center;width:min(1080px,100%);max-height:100%;overflow:auto;padding:clamp(18px,3vw,34px);border:1px solid #514a3e;background:#17191b;box-shadow:0 24px 90px #000b}
@@ -110,20 +130,28 @@
         </div>
       </div>
     </section>
-    <section class="feature-detail" id="windows-detail" aria-labelledby="windows-detail-title" aria-hidden="true">
-      <div class="feature-detail-card" role="dialog" aria-modal="true">
-        <div class="feature-detail-images">
-          <img src="/IMG_2339.jpeg" alt="Projektväljaren där användaren skapar eller väljer ett projekt för fönster och dörrar">
-          <img src="/IMG_2340.jpeg" alt="Fasadfotografering där fönster och dörrar markeras och modulmått registreras">
-        </div>
-        <div>
+    <section class="feature-detail windows-detail" id="windows-detail" aria-labelledby="windows-detail-title" aria-hidden="true">
+      <div class="feature-detail-card windows-detail-card" role="dialog" aria-modal="true">
+        <div class="windows-detail-heading">
           <span class="feature-number">VERKTYG 02</span>
           <h3 id="windows-detail-title">Fönster &amp; dörrar</h3>
-          <p><strong>Steg 1 – Skapa projektet.</strong> Börja med att välja ett befintligt projekt eller skapa ett nytt. Den första bilden visar hur du kommer igång.</p>
-          <p><strong>Steg 2 – Fotografera och märk upp.</strong> När projektet är skapat går du vidare till nästa vy. Där fotograferar du husets fasader eller väljer befintliga bilder, markerar fönster och dörrar och anger modulmåtten för varje öppning.</p>
-          <p>Bilder och mått sparas i projektet. När du är klar kan du skapa en PDF som underlag.</p>
-          <button class="feature-detail-close" type="button">Stäng</button>
         </div>
+        <article class="window-step">
+          <img src="/IMG_2339.jpeg" alt="Projektväljaren där användaren skapar eller väljer ett projekt för fönster och dörrar">
+          <div class="window-step-copy">
+            <h4>Steg 1 – Skapa projektet</h4>
+            <p>Börja med att välja ett befintligt projekt eller skapa ett nytt. Det är här du kommer igång innan du går vidare till uppmätningen.</p>
+          </div>
+        </article>
+        <article class="window-step">
+          <img src="/IMG_2340.jpeg" alt="Fasadfotografering där fönster och dörrar markeras och modulmått registreras">
+          <div class="window-step-copy">
+            <h4>Steg 2 – Fotografera och märk upp</h4>
+            <p>När projektet är skapat går du vidare till nästa vy. Där fotograferar du husets fasader eller väljer befintliga bilder, markerar fönster och dörrar och anger modulmåtten för varje öppning.</p>
+          </div>
+        </article>
+        <p class="windows-detail-note">Bilder och mått sparas i projektet. När du är klar kan du skapa en PDF som underlag.</p>
+        <button class="feature-detail-close" type="button">Stäng</button>
       </div>
     </section>
   </section>
