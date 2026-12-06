@@ -309,3 +309,12 @@ Fortsätt med nästa funktion när användaren har laddat upp dess bild(er) till
 - Beskrivningen tar upp val mellan staket och panel med lockläkt, mått för stående staketbrädor (längd, höjd, bredd, mellanrum, inköpslängd och spill), resultat och PDF-underlag.
 - Funktionell commit: `d261487d8875e1095c0dec17b9d23ea74f2eb6cd`; `funktioner.html` blob `295f6b2bb7bc6fe3657aebb4cda30cad8b4d60b0`.
 - GitHub verifierat. Cloudflare Preview för denna commit ej verifierad.
+
+
+## Funktion 05 och 06 – Staket respektive Fasad & panel (6 december 2026)
+- Användarens förtydligande: Staket och Fasad & panel är två separata boxar/funktioner. Staket ska inte längre beskrivas som ett val mellan staket och panel med lockläkt.
+- **Funktion 05 – Staket:** använder den nya originalbilden `/IMG_2347.jpeg`. Texten beskriver enbart stående staketbrädor: staketets längd/höjd, brädans bredd, fritt mellanrum, inköpslängd, spill, antal brädor/täckbredd och PDF-underlag.
+- **Funktion 06 – Fasad & panel:** ny egen hotspot och modal med originalbilden `/IMG_2348.jpeg`. Texten beskriver väggens längd/höjd, panelbrädans bredd, fritt mellanrum, lockläktens bredd, spill samt separata inköpslängder för panelbrädor och lockläkt, resultat och PDF-underlag.
+- Båda originalbilderna verifierade i repo-roten: `IMG_2347.jpeg` blob `f3e6a6041c3ba39b24ed0ee6d5b8c391e8088eed`; `IMG_2348.jpeg` blob `4bbd20d7ed8248ae0682a567020a5ed40516924c`.
+- Ändringen är gjord endast i `funktioner.html`, commit `750c329b652200f4c9a118e9f85406a983d0e569`, blob `d62477e26f3882cb1615bbd776616b9da6a09ce0`. GitHub verifierat: rätt bilder, separata paneler och hotspot för Fasad & panel finns.
+- Cloudflare Preview för denna commit är inte verifierad.
