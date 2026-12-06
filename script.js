@@ -15,26 +15,3 @@ const manualSections=[
 ["sparade","Sparade beräkningar","Spara beräkningar så att du enkelt hittar tillbaka till dem. Ge underlaget ett eget namn och samla kalkylerna på ett ställe. Skapa en PDF att spara eller skriva ut."]
 ];
 if(manualDialog&&manualTitle&&manualContent){const map=new Map(manualSections.map(([id,title,body])=>[id,{title,body}]));document.querySelectorAll('[data-manual]').forEach(card=>card.addEventListener('click',()=>{const s=map.get(card.dataset.manual);if(!s)return;manualTitle.textContent=s.title;manualContent.textContent=s.body;manualDialog.showModal()}));manualDialog.querySelectorAll('.manual-close').forEach(b=>b.addEventListener('click',()=>manualDialog.close()));manualDialog.addEventListener('click',e=>{if(e.target===manualDialog)manualDialog.close()})}
-const contactForm=document.querySelector('#contact-form');
-if(contactForm){
-  const contactStatus=document.querySelector('#contact-status');
-  const contactSubmit=document.querySelector('#contact-submit');
-  contactForm.addEventListener('submit',async e=>{
-    e.preventDefault();
-    if(!contactForm.reportValidity())return;
-    if(contactSubmit)contactSubmit.disabled=true;
-    if(contactStatus){contactStatus.textContent='Skickar meddelandet…';contactStatus.className='contact-status'}
-    const data=Object.fromEntries(new FormData(contactForm).entries());
-    try{
-      const response=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
-      const result=await response.json().catch(()=>({}));
-      if(!response.ok)throw new Error(result.error||'Meddelandet kunde inte skickas just nu.');
-      contactForm.reset();
-      if(contactStatus){contactStatus.textContent='Tack! Ditt meddelande är skickat.';contactStatus.className='contact-status success'}
-    }catch(error){
-      if(contactStatus){contactStatus.textContent=error.message||'Något gick fel. Försök igen eller mejla micke@byggkalk.se.';contactStatus.className='contact-status error'}
-    }finally{
-      if(contactSubmit)contactSubmit.disabled=false;
-    }
-  });
-}
