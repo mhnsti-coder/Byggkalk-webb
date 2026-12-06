@@ -28,6 +28,10 @@
 .feature-screenshot-window img{position:absolute;top:-11.6%;left:0;display:block;width:100%;height:auto}
 .feature-hotspot{position:absolute;z-index:2;left:4.7%;top:12%;width:44.5%;height:15.5%;border:2px solid transparent;border-radius:13px;background:transparent;cursor:pointer}
 .feature-hotspot:hover,.feature-hotspot:focus-visible{border-color:var(--red);background:#d9343420;outline:none}
+.feature-hotspot-window{left:51%;width:44.5%}
+.feature-detail-images{display:grid;gap:14px;max-height:78vh;overflow:auto}
+.feature-detail-images img{max-height:none;object-fit:contain}
+@media(max-width:760px){.feature-detail-images{max-height:55dvh}.feature-detail-images img{max-height:none}}
 .feature-detail{display:none;position:fixed;z-index:1000;inset:0;box-sizing:border-box;padding:clamp(14px,3vw,30px);background:#08090af2;backdrop-filter:blur(8px);align-items:center;justify-content:center}
 .feature-detail.is-open{display:flex}
 .feature-detail-card{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr);gap:clamp(20px,3vw,38px);align-items:center;width:min(1080px,100%);max-height:100%;overflow:auto;padding:clamp(18px,3vw,34px);border:1px solid #514a3e;background:#17191b;box-shadow:0 24px 90px #000b}
@@ -84,6 +88,7 @@
       <div class="feature-screenshot-window">
         <img src="/bilder/byggkalk-app-startvy-funktionsoversikt.png" alt="ByggKalks startsida med översikt över appens tio verktyg och funktioner" loading="eager">
         <button class="feature-hotspot" type="button" aria-label="Visa information om Materialåtgång" aria-controls="material-detail" aria-expanded="false"></button>
+        <button class="feature-hotspot feature-hotspot-window" type="button" aria-label="Visa information om Fönster och dörrar" aria-controls="windows-detail" aria-expanded="false"></button>
       </div>
       <figcaption class="feature-hint">Tryck på Materialåtgång i bilden för att läsa mer.</figcaption>
     </figure>
@@ -105,6 +110,21 @@
         </div>
       </div>
     </section>
+    <section class="feature-detail" id="windows-detail" aria-labelledby="windows-detail-title" aria-hidden="true">
+      <div class="feature-detail-card" role="dialog" aria-modal="true">
+        <div class="feature-detail-images">
+          <img src="/IMG_2339.jpeg" alt="Projektväljaren där användaren skapar eller väljer ett projekt för fönster och dörrar">
+          <img src="/IMG_2340.jpeg" alt="Fasadfotografering där fönster och dörrar markeras och modulmått registreras">
+        </div>
+        <div>
+          <span class="feature-number">VERKTYG 02</span>
+          <h3 id="windows-detail-title">Fönster &amp; dörrar</h3>
+          <p>Välj eller skapa ett projekt. Fotografera husets fasader eller välj befintliga bilder. Bilder och mått sparas automatiskt i projektet.</p>
+          <p>Tryck på fönster och dörrar i fasadbilden för att placera markeringar och ange modulmått för varje öppning. När du är klar kan du spara arbetet och skapa en PDF som underlag.</p>
+          <button class="feature-detail-close" type="button">Stäng</button>
+        </div>
+      </div>
+    </section>
   </section>
 </main>
 <footer class="site-footer">
@@ -115,27 +135,45 @@
 </footer>
 <script>
 (() => {
-  const trigger = document.querySelector('.feature-hotspot');
-  const panel = document.getElementById('material-detail');
-  const close = document.querySelector('.feature-detail-close');
-  if (!trigger || !panel || !close) return;
-  const card = panel.querySelector('.feature-detail-card');
-  const setOpen = (open) => {
-    panel.classList.toggle('is-open', open);
-    panel.setAttribute('aria-hidden', String(!open));
-    trigger.setAttribute('aria-expanded', String(open));
-    document.body.style.overflow = open ? 'hidden' : '';
-    if (open) close.focus();
+  const triggers = document.querySelectorAll('.feature-hotspot');
+  const panels = document.querySelectorAll('.feature-detail');
+  let activeTrigger = null;
+  const closePanel = (panel) => {
+    panel.classList.remove('is-open');
+    panel.setAttribute('aria-hidden', 'true');
+    if (activeTrigger) {
+      activeTrigger.setAttribute('aria-expanded', 'false');
+      activeTrigger.focus();
+    }
+    activeTrigger = null;
+    document.body.style.overflow = '';
   };
-  trigger.addEventListener('click', () => setOpen(true));
-  close.addEventListener('click', () => { setOpen(false); trigger.focus(); });
-  panel.addEventListener('click', (event) => {
-    if (!card.contains(event.target)) { setOpen(false); trigger.focus(); }
+  triggers.forEach((trigger) => {
+    const panel = document.getElementById(trigger.getAttribute('aria-controls'));
+    if (!panel) return;
+    const close = panel.querySelector('.feature-detail-close');
+    const card = panel.querySelector('.feature-detail-card');
+    trigger.addEventListener('click', () => {
+      activeTrigger = trigger;
+      panels.forEach((other) => {
+        other.classList.remove('is-open');
+        other.setAttribute('aria-hidden', 'true');
+      });
+      panel.classList.add('is-open');
+      panel.setAttribute('aria-hidden', 'false');
+      trigger.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+      close.focus();
+    });
+    close.addEventListener('click', () => closePanel(panel));
+    panel.addEventListener('click', (event) => {
+      if (!card.contains(event.target)) closePanel(panel);
+    });
   });
   document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && panel.classList.contains('is-open')) {
-      setOpen(false);
-      trigger.focus();
+    if (event.key === 'Escape') {
+      const openPanel = document.querySelector('.feature-detail.is-open');
+      if (openPanel) closePanel(openPanel);
     }
   });
 })();
