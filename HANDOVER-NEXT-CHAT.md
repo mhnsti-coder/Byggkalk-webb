@@ -86,3 +86,13 @@ Fortsätt med nästa undersida enligt tidigare plan, lämpligen ”Så fungerar 
 5. Skicka ett riktigt testmeddelande och invänta bekräftelse i `micke@byggkalk.se` innan formuläret markeras som fungerande.
 
 Rör inte produktion, DNS eller e-postposter utan uttryckligt godkännande. Skilj på att koden finns, att deployment lyckats och att e-postleverans faktiskt har verifierats.
+
+
+## Felsökningsavstämning – Resend / kontaktformulär (6 dec 2026)
+- Användaren visade Resend Email Logs med flera tidigare meddelanden i status Delivered. Det bekräftar att Resend-kontot har skickat mejl tidigare, men loggvyn ensam visar inte vilken applikation eller Cloudflare-miljö som skickade dem.
+- GitHub-historiken visar att `functions/api/contact.js` skapades i commit `c5aefde3e83b699574d425c4eaf6098e527115cf` den 5 dec 2026. Funktionen använder `env.RESEND_API_KEY` och returnerar exakt feltexten ”Kontaktformuläret är inte aktiverat ännu. Mejla micke@byggkalk.se.” med HTTP 503 om binding saknas.
+- Den nya kontaktsidans submit-handler postar till `/api/contact`. Ingen annan Resend-sändningskod eller `RESEND_API_KEY`-konfiguration hittades i nuvarande repo-träd. `wrangler.jsonc` innehåller ingen secret-binding (hemliga värden ska inte ligga i Git).
+- Slutsats: felet är att Pages Function inte får `RESEND_API_KEY` i den deployment/environment som testas. Det bevisar inte att Resend-kontot saknar nyckel. Trolig skillnad att kontrollera är Cloudflare Pages Preview kontra Production, eller om befintlig nyckel är konfigurerad på annan Cloudflare-app/projekt.
+- Assistenten gav felaktigt användaren instruktion att leta efter/ev. skapa en ny Resend-nyckel innan denna kontroll. Gör inte om det. Be inte användaren skapa eller rotera nyckel och skicka inte användaren till Resend igen i onödan.
+- Nästa tekniska kontroll: i Cloudflare Pages-projektet `byggkalk-webb`, Settings > Variables and Secrets, kontrollera om `RESEND_API_KEY` finns under Preview och/eller Production. Ändra inget befintligt värde. Om den redan finns i Production men saknas i Preview, förklara skillnaden och be om uttryckligt godkännande innan eventuell kopiering/konfiguration. Om den saknas helt, först ta reda på var den fungerande tidigare Resend-integrationen har sin nyckel innan användaren ombeds agera.
+- Ingen DNS, Resend-domän, API-nyckel eller production setting har ändrats under denna felsökning.
