@@ -67,3 +67,22 @@ Sidan ”Om ByggKalk” är nu färdig och uttryckligen godkänd av användaren:
 
 ## Nästa arbetsfas
 Fortsätt med nästa undersida enligt tidigare plan, lämpligen ”Så fungerar det”. Innan innehåll skrivs ska appens verkliga funktioner och flöden verifieras. Behåll samma visuella grund som startsidan och Om-sidan: svart/rött/guld, tydligt, kortfattat och utan utfyllnad. Använd riktiga appskärmbilder, inte mockups presenterade som appbilder.
+
+
+## Kontaktformulär – status och fortsättning
+- Kontaktsidan `kontakt.html` är skapad med samma visuella identitet som övriga sidor: svart/rött/guld, samma header, mobilmeny, footer och responsiv form.
+- Formulärfält: namn, e-post, ämne, meddelande. Dolt honeypot-fält `company` för spam.
+- `script.js` postar formulärdata till `/api/contact`, visar tydlig status och hanterar fel.
+- Backend fanns redan i `functions/api/contact.js`: validerar fälten och skickar via Resend till `micke@byggkalk.se` från `kontakt@byggkalk.se`; reply-to sätts till avsändarens adress.
+- Kodcommit för kontaktsidans CSS: `0a45c34158045a9c90863923d1201c6302efd912`; HTML och JS finns i föregående commits på samma branch.
+- Cloudflare-check för CSS-commiten var `in_progress` vid senaste kontroll.
+- Resend API-nyckel `RESEND_API_KEY` är inte verifierad i Cloudflare. E-postflödet är inte end-to-end-testat. API:t svarar avsiktligt 503 om nyckeln saknas.
+
+### Nästa steg för kontaktformuläret
+1. Kontrollera aktuell branch head och Cloudflare-check; använd stabil branch preview `https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev/kontakt.html`.
+2. Testa att sidan laddar och att browser-validering fungerar med tomma/ogiltiga fält.
+3. Verifiera i Cloudflare Pages att `RESEND_API_KEY` finns som secret för rätt miljö. Användaren ska aldrig skicka API-nyckeln i chatten.
+4. Om secret saknas: guida användaren att lägga in den i Cloudflare Dashboard > Workers & Pages > byggkalk-webb > Settings > Variables and Secrets (Production/Preview enligt önskad miljö), därefter ny deployment.
+5. Skicka ett riktigt testmeddelande och invänta bekräftelse i `micke@byggkalk.se` innan formuläret markeras som fungerande.
+
+Rör inte produktion, DNS eller e-postposter utan uttryckligt godkännande. Skilj på att koden finns, att deployment lyckats och att e-postleverans faktiskt har verifierats.
