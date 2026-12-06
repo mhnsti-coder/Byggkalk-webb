@@ -206,3 +206,58 @@ Användaren har beslutat att lägga ned kontaktformuläret helt efter upprepade 
 - Ändringen är kodad och committad. Cloudflare Preview-deployment och den renderade sidan är ännu inte oberoende verifierade; kontrollera branch-preview innan den beskrivs som live.
 - Scope: endast webbplatsrepo och denna arbetsgren. Ingen ändring i ByggKalk-appen, appkod, Supabase, databaser, Auth, behörigheter, `main`, Production, DNS eller e-postposter.
 - Lämna eventuell befintlig separat Supabase-tabell och Edge Function orörda.
+
+
+# AKTUELLT NULÄGE – 6 december 2026 (ersätter äldre motstridiga instruktioner)
+
+## Viktigt om uppdragets resultat
+Kontaktformuläret är borttaget i webbplatskoden och ersatt med en klickbar e-postadress. Detta är **inte det ursprungliga önskade slutresultatet** och får inte beskrivas som att kontaktuppdraget lyckades. Användaren ville från början ha en fungerande kontaktfunktion; efter upprepade misslyckade försök valde användaren att tillfälligt gå tillbaka till enbart e-postadress. Användaren har uttryckligen sagt att detta är en dålig reservlösning och är missnöjd med att målet inte uppnåddes. Nästa arbetspass måste börja med att förstå detta och inte gratulera eller framställa avvecklingen som en framgång. Ingen ny teknisk lösning får antas utan att den faktiska uppgiften klargörs med användaren.
+
+## Senast verifierade GitHub-läge
+- Repo: `mhnsti-coder/Byggkalk-webb`
+- Arbetsgren: `byggkalk-aterstallning-varm`
+- Aktuell branch HEAD vid dokumentationsuppdateringen: `c7a635850c6e0190062d0db2688dc94f7841f0d2`
+- Senaste commitmeddelande: `Update handover after removing website contact form`
+- Kontaktändringar:
+  - `kontakt.html`: formulär saknas; klickbar `mailto:micke@byggkalk.se` finns.
+  - `script.js`: kontaktformulärets submit-handler är borttagen.
+  - `style.css`: formulärspecifika CSS-regler är borttagna; enkel e-postlayout finns.
+  - `functions/api/contact.js`: filen är borttagen från webbplatsrepot.
+- Senaste relevanta filblobbar:
+  - `kontakt.html`: `2575461b49adb43300c8dd46ffb2b770aa6d7451`
+  - `script.js`: `a365408fab040ae8d35696d555fdfbba3c0c7392`
+  - `style.css`: `29ce1962055a01f4aa83017a907e3f54a76b8411`
+  - `STATUS.md` före denna uppdatering: `49aaa1912e1b5e7a27d2bd1fdf7707d5c31b1f00`
+  - `HANDOVER-NEXT-CHAT.md` före denna uppdatering: kontrollera ny blob efter commit.
+- Ändringscommits:
+  - kontakt-HTML: `771d4c66b49ec841bae4e116ae81152bcec37d5b`
+  - JS: `69d6c06c005fd2f677633da37e4661a3c20bb03f`
+  - CSS: `65efadd6749dacd2b1f2c0195c0fc7e6021761b9`
+  - Pages Function borttagen: `3fa1891e3e8b96d77bf4d8e22e4be399b29c58d7`
+  - STATUS-uppdatering före denna: `982d4869fcd20df49df81bcc10834b8f61b5078a`
+  - HANDOVER-uppdatering före denna: `c7a635850c6e0190062d0db2688dc94f7841f0d2`
+
+## Deployment – inte verifierad
+- Stabil Preview-adress: `https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev`
+- Kontaktsida: `https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev/kontakt.html`
+- Kodändringarna är verifierade i GitHub, men Cloudflare Pages deployment för aktuell HEAD och renderad kontaktsida är **inte verifierade**. Påstå inte att sidan är live eller publicerad.
+- Ingen aktuell Cloudflare-status eller deployment-ID har verifierats för HEAD `c7a6358...`. Kontrollera detta innan användaren får besked om Preview.
+
+## Vad nästa chatt måste göra
+1. Läs både `STATUS.md` och `HANDOVER-NEXT-CHAT.md` från aktuell branch innan något ändras.
+2. Verifiera aktuell branch HEAD och Cloudflare Preview för samma commit. Håll isär kodad, deployad och visuellt/manuellt testad.
+3. Börja med att erkänna att enbart e-postlänk är en otillfredsställande reservlösning – inte ett lyckat genomförande av den ursprungliga kontaktfunktionen.
+4. Arbeta endast med webbplatsen i detta repo och denna branch. Rör inte appen eller appens Supabase-projekt.
+5. Ingen ändring av `main`, Production, `byggkalk.se`, DNS, MX/SPF/DKIM/DMARC eller Cloudflare production settings utan uttryckligt godkännande.
+6. Rör inte den tidigare skapade Supabase-tabellen `website_contact_messages` eller Edge Function `website-contact-inbox`; de finns i samma Supabase-projekt som appen och ska lämnas helt orörda.
+7. Om kontaktformuläret ska återupptas måste lösningen först bevisa en fungerande leveransväg till den avsedda mottagaren `mhnsti@gmail.com` innan den presenteras som klar. Ingen nyckel får efterfrågas i chatten, och användaren ska inte skickas genom redan utförda kontroller igen utan en konkret ny teknisk förklaring.
+8. Om arbetet pausas med e-postlänken kvar, säg tydligt att detta är ett provisoriskt och otillfredsställande läge.
+
+## Orsak till att formuläret avvecklades – bevara felsökningshistoriken
+- Cloudflare Pages Preview körde `/api/contact`, men GET-test returnerade `configured: false` och `resendBindingNames: []`; funktionen fick alltså inte `RESEND_API_KEY` i den testade runtime-instansen.
+- Användaren hade redan skapat/sparat en Resend-nyckel och återinskrivit det befintliga värdet i Cloudflare. Be inte om att skapa/rotera en ny nyckel eller upprepa samma UI-steg.
+- Den synliga Cloudflare-raden visade Type `Secret`, Name `RESEND_API_KEY`, Value `Value encrypted`; Preview/Production-scope kunde inte bekräftas.
+- En tidigare databasbaserad lösning sparade ett testmeddelande men skickade inte e-post. Den uppfyllde inte användarens krav på faktisk e-postleverans.
+- E-postleverans till `mhnsti@gmail.com` har aldrig verifierats end-to-end från den nya webbplatsfunktionen.
+- Lämna samtliga tidigare app/Supabase-resurser orörda. Ingen mer Resend- eller Supabase-ändring har godkänts genom detta dokumentationsarbete.
+
