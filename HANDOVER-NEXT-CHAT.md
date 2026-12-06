@@ -332,3 +332,12 @@ Fyra funktioner är inlagda:
 - HTML-ändringen är commit `750c329b652200f4c9a118e9f85406a983d0e569`, `funktioner.html` blob `d62477e26f3882cb1615bbd776616b9da6a09ce0`. GitHub kontrollerat för korrekt bild, modal och hotspot.
 - STATUS.md har uppdaterats efter HTML-commiten. Cloudflare Preview för HTML-commiten är ännu inte verifierad.
 - Nästa arbete fortsätter en funktion i taget. Användarens originalbilder är enda bildkälla. Endast hemsidan och `byggkalk-aterstallning-varm`; rör inte app, Supabase, main eller produktion.
+
+
+## Senaste tillägg – Funktion 07 Trall (6 december 2026)
+- Funktion 07 **Trall** är tillagd i `funktioner.html` med hotspot `deck-detail` och modal.
+- Originalbild `/IMG_2349.jpeg` verifierad i repo-roten, blob `6c2107b95f0e25e0b8886fa571a43369ac9acbc3`.
+- Texten beskriver val av tralldimension, långsida/kortsida eller valfri area, brädor kant i kant utan mellanrum, automatiskt bjälk-c/c och skruvåtgång från dimensionen samt fem separata längdalternativ.
+- Funktionell commit `151303b298d24afcd1196ce07beff560137ca808`; `funktioner.html` blob `b02f9cb556a9386195659fd925a5bec932f3af93`.
+- GitHub verifierat. Cloudflare Preview för denna commit ej verifierad. STATUS.md uppdaterad efter kodcommitten.
+- Fortsätt enligt överenskommelsen: en funktion i taget, endast hemsidan och rätt arbetsgren, använd endast originalbilder som användaren laddat upp till GitHub.
