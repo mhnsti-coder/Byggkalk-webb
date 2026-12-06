@@ -32,6 +32,7 @@
 .feature-hotspot-framing{left:4.7%;top:29.2%;width:44.5%;height:15.5%}
 .feature-hotspot-roof{left:51%;top:29.2%;width:44.5%;height:15.5%}
 .feature-hotspot-fence{left:4.7%;top:46.4%;width:44.5%;height:15.5%}
+.feature-hotspot-facade{left:51%;top:46.4%;width:44.5%;height:15.5%}
 .feature-detail-images{display:grid;gap:14px;max-height:78vh;overflow:auto}
 .feature-detail-images img{max-height:none;object-fit:contain}
 @media(max-width:760px){.feature-detail-images{max-height:55dvh}.feature-detail-images img{max-height:none}}
@@ -115,6 +116,7 @@
         <button class="feature-hotspot feature-hotspot-framing" type="button" aria-label="Visa information om Reglar, stomme och panel" aria-controls="framing-detail" aria-expanded="false"></button>
         <button class="feature-hotspot feature-hotspot-roof" type="button" aria-label="Visa information om Takberäkning" aria-controls="roof-detail" aria-expanded="false"></button>
         <button class="feature-hotspot feature-hotspot-fence" type="button" aria-label="Visa information om Staket och panel med lockläkt" aria-controls="fence-detail" aria-expanded="false"></button>
+        <button class="feature-hotspot feature-hotspot-facade" type="button" aria-label="Visa information om Fasad och panel" aria-controls="facade-detail" aria-expanded="false"></button>
       </div>
       <figcaption class="feature-hint">Tryck på Materialåtgång i bilden för att läsa mer.</figcaption>
     </figure>
@@ -188,13 +190,26 @@
     </section>
     <section class="feature-detail" id="fence-detail" aria-labelledby="fence-detail-title" aria-hidden="true">
       <div class="feature-detail-card" role="dialog" aria-modal="true">
-        <img src="/IMG_2344.jpeg" alt="Skärmbild av staketberäkningen med val mellan staket och panel med lockläkt samt mått för längd, höjd, brädbredd och mellanrum">
+        <img src="/IMG_2347.jpeg" alt="Skärmbild av staketberäkningen med mått för staketets längd och höjd, brädans bredd, fritt mellanrum, inköpslängd och spill">
         <div>
           <span class="feature-number">VERKTYG 05</span>
-          <h3 id="fence-detail-title">Staket &amp; panel med lockläkt</h3>
-          <p>Beräkna materialåtgång för ett stående staket eller välj alternativet panel med lockläkt. Du väljer konstruktion och fyller i måtten för beräkningen.</p>
-          <p>För staketet anger du bland annat längd och höjd, brädans bredd, fritt mellanrum, inköpslängd och spill.</p>
-          <p>Resultatet visar beräknad materialåtgång och du kan skapa ett PDF-underlag.</p>
+          <h3 id="fence-detail-title">Staket</h3>
+          <p>Beräkna materialåtgång för ett stående staket utifrån dina valda mått.</p>
+          <p>Ange staketets längd och höjd, brädans bredd och det fria mellanrummet mellan brädorna. Välj även inköpslängd och spill.</p>
+          <p>Resultatet visar bland annat antal staketbrädor och beräknad täckbredd. Du kan skapa ett PDF-underlag.</p>
+          <button class="feature-detail-close" type="button">Stäng</button>
+        </div>
+      </div>
+    </section>
+    <section class="feature-detail" id="facade-detail" aria-labelledby="facade-detail-title" aria-hidden="true">
+      <div class="feature-detail-card" role="dialog" aria-modal="true">
+        <img src="/IMG_2348.jpeg" alt="Skärmbild av fasad- och panelberäkningen med mått för vägg, panelbrädor, lockläkt, spill och inköpslängder">
+        <div>
+          <span class="feature-number">VERKTYG 06</span>
+          <h3 id="facade-detail-title">Fasad &amp; panel</h3>
+          <p>Beräkna panelbrädor och lockläkt för fasaden utifrån väggens mått och materialens dimensioner.</p>
+          <p>Ange väggens längd och höjd, panelbrädans bredd och det fria mellanrummet. Fyll även i lockläktens bredd och spill.</p>
+          <p>Du väljer inköpslängd separat för panelbrädorna och lockläkten. Resultatet visar materialåtgången och kan sammanställas i ett PDF-underlag.</p>
           <button class="feature-detail-close" type="button">Stäng</button>
         </div>
       </div>
