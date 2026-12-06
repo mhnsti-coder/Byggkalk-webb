@@ -119,3 +119,8 @@ Användaren har godkänt sidan ”Om ByggKalk” som klar: enkel, snygg och utan
 - Testmeddelandet från användaren (ämne `Testar formulär`, text `Formulärets.`) sparades i `public.website_contact_messages` vid 2026-12-06 09:16:46 UTC. Det skickades INTE via e-post av den dåvarande versionen.
 - Skyddsregel från användaren: arbeta ENBART med hemsidan. Rör inte appens kod, tabeller, Edge Functions, Auth, behörigheter eller data. Ändra inte Supabase-projektet för appens skull. Tidigare skapades en separat kontaktmeddelandetabell och Edge Function i samma Supabase-projekt; de är bara en sekundär backup för webbformuläret och ska inte utökas eller kopplas till appen.
 - Produktion, `main`, DNS och e-postposter får inte ändras. Arbeta bara på arbetsgrenen.
+
+
+### Korrigering av kontaktfunktionens slutliga kod
+- Efter kodgranskning korrigerades regex-validering och radbrytningar i e-posttexten. Senaste kodcommit är `66d6d780ec3c332fbf05573cc35f86de6c0d12ac`; denna ersätter tidigare angiven `5824cb18...` som senaste funktionskod.
+- E-post till `mhnsti@gmail.com` är avsedd primär leverans. Resend-secret `RESEND_API_KEY` och faktisk e-postleverans är fortfarande inte verifierade. Invanta Cloudflare-check och kontrollera Preview-secret innan användartest.
