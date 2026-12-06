@@ -2,56 +2,58 @@
 
 Senast avstämd: 2026-12-06
 
-## Verifierat nuläge
+## Projekt och skyddad miljö
 - Repo: `mhnsti-coder/Byggkalk-webb`
 - Arbetsgren: `byggkalk-aterstallning-varm`
-- Senaste verifierade startsides-/innehållscommit: `538f2e5c8c5447e72483af5c185dbb21fbd40514`
 - Cloudflare Pages-projekt: `byggkalk-webb`
-- Senaste verifierade Cloudflare-deployment för startsidans kod: check `146010206084`, completed / success.
-- Status- och överlämningsfilerna uppdaterades därefter i separata dokumentationscommits; kontrollera aktuell branch head i GitHub vid nästa arbetspass.
-- Deployment-preview: https://79fa6fcb.byggkalk-webb.pages.dev
 - Stabil branch preview: https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev
-- Produktion `https://byggkalk.se` är orörd. `main`, DNS och produktionsinställningar är orörda.
-- Senaste dokumentationscommitten kan trigga en ny dokumentationsdeployment; kontrollera Cloudflare-check för branch head innan nästa kodpass.
+- Produktion: https://byggkalk.se – orörd.
+- `main`, DNS, e-postposter och Cloudflare production settings får inte ändras utan uttryckligt godkännande.
+- Senaste verifierade kodcommit för Om ByggKalk-sidan: `201ba924bd4fcfd5d5049eb4ac75eab310c7f28f` (CSS) och `367fecd1a4df4b47afafbf1519c04632c43cc5f7` (ny HTML-sida). Kontrollera aktuell branch head och Cloudflare-check efter dokumentationsuppdatering.
 
 ## Startsidan – godkänd grund
-Användaren har granskat mobilvyn och bekräftat att startsidan nu ser bra ut: enkel, snygg och tydlig med vad ByggKalk gör. Behåll den kompakta logotypcentrerade förstasidan. Gör den inte till en lång scrollande landningssida igen.
-
-Nuvarande uttryck och budskap:
-- Logotypbilden är huvudmotiv.
-- Svart grund med röda och guldfärgade detaljer.
+Användaren har granskat mobilvyn och bekräftat att startsidan är enkel, snygg och tydlig med vad ByggKalk gör. Behåll den kompakta logotypcentrerade förstasidan. Gör den inte till en lång scrollande landningssida igen.
+- Svart bas med röda och guldfärgade detaljer.
+- Logotypbilden som huvudmotiv.
 - Huvudbudskap: ”Räkna rätt. Beställ rätt.”
-- Förklaring: ”Beräkna materialåtgång, skapa materiallistor och ta fram tydliga PDF-underlag till bygghandeln.”
-- Grafisk rad: ”RÄKNA / SAMMANSTÄLL / BYGG”.
-- Tydliga menyval: Om ByggKalk, Så fungerar det, Utforska funktionerna, Kontakt.
-- Mobil- och desktopanpassad meny.
-- Startsidan är en entré till webbplatsen, inte hela produktpresentationen.
+- Förklaring om materialåtgång, materiallistor och PDF-underlag till bygghandeln.
+- Fyra menyval: Om ByggKalk, Så fungerar det, Funktioner, Kontakt.
 
 ## Produktens korrekta positionering
 ByggKalk är en materialkalkylator och ett hjälpmedel för byggvardagen – inte ett planeringsverktyg.
 Kärnnyttan enligt användaren:
 1. Beräkna materialåtgång.
 2. Förenkla vardagen.
-3. Ta fram listor med hur mycket material som går åt.
-4. Skapa tydliga beställningsunderlag så kunden kan komma förberedd till bygghandeln.
-5. Vid fönster-/dörrbeställning: skapa en snygg PDF med husets fasad, fönster och dörrar uppmärkta på bilden, tillsammans med mått och en lista.
+3. Ta fram listor med materialmängder.
+4. Skapa tydliga beställningsunderlag till bygghandeln.
+5. Vid fönster-/dörrbeställning: PDF med husets fasad, fönster och dörrar uppmärkta på bilden, mått och lista.
+Verifiera appens exakta funktioner innan detaljerade funktionspåståenden publiceras. Använd riktiga appskärmbilder.
 
-Produktbeskrivningen ovan är baserad på användarens beskrivning. Verifiera appens exakta funktioner och detaljer innan fördjupade funktionssidor publiceras. Använd riktiga appskärmbilder; framställ inte mockups som verkliga skärmbilder.
+## Om ByggKalk – första version kodad
+- Ny sida: `om-byggkalk.html`.
+- Samma header, navigering, färger, typsnitt, logotyp, footer och responsiva uttryck som startsidan.
+- Innehåll: ByggKalks idé, vad verktyget ska hjälpa användaren med, ambitionen att förenkla beräkningar och skapa tydliga materialunderlag.
+- Tonen undviker obekräftade påståenden om bolagets historia, storlek eller grundarteam.
+- Sidan innehåller länkar vidare till Så fungerar det och Funktioner.
+- CSS för sidan ligger i slutet av `style.css` under kommentaren About ByggKalk page.
+- Mobilmenyn återanvänder befintligt `script.js`.
+- Sidan är kodad men ännu inte manuellt granskad av användaren. Deploymentstatus ska kontrolleras via Cloudflare-check för aktuell branch head.
 
-## Undersidor – ännu inte byggda
-Startsidan länkar till `/om-byggkalk.html`, `/sa-fungerar-det.html`, `/funktioner.html` och `/kontakt.html`. Dessa sidor är ännu inte skapade. Länkarna är avsedda navigeringsmål, inte färdigimplementerade sidor.
+## Övriga undersidor
+- `sa-fungerar-det.html` – ännu inte skapad.
+- `funktioner.html` – ännu inte skapad.
+- `kontakt.html` – ännu inte skapad.
+Startsidan länkar till dessa avsedda sökvägar. De blir färdiga först när respektive sida skapats.
 
 ## Nästa steg
-1. Behåll startsidan som godkänd grund.
-2. Gå igenom den faktiska appen och verifiera funktioner och användarflöden.
-3. Bygg undersidan ”Om ByggKalk”.
-4. Bygg ”Så fungerar det” med steg-för-steg-förklaring och verkliga skärmbilder.
-5. Bygg ”Funktioner” med verifierade beräkningsverktyg, materiallistor och fönster-/dörrunderlag.
-6. Bygg kontaktsidan.
-7. Efter varje arbetspass: uppdatera STATUS och HANDOVER, kontrollera branch head och Cloudflare-check.
+1. Kontrollera deployment för den nya Om ByggKalk-sidan och låt användaren granska den på mobil och desktop.
+2. Justera sidan utifrån feedback.
+3. Gå igenom den faktiska appen och verifiera funktionerna.
+4. Bygg Så fungerar det, Funktioner och Kontakt – en sida i taget.
+5. Uppdatera STATUS och HANDOVER efter varje arbetspass.
 
-## Obligatoriska skyddsregler
-- Arbeta endast på `byggkalk-aterstallning-varm` tills användaren uttryckligen godkänner annat.
+## Obligatoriska arbetsregler
+- Arbeta endast på `byggkalk-aterstallning-varm`.
 - Ändra inte `main`, produktion, DNS, MX/SPF/DKIM/DMARC eller Cloudflare production settings utan uttryckligt godkännande.
-- Skilj alltid på kodad, deployad och manuellt testad.
-- Nästa chatt ska läsa dessa filer och verifiera GitHub/Cloudflare innan kodändringar.
+- Skilj på kodad, deployad och manuellt testad.
+- Nästa chatt ska läsa dessa filer och verifiera GitHub branch head och Cloudflare-status innan kodändringar.
