@@ -19,7 +19,7 @@ Det betyder:
 - Den återställda ljusa versionen är en godtagbar grund och vi är ”hyfsat nära en bra sida”.
 - Användaren vill fortsätta från den här versionen – inte göra om hela webbplatsen eller gå tillbaka till en gammal version.
 - Hero-bilden är otydlig: beige/brun abstrakt bild med korsande brädliknande former, cirkel, röd symbol/platta och ByggKalk-etikett. Användaren förstår inte vad den ska föreställa.
-- Nästa konkreta arbete är att göra hero-bilden relevant och begriplig och samtidigt bevara sidans ljusa, varma karaktär.
+- Användarens konkreta beslut är att byta ut den abstrakta hero-bilden mot ByggKalks egen logotyp. Detta är nu den valda riktningen – föreslå inte appskärmbild i stället.
 - På mobilskärmbilden ser hero-rubriken delvis ut att ligga bakom/precis under den fasta headern. Kontrollera och rätta detta innan sidan anses färdig.
 
 ## 3. Designprinciper – behåll
@@ -33,7 +33,7 @@ Det betyder:
 - Använd officiell ByggKalk-ikon från `icon.svg`.
 
 ## 4. Hero-bilden – vad som ska göras
-Byt ut eller omarbeta den abstrakta illustrationen. Den måste hjälpa besökaren att förstå produkten. En verklig skärmbild från ByggKalk-appen kan användas, gärna inramad i en välbalanserad komposition med en kort, konkret förklaring. Undvik att lägga en jättestor appbild som tar över hela mobilens första vy. Visa inte påhittade skärmar eller funktioner. Om rätt appskärmbild saknas, be användaren om den i stället för att hitta på.
+Byt ut den abstrakta illustrationen mot ByggKalks officiella logotyp. Kontrollera först befintliga filer i repot för att hitta rätt logotypvariant. `icon.svg` finns, men verifiera om den innehåller hela ordmärket eller bara appikonen. Använd inte en påhittad logotyp. Placera logotypen med korrekt proportion, god luft och en balanserad storlek så att den kompletterar rubrik och CTA utan att dominera mobilens första vy.
 
 Målet är att första vyn ska säga vad ByggKalk gör, kännas professionell och ge besökaren en tydlig väg vidare med CTA-knapparna.
 
@@ -61,7 +61,7 @@ Kontaktformuläret är implementerat i koden men inte bekräftat genom ett verkl
 1. Kontrollera att arbetsgrenen fortfarande pekar på den förväntade senaste committen och läs dessa två dokument från GitHub.
 2. Läs `index.html`, `style.css` och `script.js` på den aktiva grenen.
 3. Inspektera den aktuella hero-bilden och dess CSS för att förstå exakt vad som visas.
-4. Lös först hero-bilden och eventuell överlappning mellan mobilheader och rubrik.
+4. Byt hero-illustrationen mot den befintliga officiella ByggKalk-logotypen och rätta eventuell överlappning mellan mobilheader och rubrik.
 5. Deploya till preview, hämta den exakta Preview URL från Cloudflare-checken och låt användaren granska.
 6. Gör inga produktionsändringar.
 
