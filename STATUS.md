@@ -318,3 +318,11 @@ Fortsätt med nästa funktion när användaren har laddat upp dess bild(er) till
 - Båda originalbilderna verifierade i repo-roten: `IMG_2347.jpeg` blob `f3e6a6041c3ba39b24ed0ee6d5b8c391e8088eed`; `IMG_2348.jpeg` blob `4bbd20d7ed8248ae0682a567020a5ed40516924c`.
 - Ändringen är gjord endast i `funktioner.html`, commit `750c329b652200f4c9a118e9f85406a983d0e569`, blob `d62477e26f3882cb1615bbd776616b9da6a09ce0`. GitHub verifierat: rätt bilder, separata paneler och hotspot för Fasad & panel finns.
 - Cloudflare Preview för denna commit är inte verifierad.
+
+
+## Funktion 07 – Trall (6 december 2026)
+- Användarens originalbild `IMG_2349.jpeg` verifierad i repo-roten på aktuell arbetsgren, blob `6c2107b95f0e25e0b8886fa571a43369ac9acbc3`.
+- `funktioner.html` har fått hotspot `deck-detail` och modal för **Trall** med originalbilden `/IMG_2349.jpeg`.
+- Beskrivningen tar upp val av tralldimension, långsida/kortsida eller valfri area, trallbrädor kant i kant utan mellanrum, automatiskt centrumavstånd för bjälkar och skruvåtgång från vald dimension samt fem separata längdalternativ för brädorna.
+- Ändringen är committad i `151303b298d24afcd1196ce07beff560137ca808`; `funktioner.html` blob `b02f9cb556a9386195659fd925a5bec932f3af93`.
+- GitHub verifierat för panel, hotspot, bildväg och beskrivning. Cloudflare Preview för denna commit är inte verifierad.
