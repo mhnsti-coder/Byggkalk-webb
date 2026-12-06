@@ -7,6 +7,13 @@ const json = (body, status = 200) => new Response(JSON.stringify(body), {
   }
 });
 
+export async function onRequestGet({ env }) {
+  return json({
+    configured: Boolean(env?.RESEND_API_KEY),
+    branch: env?.CF_PAGES_BRANCH || "unknown"
+  });
+}
+
 export async function onRequestPost({ request, env }) {
   const contentType = request.headers.get("content-type") || "";
   if (!contentType.includes("application/json")) {
