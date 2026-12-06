@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101113">
+<meta name="description" content="Utforska ByggKalks funktioner och få en överblick över verktygen för dina byggberäkningar.">
+<meta property="og:title" content="Funktioner – ByggKalk">
+<meta property="og:description" content="En tydlig översikt över verktygen i ByggKalk.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=front-door-2">
+<title>Funktioner – ByggKalk</title>
+<style>
+.features-page .desktop-nav a.active{color:var(--gold-light)}
+.features-main{max-width:1160px;margin:0 auto;padding:76px 30px 110px}
+.features-intro{max-width:760px;margin-bottom:48px}
+.features-intro h1{font-family:Manrope,sans-serif;font-size:clamp(48px,5.3vw,70px);line-height:1.02;letter-spacing:-.07em;font-weight:800;margin:28px 0 20px}
+.features-intro h1 em{font-style:normal;color:var(--gold)}
+.features-intro>p{max-width:650px;color:#a9acab;font-size:15px;line-height:1.9;margin:0}
+.feature-overview{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(280px,.92fr);gap:42px;align-items:center;padding:30px;border:1px solid #3b3b38;background:linear-gradient(145deg,#1d1f22,#141619);position:relative}
+.feature-overview:before{content:"";position:absolute;left:0;top:0;width:48px;height:2px;background:var(--red)}
+.feature-screenshot{margin:0;padding:12px;background:#0d0e10;border:1px solid #45413a;box-shadow:0 20px 55px #0006}
+.feature-screenshot img{display:block;width:100%;height:auto}
+.feature-copy .feature-number{color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.2em}
+.feature-copy h2{font-family:Manrope,sans-serif;font-size:clamp(27px,3vw,38px);line-height:1.12;letter-spacing:-.05em;margin:18px 0 17px}
+.feature-copy p{color:#a9acab;font-size:13px;line-height:1.9;margin:0 0 13px}
+.feature-copy p:last-child{margin-bottom:0}
+@media(max-width:760px){
+.features-main{padding:55px 21px 76px}
+.features-intro{margin-bottom:30px}
+.features-intro h1{font-size:clamp(45px,11vw,60px);margin:22px 0 15px}
+.features-intro>p{font-size:12px}
+.feature-overview{grid-template-columns:1fr;gap:25px;padding:17px}
+.feature-screenshot{padding:7px}
+.feature-copy{padding:3px 4px 5px}
+.feature-copy h2{font-size:29px;margin:14px 0 12px}
+.feature-copy p{font-size:12px}
+}
+</style>
+</head>
+<body class="features-page">
+<header class="site-header">
+  <a class="brand" href="/" aria-label="ByggKalk startsida"><img src="/icon.svg" alt="" class="brand-mark"><span>BYGG<span class="brand-accent">KALK</span></span></a>
+  <button class="menu-toggle" type="button" aria-label="Öppna meny" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span></button>
+  <nav class="desktop-nav" id="main-navigation" aria-label="Huvudmeny">
+    <a href="/om-byggkalk.html">Om ByggKalk</a>
+    <a href="/sa-fungerar-det.html">Så fungerar det</a>
+    <a class="active" href="/funktioner.html" aria-current="page">Funktioner</a>
+    <a href="/kontakt.html" class="nav-cta">Kontakt <span>↗</span></a>
+  </nav>
+</header>
+<main class="features-main">
+  <section class="features-intro" aria-labelledby="features-title">
+    <div class="about-kicker"><span></span> UTFORSKA BYGGKALK</div>
+    <h1 id="features-title">Verktygen för<br><em>nästa byggprojekt.</em></h1>
+    <p>Här får du en närmare titt på funktionerna i ByggKalk och hur de hjälper dig genom materialberäkningen.</p>
+  </section>
+  <section class="feature-overview" aria-labelledby="overview-title">
+    <figure class="feature-screenshot">
+      <img src="/bilder/byggkalk-app-startvy-funktionsoversikt.png" alt="ByggKalks startsida med översikt över appens tio verktyg och funktioner" loading="eager">
+    </figure>
+    <div class="feature-copy">
+      <span class="feature-number">01 / ÖVERSIKT</span>
+      <h2 id="overview-title">Allt samlat på ett ställe</h2>
+      <p>När du öppnar ByggKalk möts du av en tydlig översikt över verktygen. Här väljer du vad du vill arbeta med – från materialberäkningar och tak till fönster, dörrar och trall. Du hittar också dina projekt och tidigare sparade beräkningar.</p>
+      <p>Varje funktion har sin egen plats, så att du enkelt kan komma igång med den beräkning du behöver.</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <a class="brand footer-brand" href="/" aria-label="ByggKalk startsida"><img src="/icon.svg" alt="" class="brand-mark"><span>BYGG<span class="brand-accent">KALK</span></span></a>
+  <span>Byggkunskap på kundens sida.</span>
+  <a class="footer-email" href="mailto:micke@byggkalk.se">micke@byggkalk.se</a>
+  <span class="copyright">© <span id="year">2026</span> BYGGKALK</span>
+</footer>
+<script src="/script.js" defer></script>
+</body>
+</html>
