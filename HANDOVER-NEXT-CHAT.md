@@ -32,8 +32,8 @@ Det betyder:
 - Behåll befintlig typografi, layout och röda accent som grund om det inte finns ett konkret skäl att ändra.
 - Använd officiell ByggKalk-ikon från `icon.svg`.
 
-## 4. Hero-bilden – vad som ska göras
-Byt ut den abstrakta illustrationen mot ByggKalks officiella logotyp. Kontrollera först befintliga filer i repot för att hitta rätt logotypvariant. `icon.svg` finns, men verifiera om den innehåller hela ordmärket eller bara appikonen. Använd inte en påhittad logotyp. Placera logotypen med korrekt proportion, god luft och en balanserad storlek så att den kompletterar rubrik och CTA utan att dominera mobilens första vy.
+## 4. Hero-bilden – ändring genomförd
+Den abstrakta illustrationen är nu utbytt mot originalbilden `/icon.svg` i en ljus logotypyta. SVG-filen är själva symbolen (byggmotiv), inte ett fullständigt ordmärke. Därför visas ordmärket BYGGKALK som text under symbolen, tillsammans med en kort produktbeskrivning. Ingen ny logotyp har skapats. Kontrollera att storlek och balans fungerar i mobil och desktop. Om användaren senare tillhandahåller en separat komplett logotypbild kan den användas i stället.
 
 Målet är att första vyn ska säga vad ByggKalk gör, kännas professionell och ge besökaren en tydlig väg vidare med CTA-knapparna.
 
@@ -61,7 +61,7 @@ Kontaktformuläret är implementerat i koden men inte bekräftat genom ett verkl
 1. Kontrollera att arbetsgrenen fortfarande pekar på den förväntade senaste committen och läs dessa två dokument från GitHub.
 2. Läs `index.html`, `style.css` och `script.js` på den aktiva grenen.
 3. Inspektera den aktuella hero-bilden och dess CSS för att förstå exakt vad som visas.
-4. Byt hero-illustrationen mot den befintliga officiella ByggKalk-logotypen och rätta eventuell överlappning mellan mobilheader och rubrik.
+4. Granska den nya hero-logotypytan på mobil och desktop och rätta eventuell överlappning mellan mobilheader och rubrik.
 5. Deploya till preview, hämta den exakta Preview URL från Cloudflare-checken och låt användaren granska.
 6. Gör inga produktionsändringar.
 

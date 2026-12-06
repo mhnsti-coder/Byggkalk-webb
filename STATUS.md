@@ -26,7 +26,7 @@ Grundton och uttryck:
 ## Viktig visuell anmärkning från användarens senaste granskning
 Användaren skickade en mobilskärmbild av den återställda sidan. Hero-bilden visar en abstrakt beige/brun illustration med korsande brädliknande former, en cirkel och en röd symbol/platta samt en liten ByggKalk-etikett. Användaren känner inte igen motivet och undrar vad bilden föreställer. Den upplevs alltså inte som en självklar eller förklarande bild för produkten.
 
-**Användarens beslut: byt ut den abstrakta hero-bilden mot ByggKalks egen logotyp.** Använd den befintliga officiella logotyp-/ikonfilen i repot (kontrollera `icon.svg` och andra befintliga logotypfiler innan implementation). Gör logotypen till en ren och medveten del av hero-kompositionen, med rätt proportioner och luft – inte en stor bild som tar över mobilens första vy. Hitta inte på en ny logotyp eller använd en påhittad appbild. Om `icon.svg` bara är en ikon och inte hela ordmärket, kontrollera om fullständig logotyp finns i projektets filer innan du väljer lösning.
+**Genomförd ändring:** den abstrakta hero-illustrationen är utbytt mot den befintliga logotypbilden `/icon.svg`, placerad i en ljus, centrerad logotypyta med BYGGKALK-ordmärke och produktbeskrivning. `icon.svg` är en kvadratisk symbol med byggmotiv, inte ett inbyggt ordmärke; ordmärket sätts därför som text intill/under originalbilden. Ingen ny logotypbild har hittats på.
 
 I användarens mobilbild ser även rubrikens överkant ut att hamna nära/under den fasta navigeringen. Kontrollera mobilens allra översta läge och säkerställ att hero-rubriken inte täcks av headern. Kontrollera även att mobilmenyn/headern fungerar och inte tar oproportionerligt mycket plats.
 
@@ -59,7 +59,7 @@ Formuläret innehåller namn, e-post, ämne och meddelande och skickar till `/ap
 
 ## Nästa steg – i rätt ordning
 1. Fortsätt från den återställda ljusa versionen, inte från den tillfälliga helskärmshållsidan eller den äldre mörka appstartsidan.
-2. Byt ut den abstrakta hero-bilden mot ByggKalks befintliga logotyp. Kontrollera först vilka officiella logotypvarianter som finns i repot och använd rätt variant med korrekt proportion och luft.
+2. Kontrollera den nya hero-kompositionen med `/icon.svg` och ordmärket på mobil och desktop. Om användaren har en separat fullständig logotypbild kan den ersätta den sammansatta lösningen.
 3. Kontrollera och justera mobilens header/hero så att rubriken inte hamnar bakom navigeringen.
 4. Kontrollera resten av startsidans mobilresponsivitet och CTA-flöde.
 5. Gör ändringarna på arbetsgrenen och verifiera Cloudflare preview efter varje sammanhållen ändring.
