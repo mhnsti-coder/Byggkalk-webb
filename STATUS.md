@@ -395,3 +395,10 @@ De fyra boxarna och respektive undersida är:
 - [ ] Undersök vid behov hur vi kan följa vilka funktionssidor som får mest trafik.
 - Aktiveringen ska göras som en del av produktionschecklistan – inte nu på Preview, så att testbesök inte blandas ihop med riktiga besökare.
 - Föredragen lösning: Cloudflare Web Analytics, eftersom webbplatsen redan driftas via Cloudflare. Kontrollera aktuell Cloudflare-meny och aktiveringsflöde vid lansering.
+
+
+## Senaste textjusteringar – hemsidans budskap (6 december 2026)
+- Sidfotens tidigare text **”Byggkunskap på kundens sida.”** är borttagen från samtliga fem sidor och ersatt med **”Smarta beräkningar. Enklare byggprojekt.”**
+- På `om-byggkalk.html` har avsnittet **Vår idé** kompletterats med igenkänningen från byggvardagen: en brädbit får agera anteckningsblock och måtten skrivs ner snabbt innan beräkningarna görs.
+- Ändringarna är committade på `byggkalk-aterstallning-varm`. Ingen ändring har gjorts i `main`, produktion eller appen.
+- Cloudflare Preview och visuell återkontroll av de uppdaterade sidorna återstår.
