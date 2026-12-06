@@ -25,6 +25,16 @@
 .feature-screenshot{margin:0;padding:12px;background:#0d0e10;border:1px solid #45413a;box-shadow:0 20px 55px #0006}
 .feature-screenshot-window{position:relative;aspect-ratio:0.52;overflow:hidden;background:#101113}
 .feature-screenshot-window img{position:absolute;top:-11.6%;left:0;display:block;width:100%;height:auto}
+.feature-hotspot{position:absolute;z-index:2;left:4.7%;top:12%;width:44.5%;height:15.5%;border:2px solid transparent;border-radius:13px;background:transparent;cursor:pointer}
+.feature-hotspot:hover,.feature-hotspot:focus-visible{border-color:var(--red);background:#d9343420;outline:none}
+.feature-detail{display:none;grid-column:1/-1;margin-top:8px;padding:24px;border:1px solid #49433a;background:#17191b}
+.feature-detail.is-open{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px;align-items:center}
+.feature-detail img{display:block;width:100%;height:auto;border:1px solid #393a3d}
+.feature-detail h3{font-family:Manrope,sans-serif;font-size:clamp(25px,3vw,36px);margin:0 0 12px}
+.feature-detail p{color:#a9acab;font-size:14px;line-height:1.85;margin:0 0 16px}
+.feature-detail-close{justify-self:start;border:1px solid #555;background:#242629;color:#f5f4f1;padding:10px 16px;font:inherit;cursor:pointer}
+.feature-hint{color:#a9acab;font-size:11px;margin:12px 0 0}
+@media(max-width:760px){.feature-detail.is-open{grid-template-columns:1fr;gap:18px}.feature-detail{padding:16px}.feature-detail img{max-width:460px;margin:auto}}
 .feature-copy .feature-number{color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.2em}
 .feature-copy h2{font-family:Manrope,sans-serif;font-size:clamp(27px,3vw,38px);line-height:1.12;letter-spacing:-.05em;margin:18px 0 17px}
 .feature-copy p{color:#a9acab;font-size:13px;line-height:1.9;margin:0 0 13px}
@@ -61,7 +71,11 @@
   </section>
   <section class="feature-overview" aria-labelledby="overview-title">
     <figure class="feature-screenshot">
-      <div class="feature-screenshot-window"><img src="/bilder/byggkalk-app-startvy-funktionsoversikt.png" alt="ByggKalks startsida med översikt över appens tio verktyg och funktioner" loading="eager"></div>
+      <div class="feature-screenshot-window">
+        <img src="/bilder/byggkalk-app-startvy-funktionsoversikt.png" alt="ByggKalks startsida med översikt över appens tio verktyg och funktioner" loading="eager">
+        <button class="feature-hotspot" type="button" aria-label="Visa information om Materialåtgång" aria-controls="material-detail" aria-expanded="false"></button>
+      </div>
+      <figcaption class="feature-hint">Tryck på Materialåtgång i bilden för att läsa mer.</figcaption>
     </figure>
     <div class="feature-copy">
       <span class="feature-number">01 / ÖVERSIKT</span>
@@ -69,6 +83,15 @@
       <p>När du öppnar ByggKalk möts du av en tydlig översikt över verktygen. Här väljer du vad du vill arbeta med – från materialberäkningar och tak till fönster, dörrar och trall. Du hittar också dina projekt och tidigare sparade beräkningar.</p>
       <p>Varje funktion har sin egen plats, så att du enkelt kan komma igång med den beräkning du behöver.</p>
     </div>
+    <section class="feature-detail" id="material-detail" aria-labelledby="material-detail-title" aria-hidden="true">
+      <img src="/IMG_2333.jpeg" alt="Skärmbild av verktyget Materialåtgång med val av materialgrupp, dimension, yta, spill och längd">
+      <div>
+        <span class="feature-number">VERKTYG 01</span>
+        <h3 id="material-detail-title">Materialåtgång</h3>
+        <p>Beräkna åtgång av virke och byggmaterial. Välj materialgrupp och dimension, ange yta, spill och längd per bräda eller regel – och visa sedan beräkningsresultatet.</p>
+        <button class="feature-detail-close" type="button">Stäng</button>
+      </div>
+    </section>
   </section>
 </main>
 <footer class="site-footer">
@@ -77,6 +100,21 @@
   <a class="footer-email" href="mailto:micke@byggkalk.se">micke@byggkalk.se</a>
   <span class="copyright">© <span id="year">2026</span> BYGGKALK</span>
 </footer>
+<script>
+(() => {
+  const trigger = document.querySelector('.feature-hotspot');
+  const panel = document.getElementById('material-detail');
+  const close = document.querySelector('.feature-detail-close');
+  if (!trigger || !panel || !close) return;
+  const setOpen = (open) => {
+    panel.classList.toggle('is-open', open);
+    panel.setAttribute('aria-hidden', String(!open));
+    trigger.setAttribute('aria-expanded', String(open));
+  };
+  trigger.addEventListener('click', () => setOpen(!panel.classList.contains('is-open')));
+  close.addEventListener('click', () => { setOpen(false); trigger.focus(); });
+})();
+</script>
 <script src="/script.js" defer></script>
 </body>
 </html>
