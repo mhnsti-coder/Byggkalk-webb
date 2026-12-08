@@ -418,3 +418,15 @@ De fyra boxarna och respektive undersida är:
 - På `om-byggkalk.html` är ingressen och beskrivningen av verktyget justerade till att uttryckligen nämna både yrkesverksamma inom bygg och privatpersoner.
 - Formuleringen ”hantverkare och hemmafixare” används även i brödtexten för att göra målgruppen lätt att känna igen.
 - Startsidan och de fyra godkända boxarna är fortsatt orörda. Endast Om-sidans text och metadata har ändrats i denna omgång.
+
+
+## Avstämning 2026-12-08 – startsida: testläge och produktpresentation
+- Användaren har uttryckligen godkänt att startsidan kompletteras med en post-it-liknande testlägesnotis och en förklarande presentation av ByggKalk inför en omröstning.
+- `index.html` har uppdaterats på `byggkalk-aterstallning-varm`: notis om att appen är i testläge och närmar sig lansering, samt ett nytt avsnitt som beskriver materialberäkningar, projekt, sparade beräkningar och PDF-/utskriftsunderlag.
+- Den nya presentationen nämner både hantverkare/byggföretag och privatpersoner/hemmafixare. Beskrivningen håller sig till funktioner som redan visas på Funktioner-sidan.
+- Startsidan har kompletterats med en visuellt utformad Ja/Kanske/Nej-omröstning. Svarsknapparna är tills vidare inaktiverade eftersom ingen godkänd, separat lagringstjänst för anonyma röster är konfigurerad. Ingen röst samlas in och inga resultat räknas ännu.
+- `style.css` har fått nya responsiva stilar för testlägeslappen, produktpresentationen och omröstningspanelen. Startsidan behåller de fyra befintliga boxarnas innehåll och länkar.
+- Den uppladdade fullständiga logotypbilden finns i konversationen men har inte lagts in som webbplatsfil. Den nuvarande designen använder befintlig `/icon.svg`-appikon som mindre märke; byt till originalbilden först när den finns i repo på arbetsgrenen.
+- Kodcommits: `2aff0640fa852dde056eb411fa00a3fd8dbc4e07` (startsida), `d6d9e87fae642939b28132755b341ed764cde60e` (CSS), `e0e59f4eae2a273ebe9f94da3f4efb7935ca55e5` (cacheversion).
+- Cloudflare Preview för dessa commits är inte verifierad. Ingen ändring har gjorts i `main`, `byggkalk.se`, Cloudflare production settings eller app/Supabase.
+- Nästa steg: godkänn separat lagring för anonym omröstning innan röstknapparna aktiveras. Befintlig överlämning förbjuder ändringar i appens Supabase; använd därför inte appens databas utan uttryckligt nytt beslut.
