@@ -71,3 +71,7 @@ Första färg-/storleksjusteringen syntes inte för användaren. Vi hittade att 
 
 ## Ytterligare läsbarhetsförbättring 2026-12-08
 Användaren tyckte föregående förbättring hjälpte men ville ha ännu tydligare text. Därför höjdes brödtext till nästan vit (`#f2f3f3`), font-weight 500 och större radavstånd. Löptext är nu 16 px desktop / 15 px mobil, kortbeskrivningar 15 px desktop / 14 px mobil. Små hjälprader och etiketter har också förstärkts. Cacheversionen är `readability-3` på samtliga fem sidor. CSS-commit `5911f3ea0e5db49e7cbdd1fb7b4caaaf9d0f6406`, senaste HTML-commit `f726c0cc76dc4b51c3ef1ec4cfc648832ee21d27`. Kontrollera Cloudflare-checken för senaste commit. Arbeta fortsatt direkt mot ByggKalk.se, appen ska inte röras.
+
+
+## Startsida – appen testas inför lansering 2026-12-08
+Informationsrutan på startsidan är förtydligad. Den ska inte ge intrycket att webbplatsen är i testläge; det är ByggKalk-appen som testas. Rubriken är ”Vi testar ByggKalk-appen” och brödtexten säger att appen testas och finslipas inför lansering. Ändringen gjordes i `index.html` på `byggkalk-hemsida-v1`, commit `62c4f28bee2231ca138fefcc1eac84ea29987abe`. Kontrollera Cloudflare-checken för senaste produktionscommit innan publiceringen sägs vara klar. Appens kod/repo får inte röras.
