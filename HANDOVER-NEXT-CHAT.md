@@ -135,3 +135,36 @@ På sidan `funktioner.html` var de tio absoluta klickytorna ovanpå appens skär
 - Ingen gissningsbaserad videokonvertering eller kodändring. Fastställ först orsaken, föreslå sedan en lösning och samla eventuell korrigering i så få publiceringar som möjligt.
 - Arbeta enbart i webbplatsens repo och grenen `byggkalk-hemsida-v1`. Rör inte appen, Supabase, Vercel, DNS eller e-postinställningar.
 - ByggKalk.se är skarp och i full drift. Ingen Preview-runda ska införas som separat godkännandesteg.
+
+
+## Kvällsöverlämning – 2026-12-08 kl. 22:24
+
+### Uppdrag
+Felsök endast bildsekvensen för Fönster & Dörrar på sidan ”Så fungerar det”. Den fungerar på mobilen i Chrome men inte på användarens cirka 15 år gamla dator. Målet är så bred webbläsar- och dator­kompatibilitet som möjligt.
+
+### Vad som är känt
+- Filnamn: `ByggKalk_Fonster_Dorrar_stillbildssekvens_v9.mp4`.
+- Tidigare verifierad Git-blobstorlek: 17 749 085 byte.
+- Videon refereras i `sa-fungerar-det.html`.
+- Tidigare cacheparameter `?v=20261208-2` och `preload="auto"` har inte löst problemet.
+- Ingen codec eller annan mediadata är verifierad. HEVC/H.265 är endast en tidigare hypotes.
+- Användaren har inte originalfilen lokalt, så börja med GitHub-inventering och hämta filen därifrån om möjligt.
+
+### Starta nästa arbetspass så här
+1. Kontrollera att du arbetar i repo `mhnsti-coder/Byggkalk-webb`, gren `byggkalk-hemsida-v1`.
+2. Hitta videofilen i repot och kontrollera aktuell sökväg, blob-SHA och storlek. Läs samtidigt den exakta videomarkupen i `sa-fungerar-det.html` samt eventuell CSS/JS som påverkar uppspelningen.
+3. Hämta videons binärdata från GitHub på ett sätt som går att analysera lokalt. Kör ffprobe/MediaInfo och kontrollera container, video codec/profile, pixel format, upplösning, bildfrekvens, ljudcodec och MP4 faststart/moov atom.
+4. Kontrollera därefter vid behov HTTP-svar från ByggKalk.se: statuskod, `Content-Type`, `Accept-Ranges`, `Content-Range` vid byte-range-begäran och cachebeteende.
+5. Väg resultatet mot användarens äldre dator. H.264/AVC i MP4 med `yuv420p` är ett sannolikt kompatibilitetsmål, AAC endast om ljud behövs, samt `+faststart`; men rekommendera inte konvertering förrän faktisk analys pekar på att det behövs.
+6. Presentera teknisk slutsats och föreslagen lösning för användaren innan någon fil eller kod ändras. Behåll originalfilen om en konverterad ersättare senare godkänns.
+
+### Viktiga begränsningar
+- Användaren har uttryckligen bett om teknisk undersökning och förslag först. Gör inga ändringar innan användaren godkänt lösningen.
+- Ändra ingenting annat på webbplatsen.
+- Arbeta endast i `byggkalk-hemsida-v1`.
+- Rör inte appen, Supabase eller Vercel.
+- Ändra inte produktionen utan uttryckligt godkännande. Undvik onödiga publiceringar.
+- ByggKalk.se är i full drift. Allt på webbplatsen fungerar i övrigt; videosekvensen är det enda kvarvarande felet.
+- Kontaktsidan och kontaktformuläret är klara och ska lämnas orörda.
+
+Ingen videokonvertering, kodändring eller publicering har gjorts i kvällens avstämning. Codec och rotorsak återstår att fastställa.
