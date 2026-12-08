@@ -122,3 +122,16 @@ På sidan `funktioner.html` var de tio absoluta klickytorna ovanpå appens skär
 - Arbeta direkt mot produktionsgrenen `byggkalk-hemsida-v1` enligt användarens uttryckliga arbetssätt. Preview ska inte införas som ett separat godkännandesteg.
 - Var extra noggrann med att inte störa befintlig drift. Felsök grundorsaken före ändringar, samla relaterade ändringar och verifiera produktionsdeploy innan något sägs vara publicerat.
 - ByggKalk-appen är ett separat projekt. Blanda inte ihop appens test/lanseringsstatus med webbplatsens driftstatus.
+
+
+## Korrigerad nulägesbild – 2026-12-08 kl. 22:01
+**Viktigt: användarens senaste bekräftelse är att hela ByggKalk.se fungerar som den ska, med ett enda undantag: videosekvensen på ”Så fungerar det”.**
+
+- Kontaktsidan fungerar och är färdig. Kontaktformuläret/e-postflödet ska behållas; tidigare test har bekräftat att mejl kommer fram. Ta inte bort eller bygg om kontaktsidan.
+- Startsida, övriga undersidor, navigering, layout och övriga funktioner betraktas som fungerande och klara.
+- Den enda återstående uppgiften är att felsöka videosekvensen för Fönster & Dörrar. Den fungerar på mobil men inte på dator enligt tidigare test.
+- Behandla inte andra delar av webbplatsen som öppna fel. Gör inga andra ändringar om inte användaren rapporterar ett nytt problem.
+- Nästa steg: analysera exakt fil `ByggKalk_Fonster_Dorrar_stillbildssekvens_v9.mp4` med ffprobe/MediaInfo (codec/profile, pixel format, upplösning, bildfrekvens, ljudcodec och faststart). Kontrollera därefter HTTP Range och MIME-typ på ByggKalk.se vid behov.
+- Ingen gissningsbaserad videokonvertering eller kodändring. Fastställ först orsaken, föreslå sedan en lösning och samla eventuell korrigering i så få publiceringar som möjligt.
+- Arbeta enbart i webbplatsens repo och grenen `byggkalk-hemsida-v1`. Rör inte appen, Supabase, Vercel, DNS eller e-postinställningar.
+- ByggKalk.se är skarp och i full drift. Ingen Preview-runda ska införas som separat godkännandesteg.
