@@ -497,3 +497,7 @@ Arbetsmiljö:
 - Ändrade filer i denna omgång: `om-byggkalk.html`, `style.css`, `STATUS.md`, `HANDOVER-NEXT-CHAT.md`.
 - Startsidan `index.html`, `main`, DNS och Cloudflare production settings är inte ändrade.
 - Kontrollera Cloudflare Preview och låt användaren granska Om ByggKalk-sidan innan fler undersidor ändras.
+
+
+## Ny målgruppsförtydligande – 8 december 2026
+Användaren har bekräftat att även privatpersoner ska kunna använda ByggKalk. Marknadsföringen får därför inte beskriva appen som enbart för yrkesverksamma byggare. På Om-sidan ska målgruppen framgå som både yrkesverksamma inom bygg och privatpersoner/hemmafixare. Nuvarande text lyder i sak: ”ByggKalk är ett digitalt hjälpmedel för både yrkesverksamma inom bygg och privatpersoner … oavsett om du arbetar med bygg varje dag eller planerar ett projekt hemma.” Håll samma inkluderande målgrupp i kommande undersidor, men beskriv bara funktioner som faktiskt finns i appen.
