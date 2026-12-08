@@ -5,7 +5,6 @@
   const buttons = [...poll.querySelectorAll("[data-poll-choice]")];
   const status = poll.querySelector(".poll-status");
   const results = poll.querySelector(".poll-results");
-  const labels = { yes: "Ja", maybe: "Kanske", no: "Nej" };
   let busy = false;
 
   function setStatus(message, isError = false) {
@@ -37,7 +36,7 @@
       const data = await response.json();
       if (!response.ok) throw new Error(data.error || "Omröstningen kunde inte laddas.");
       render(data);
-      if (!data.hasVoted) setStatus("En röst per webbläsare. Ingen namn- eller e-postadress sparas.");
+      if (!data.hasVoted) setStatus("En teknisk cookie används för att begränsa upprepade röster. Vi sparar inte namn eller e-postadress.");
     } catch (error) {
       setStatus(error.message || "Omröstningen är tillfälligt otillgänglig.", true);
       buttons.forEach((button) => { button.disabled = true; });
