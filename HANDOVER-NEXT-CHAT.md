@@ -47,3 +47,16 @@ De avlästa GitHub-filerna matchar alltså inte fullt ut startsidan/boxnavigerin
 - Gör inga ändringar i appen; detta uppdrag gäller hemsidan.
 - Var tydlig med vad som är verifierat respektive inte verifierat.
 - Påstå inte att något är ändrat eller deployat innan det faktiskt har skett.
+
+
+## Senaste arbete – kontaktformulär 2026-12-08
+- Användaren bad att återuppta kontaktformuläret efter att nya hemsidan publicerats.
+- Resend finns redan upplagt enligt användaren; användaren betonade att detta kontrollerades många gånger i söndags. Upprepa inte den kontrollen och be inte om API-nyckeln.
+- Utvecklingsgren: `kontaktformular-2026-12-08`, baserad på `byggkalk-hemsida-v1`.
+- `kontakt.html`: formulär med namn, e-post, ämne och meddelande samt direkt mejladress som alternativ.
+- `contact-form.js`: skickar JSON till `/api/contact`, visar lyckat/felmeddelande och låser knappen medan meddelandet skickas.
+- `style.css`: styling för formuläret, responsiv layout och statusmeddelanden.
+- Befintlig `functions/api/contact.js` har lämnats oförändrad. Den använder `RESEND_API_KEY` och Resend API, skickar till `micke@byggkalk.se` och sätter besökarens e-post som reply-to.
+- Verifierat: samtliga fyra filer finns på utvecklingsgrenen och innehåller förväntat innehåll.
+- Inte verifierat: Cloudflare Preview-deployment, faktisk formulärsändning och leverans till inkorgen. Ingen ändring har gjorts i produktionsgrenen efter att formuläret byggdes.
+- Nästa steg: öppna PR från `kontaktformular-2026-12-08` till `byggkalk-hemsida-v1`, kontrollera Preview och skicka ett riktigt testmeddelande därifrån. Publicera inte utan separat godkännande.
