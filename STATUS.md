@@ -67,3 +67,11 @@ Senast uppdaterad: 2026-12-08 kl. 13:55
 - Flera små textstorlekar har höjts, både desktop och mobil. Guld används fortsatt för accent/etiketter men texten är tydligare.
 - Commit: `a72dcddb6608cfa2a2545d8a1fcd3d8ae2db3996`.
 - Cloudflare Pages build startade och var `in_progress` vid senaste kontrollen. Kontrollera att check-run slutförs med `success` innan ändringen beskrivs som publicerad.
+
+
+## Uppföljning läsbarhet – cachefix 2026-12-08
+- Första läsbarhetsändringen syntes inte för användaren. Orsak som identifierats: HTML-sidorna behöll sina tidigare CSS-query-versioner, vilket kunde göra att webbläsaren fortsatte använda cachad CSS.
+- Cacheversionen har därför ändrats till `style.css?v=readability-2` på samtliga fem sidor: index, om ByggKalk, så fungerar det, funktioner och kontakt.
+- CSS-ändringen från commit `a72dcddb6608cfa2a2545d8a1fcd3d8ae2db3996` höjer kontrast och textstorlekar. Cachebustingen säkerställer att webbläsaren hämtar den uppdaterade filen.
+- Senaste HTML-commit: `2a5e76f4ca1bda8f23590efa5b9010ee2d60028f`.
+- Cloudflare Pages-build för senaste commit var `in_progress` vid senaste kontroll. Kontrollera slutstatus innan du säger att ändringen är live.
