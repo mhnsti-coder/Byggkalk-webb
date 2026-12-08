@@ -109,3 +109,14 @@ Senast uppdaterad: 2026-12-08 kl. 13:55
 - Verifierat att MP4-filen finns i båda grenarna med samma Git-blob SHA och storlek 17 749 085 byte; HTML har samma videospelare och sökväg.
 - För att kringgå eventuell gammal cache för videofilen har källadressen fått en versionsparameter `?v=20261208-2` och videon använder `preload="auto"`.
 - Ändringen är samlad med dokumentationen i samma commit. Kontrollera Cloudflare Pages-checken innan den anges som publicerad. Om spelaren fortfarande visar 0:00 behöver nästa steg vara att kontrollera HTTP-svar/Range och MIME-typ på produktionsdomänen.
+
+
+## Bildsekvens på Så fungerar det – överlämning/felsökning 2026-12-08 kl. 14:55
+- Användaren bekräftar att bildsekvensen fungerar på mobil men inte på dator. På datorn används Google Chrome. Webbplatsen ska fungera i vanliga moderna webbläsare, inte bara i användarens egen webbläsare.
+- Preview-versionen fungerade tidigare; problemet uppstod efter övergången till arbetssättet där ändringar publiceras direkt på ByggKalk.se.
+- MP4-filen finns i både byggkalk-hemsida-v1 och byggkalk-aterstallning-varm, med samma Git-blob SHA och storlek 17 749 085 byte.
+- Videokällan i sa-fungerar-det.html har fått query-version ?v=20261208-2 och preload="auto". Den ändringen publicerades, men användaren rapporterar att det fortfarande inte fungerar på dator. Den är alltså inte en lösning.
+- Exakt codec/container/metadata har ännu INTE verifierats. HEVC/H.265 är endast en hypotes och får inte dokumenteras som fastställd orsak.
+- Nästa steg i ny chatt: hämta/inspektera den exakta MP4-filen och kontrollera ffprobe/MediaInfo: video codec, profile, pixel format, resolution, frame rate, audio codec, moov atom/faststart. Kontrollera även HTTP headers och byte-range response från ByggKalk.se.
+- Om filen inte är brett kompatibel: skapa en H.264/AVC + AAC MP4 med yuv420p och faststart, testa i Chrome/Edge/Safari/Firefox innan en enda samlad produktionspublicering. Bevara originalfilen tills ersättaren är verifierad.
+- Ingen ytterligare ändring eller publicering ska göras innan orsaken har verifierats. Samla kod och dokumentation i en commit för att minimera antalet uppdateringar.

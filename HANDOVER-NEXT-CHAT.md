@@ -86,3 +86,28 @@ På sidan `funktioner.html` var de tio absoluta klickytorna ovanpå appens skär
 - Verifierat att MP4-filen finns i båda grenarna med samma Git-blob SHA och storlek 17 749 085 byte; HTML har samma videospelare och sökväg.
 - För att kringgå eventuell gammal cache för videofilen har källadressen fått en versionsparameter `?v=20261208-2` och videon använder `preload="auto"`.
 - Ändringen är samlad med dokumentationen i samma commit. Kontrollera Cloudflare Pages-checken innan den anges som publicerad. Om spelaren fortfarande visar 0:00 behöver nästa steg vara att kontrollera HTTP-svar/Range och MIME-typ på produktionsdomänen.
+
+
+## Aktuell felsökning – bildsekvensen fungerar på mobil men inte dator (2026-12-08)
+**Detta är den viktigaste öppna punkten inför nästa chatt.**
+
+- Användaren har nu bekräftat att bildsekvensen fungerar på mobil men inte på dator. Datorns webbläsare är Chrome.
+- Kravet är att bildsekvensen ska fungera för besökare oavsett vanlig modern webbläsare, inte bara på användarens mobil eller Chrome.
+- Användaren säger att bildsekvensen fungerade tidigare i Preview. Efter övergången till direkt arbete mot ByggKalk.se visas videon inte på dator.
+- Samma MP4 finns i båda Git-grenarna (byggkalk-hemsida-v1 och byggkalk-aterstallning-varm), med samma Git-blob SHA och storlek 17 749 085 byte. HTML-referensen till videon är också i stort sett densamma.
+- En tidigare felsökningsändring lade till ?v=20261208-2 på videokällan och ändrade till preload=auto. Detta är publicerat men användaren rapporterar att det inte löste problemet.
+- Videons codec har inte verifierats. HEVC/H.265 har nämnts som en möjlig orsak men är bara en hypotes. Börja inte konvertera eller byta videofil innan metadata har lästs.
+
+### Nästa steg
+1. Hämta exakt MP4 från produktionsgrenen/repo och kör ffprobe eller MediaInfo.
+2. Kontrollera codec/profile, pixel format, resolution, frame rate, audio codec och om MP4 har moov atom i slutet eller faststart.
+3. Kontrollera HTTP-svar på produktionsdomänen: statuskod, Content-Type: video/mp4, Accept-Ranges: bytes, Content-Range vid Range-begäran, samt eventuell Cloudflare-cache/status.
+4. Om codec är problemet, skapa en webbläsarvänlig MP4: H.264/AVC (bred kompatibilitet), yuv420p, AAC-ljud om ljud behövs, +faststart. Behåll originalfilen tills ersättaren är verifierad.
+5. Testa resultatet i Chrome, Edge, Safari och Firefox innan EN samlad publicering direkt mot ByggKalk.se.
+6. Uppdatera STATUS.md och denna fil i samma commit som eventuell slutlig kod-/videofix. Undvik flera småpubliceringar.
+
+### Viktiga arbetsregler gäller fortfarande
+- Arbeta direkt mot ByggKalk.se och produktionsgrenen byggkalk-hemsida-v1; använd inte Preview som nytt godkännandesteg.
+- Appens repo, kod, Supabase och Vercel ska lämnas helt ifred.
+- Ingen ytterligare gissningsbaserad publicering. Verifiera rotorsaken först.
+- Håll användaren uppdaterad med konkreta resultat, inte med upprepade frågor eller Cloudflare-menysteg.
