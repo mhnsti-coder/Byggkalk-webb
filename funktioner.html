@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101113">
+<meta name="description" content="Utforska ByggKalks funktioner och få en överblick över verktygen för dina byggberäkningar.">
+<meta property="og:title" content="Funktioner – ByggKalk">
+<meta property="og:description" content="En tydlig översikt över verktygen i ByggKalk.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=front-door-2">
+<title>Funktioner – ByggKalk</title>
+<style>
+.features-page .desktop-nav a.active{color:var(--gold-light)}
+.features-main{max-width:1160px;margin:0 auto;padding:76px 30px 110px}
+.features-intro{max-width:760px;margin-bottom:48px}
+.features-intro h1{font-family:Manrope,sans-serif;font-size:clamp(48px,5.3vw,70px);line-height:1.02;letter-spacing:-.07em;font-weight:800;margin:28px 0 20px}
+.features-intro h1 em{font-style:normal;color:var(--gold)}
+.features-intro>p{max-width:650px;color:#a9acab;font-size:15px;line-height:1.9;margin:0}
+
+.feature-overview{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(280px,.92fr);gap:42px;align-items:center;padding:30px;border:1px solid #3b3b38;background:linear-gradient(145deg,#1d1f22,#141619);position:relative}
+.feature-overview:before{content:"";position:absolute;left:0;top:0;width:48px;height:2px;background:var(--red)}
+.feature-screenshot{margin:0;padding:12px;background:#0d0e10;border:1px solid #45413a;box-shadow:0 20px 55px #0006}
+.feature-screenshot-window{position:relative;aspect-ratio:0.52;overflow:hidden;background:#101113}
+.feature-screenshot-window img{position:absolute;top:-11.6%;left:0;display:block;width:100%;height:auto}
+.feature-hotspot{position:absolute;z-index:2;left:4.7%;top:12%;width:44.5%;height:15.5%;border:2px solid transparent;border-radius:13px;background:transparent;cursor:pointer}
+.feature-hotspot:hover,.feature-hotspot:focus-visible{border-color:var(--red);background:#d9343420;outline:none}
+.feature-hotspot-window{left:51%;width:44.5%}
+.feature-hotspot-framing{left:4.7%;top:29.2%;width:44.5%;height:15.5%}
+.feature-hotspot-roof{left:51%;top:29.2%;width:44.5%;height:15.5%}
+.feature-hotspot-fence{left:4.7%;top:46.4%;width:44.5%;height:15.5%}
+.feature-hotspot-facade{left:51%;top:46.4%;width:44.5%;height:15.5%}
+.feature-hotspot-deck{left:4.7%;top:63.6%;width:44.5%;height:15.5%}
+.feature-hotspot-trim{left:51%;top:63.6%;width:44.5%;height:15.5%}
+.feature-hotspot-projects{left:4.7%;top:80.8%;width:44.5%;height:15.5%}
+.feature-hotspot-saved{left:51%;top:80.8%;width:44.5%;height:15.5%}
+.feature-detail-images{display:grid;gap:14px;max-height:78vh;overflow:auto}
+.feature-detail-images img{max-height:none;object-fit:contain}
+@media(max-width:760px){.feature-detail-images{max-height:55dvh}.feature-detail-images img{max-height:none}}
+.windows-detail-card{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto auto;align-items:start;gap:18px 24px;max-width:1120px}
+.windows-detail-heading{grid-column:1/-1}
+.windows-detail-heading h3{margin-bottom:0}
+.window-step{min-width:0;border:1px solid #393a3d;background:#111315;padding:12px}
+.window-step img{width:100%;height:clamp(280px,48vh,520px);max-height:none;object-fit:contain;object-position:center;background:#0b0c0e}
+.window-step-copy{padding:14px 5px 3px}
+.window-step-copy h4{font-family:Manrope,sans-serif;font-size:18px;line-height:1.3;margin:0 0 8px;color:#f2f0eb}
+.window-step-copy p{font-size:13px;line-height:1.75;margin:0;color:#b4b6b6}
+.windows-detail-note{grid-column:1/-1;margin:0!important}
+.windows-detail-card>.feature-detail-close{grid-column:1/-1;justify-self:start}
+@media(max-width:760px){
+.windows-detail-card{display:flex;flex-direction:column;gap:14px}
+.windows-detail-heading{width:100%}
+.window-step{width:100%;box-sizing:border-box;padding:8px}
+.window-step img{height:auto;max-height:48dvh}
+.window-step-copy{padding:11px 4px 3px}
+.window-step-copy h4{font-size:16px}
+.window-step-copy p{font-size:12px;line-height:1.65}
+.windows-detail-note{font-size:12px!important}
+}
+.feature-detail{display:none;position:fixed;z-index:1000;inset:0;box-sizing:border-box;padding:clamp(14px,3vw,30px);background:#08090af2;backdrop-filter:blur(8px);align-items:center;justify-content:center}
+.feature-detail.is-open{display:flex}
+.feature-detail-card{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr);gap:clamp(20px,3vw,38px);align-items:center;width:min(1080px,100%);max-height:100%;overflow:auto;padding:clamp(18px,3vw,34px);border:1px solid #514a3e;background:#17191b;box-shadow:0 24px 90px #000b}
+.feature-detail img{display:block;width:100%;max-height:78vh;object-fit:contain;object-position:center;border:1px solid #393a3d;background:#101113}
+.feature-detail h3{font-family:Manrope,sans-serif;font-size:clamp(28px,4vw,44px);line-height:1.1;margin:12px 0}
+.feature-detail p{color:#b4b6b6;font-size:15px;line-height:1.85;margin:0 0 22px}
+.feature-detail-close{border:1px solid #625b50;background:#242629;color:#f5f4f1;padding:11px 20px;font:inherit;font-weight:600;cursor:pointer}
+.feature-detail-close:hover{border-color:var(--gold);color:var(--gold-light)}
+.feature-hint{color:#a9acab;font-size:11px;margin:12px 0 0}
+@media(max-width:760px){
+.feature-detail{padding:12px;align-items:center}
+.feature-detail-card{display:flex;flex-direction:column;align-items:stretch;gap:14px;width:100%;max-height:94dvh;padding:14px;overflow-y:auto}
+.feature-detail img{width:100%;max-height:64dvh;object-fit:contain}
+.feature-detail h3{font-size:30px;margin:7px 0}
+.feature-detail p{font-size:13px;line-height:1.65;margin:0 0 14px}
+.feature-detail-close{align-self:flex-start;padding:10px 18px}
+}
+.feature-copy .feature-number{color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.2em}
+.feature-copy h2{font-family:Manrope,sans-serif;font-size:clamp(27px,3vw,38px);line-height:1.12;letter-spacing:-.05em;margin:18px 0 17px}
+.feature-copy p{color:#a9acab;font-size:13px;line-height:1.9;margin:0 0 13px}
+.feature-copy p:last-child{margin-bottom:0}
+@media(max-width:760px){
+.features-main{padding:55px 21px 76px}
+.features-intro{margin-bottom:30px}
+.features-intro h1{font-size:clamp(45px,11vw,60px);margin:22px 0 15px}
+.features-intro>p{font-size:12px}
+.feature-overview{grid-template-columns:1fr;gap:25px;padding:17px}
+.feature-screenshot{padding:7px}
+.feature-copy{padding:3px 4px 5px}
+.feature-copy h2{font-size:29px;margin:14px 0 12px}
+.feature-copy p{font-size:12px}
+}
+</style>
+</head>
+<body class="features-page">
+<header class="site-header">
+  <a class="brand" href="/" aria-label="ByggKalk startsida"><img src="/icon.svg" alt="" class="brand-mark"><span>BYGG<span class="brand-accent">KALK</span></span></a>
+  <button class="menu-toggle" type="button" aria-label="Öppna meny" aria-expanded="false" aria-controls="main-navigation"><span></span><span></span></button>
+  <nav class="desktop-nav" id="main-navigation" aria-label="Huvudmeny">
+    <a href="/om-byggkalk.html">Om ByggKalk</a>
+    <a href="/sa-fungerar-det.html">Så fungerar det</a>
+    <a class="active" href="/funktioner.html" aria-current="page">Funktioner</a>
+    <a href="/kontakt.html" class="nav-cta">Kontakt <span>↗</span></a>
+  </nav>
+</header>
+<main class="features-main">
+  <section class="features-intro" aria-labelledby="features-title">
+    <div class="about-kicker"><span></span> UTFORSKA BYGGKALK</div>
+    <h1 id="features-title">Verktygen för<br><em>nästa byggprojekt.</em></h1>
+    <p>Här får du en närmare titt på funktionerna i ByggKalk och hur de hjälper dig genom materialberäkningen.</p>
+  </section>
+  <section class="feature-overview" aria-labelledby="overview-title">
+    <figure class="feature-screenshot">
+      <div class="feature-screenshot-window">
+        <img src="/bilder/byggkalk-app-startvy-funktionsoversikt.png" alt="ByggKalks startsida med översikt över appens tio verktyg och funktioner" loading="eager">
+        <button class="feature-hotspot" type="button" aria-label="Visa information om Materialåtgång" aria-controls="material-detail" aria-expanded="false"></button>
+        <button class="feature-hotspot feature-hotspot-window" type="button" aria-label="Visa information om Fönster och dörrar" aria-controls="windows-detail" aria-expanded="false"></button>
+        <button class="feature-hotspot feature-hotspot-framing" type="button" aria-label="Visa information om Reglar, stomme och panel" aria-controls="framing-detail" aria-expanded="false"></button>
+        <button class="feature-hotspot feature-hotspot-roof" type="button" aria-label="Visa information om Takberäkning" aria-controls="roof-detail" aria-expanded="false"></button>
+        <button class="feature-hotspot feature-hotspot-fence" type="button" aria-label="Visa information om Staket och panel med lockläkt" aria-controls="fence-detail" aria-expanded="false"></button>
+        <button class="feature-hotspot feature-hotspot-facade" type="button" aria-label="Visa information om Fasad och panel" aria-controls="facade-detail" aria-expanded="false"></button>
+        <button class="feature-hotspot feature-hotspot-deck" type="button" aria-label="Visa information om Trall" aria-controls="deck-detail" aria-expanded="false"></button>
+        <button class="feature-hotspot feature-hotspot-trim" type="button" aria-label="Visa information om Smyg och foder" aria-controls="trim-detail" aria-expanded="false"></button>
+        <button class="feature-hotspot feature-hotspot-projects" type="button" aria-label="Visa information om Projektarkiv" aria-controls="projects-detail" aria-expanded="false"></button>
+        <button class="feature-hotspot feature-hotspot-saved" type="button" aria-label="Visa information om Sparade beräkningar" aria-controls="saved-detail" aria-expanded="false"></button>
+      </div>
+      <figcaption class="feature-hint">Tryck på Materialåtgång i bilden för att läsa mer.</figcaption>
+    </figure>
+    <div class="feature-copy">
+      <span class="feature-number">01 / ÖVERSIKT</span>
+      <h2 id="overview-title">Allt samlat på ett ställe</h2>
+      <p>När du öppnar ByggKalk möts du av en tydlig översikt över verktygen. Här väljer du vad du vill arbeta med – från materialberäkningar och tak till fönster, dörrar och trall. Du hittar också dina projekt och tidigare sparade beräkningar.</p>
+      <p>Varje funktion har sin egen plats, så att du enkelt kan komma igång med den beräkning du behöver.</p>
+    </div>
+    <section class="feature-detail" id="material-detail" aria-labelledby="material-detail-title" aria-hidden="true">
+      <div class="feature-detail-card" role="dialog" aria-modal="true">
+        <img src="/IMG_2333.jpeg" alt="Skärmbild av verktyget Materialåtgång med val av materialgrupp, dimension, yta, spill och längd">
+        <div>
+          <span class="feature-number">VERKTYG 01</span>
+          <h3 id="material-detail-title">Materialåtgång</h3>
+          <p>Beräkna åtgång av virke och byggmaterial. Välj materialgrupp och dimension, ange yta, spill och längd per bräda eller regel – och tryck på <strong>Visa resultat</strong> när du är klar.</p>
+          <p>Efter beräkningen kan du spara den, skapa en PDF eller skriva ut resultatet. Samma möjligheter finns i alla verktyg i ByggKalk.</p>
+          <button class="feature-detail-close" type="button">Stäng</button>
+        </div>
+      </div>
+    </section>
+    <section class="feature-detail windows-detail" id="windows-detail" aria-labelledby="windows-detail-title" aria-hidden="true">
+      <div class="feature-detail-card windows-detail-card" role="dialog" aria-modal="true">
+        <div class="windows-detail-heading">
+          <span class="feature-number">VERKTYG 02</span>
+          <h3 id="windows-detail-title">Fönster &amp; dörrar</h3>
+        </div>
+        <article class="window-step">
+          <img src="/IMG_2339.jpeg" alt="Projektväljaren där användaren skapar eller väljer ett projekt för fönster och dörrar">
+          <div class="window-step-copy">
+            <h4>Steg 1 – Skapa projektet</h4>
+            <p>Börja med att välja ett befintligt projekt eller skapa ett nytt. Det är här du kommer igång innan du går vidare till uppmätningen.</p>
+          </div>
+        </article>
+        <article class="window-step">
+          <img src="/IMG_2340.jpeg" alt="Fasadfotografering där fönster och dörrar markeras och modulmått registreras">
+          <div class="window-step-copy">
+            <h4>Steg 2 – Fotografera och märk upp</h4>
+            <p>När projektet är skapat går du vidare till nästa vy. Där fotograferar du husets fasader eller väljer befintliga bilder, markerar fönster och dörrar och anger modulmåtten för varje öppning.</p>
+          </div>
+        </article>
+        <p class="windows-detail-note">Bilder och mått sparas i projektet. När du är klar kan du skapa en PDF som underlag.</p>
+        <button class="feature-detail-close" type="button">Stäng</button>
+      </div>
+    </section>
+    <section class="feature-detail" id="framing-detail" aria-labelledby="framing-detail-title" aria-hidden="true">
+      <div class="feature-detail-card" role="dialog" aria-modal="true">
+        <img src="/IMG_2342.jpeg" alt="Skärmbild av verktyget Reglar, stomme och panel med väggmått, centrumavstånd och val av stomdelar">
+        <div>
+          <span class="feature-number">VERKTYG 03</span>
+          <h3 id="framing-detail-title">Reglar, stomme &amp; panel</h3>
+          <p>Här räknar du material för en vägg eller gavel i taget. Ange väggens längd och höjd samt önskat centrumavstånd mellan reglarna.</p>
+          <p>Välj vilka stomdelar som ska ingå i beräkningen, till exempel syll, hammarband och bärlina. Du kan även ange om det gäller en gavelspets.</p>
+          <p>Lägg till fler väggar eller gavlar i samma beräkning för att samla materialåtgången för hela projektet.</p>
+          <button class="feature-detail-close" type="button">Stäng</button>
+        </div>
+      </div>
+    </section>
+    <section class="feature-detail" id="roof-detail" aria-labelledby="roof-detail-title" aria-hidden="true">
+      <div class="feature-detail-card" role="dialog" aria-modal="true">
+        <img src="/IMG_2343.jpeg" alt="Skärmbild av verktyget Takberäkning med val av takpannetyp, underlag, nocklängd, takfot till nock och virkeslängder">
+        <div>
+          <span class="feature-number">VERKTYG 04</span>
+          <h3 id="roof-detail-title">Takberäkning</h3>
+          <p>Beräkna material till taket – takpannor, nock, läkt och råspont. Välj takpannetyp och ange vilket underlag du har eller om du själv vill ange takmåtten.</p>
+          <p>Fyll i nocklängd och måttet från takfot till nock. Välj sedan längder för ströläkt, bärläkt, lös råspont och råspontlucka.</p>
+          <p>Tryck på <strong>Visa resultat</strong> för att få fram beräkningen direkt i verktyget.</p>
+          <button class="feature-detail-close" type="button">Stäng</button>
+        </div>
+      </div>
+    </section>
+    <section class="feature-detail" id="fence-detail" aria-labelledby="fence-detail-title" aria-hidden="true">
+      <div class="feature-detail-card" role="dialog" aria-modal="true">
+        <img src="/IMG_2347.jpeg" alt="Skärmbild av staketberäkningen med mått för staketets längd och höjd, brädans bredd, fritt mellanrum, inköpslängd och spill">
+        <div>
+          <span class="feature-number">VERKTYG 05</span>
+          <h3 id="fence-detail-title">Staket</h3>
+          <p>Beräkna materialåtgång för ett stående staket utifrån dina valda mått.</p>
+          <p>Ange staketets längd och höjd, brädans bredd och det fria mellanrummet mellan brädorna. Välj även inköpslängd och spill.</p>
+          <p>Resultatet visar bland annat antal staketbrädor och beräknad täckbredd. Du kan skapa ett PDF-underlag.</p>
+          <button class="feature-detail-close" type="button">Stäng</button>
+        </div>
+      </div>
+    </section>
+    <section class="feature-detail" id="facade-detail" aria-labelledby="facade-detail-title" aria-hidden="true">
+      <div class="feature-detail-card" role="dialog" aria-modal="true">
+        <img src="/IMG_2348.jpeg" alt="Skärmbild av fasad- och panelberäkningen med mått för vägg, panelbrädor, lockläkt, spill och inköpslängder">
+        <div>
+          <span class="feature-number">VERKTYG 06</span>
+          <h3 id="facade-detail-title">Fasad &amp; panel</h3>
+          <p>Beräkna panelbrädor och lockläkt för fasaden utifrån väggens mått och materialens dimensioner.</p>
+          <p>Ange väggens längd och höjd, panelbrädans bredd och det fria mellanrummet. Fyll även i lockläktens bredd och spill.</p>
+          <p>Du väljer inköpslängd separat för panelbrädorna och lockläkten. Resultatet visar materialåtgången och kan sammanställas i ett PDF-underlag.</p>
+          <button class="feature-detail-close" type="button">Stäng</button>
+        </div>
+      </div>
+    </section>
+    <section class="feature-detail" id="deck-detail" aria-labelledby="deck-detail-title" aria-hidden="true">
+      <div class="feature-detail-card" role="dialog" aria-modal="true">
+        <img src="/IMG_2349.jpeg" alt="Skärmbild av trallberäkningen med val av dimension, långsida, kortsida eller area samt beräkning av trallbrädor, bjälkar och skruv">
+        <div>
+          <span class="feature-number">VERKTYG 07</span>
+          <h3 id="deck-detail-title">Trall</h3>
+          <p>Beräkna material till trall med trallbrädor, bjälkar och skruv. Välj tralldimension och ange altanens långsida och kortsida. Du kan också ange arean direkt om du vill.</p>
+          <p>Trallbrädorna räknas kant i kant utan mellanrum. Bjälkarnas centrumavstånd och skruvåtgång hämtas automatiskt från den valda dimensionen.</p>
+          <p>Resultatet redovisar fem olika längdalternativ för trallbrädorna separat, så att du kan jämföra materialåtgången.</p>
+          <button class="feature-detail-close" type="button">Stäng</button>
+        </div>
+      </div>
+    </section>
+    <section class="feature-detail" id="trim-detail" aria-labelledby="trim-detail-title" aria-hidden="true">
+      <div class="feature-detail-card" role="dialog" aria-modal="true">
+        <img src="/IMG_2350.jpeg" alt="Skärmbild av beräkningen Smyg och foder med val av typ, bredd, höjd, antal och foderbredd för fönster eller dörr">
+        <div>
+          <span class="feature-number">VERKTYG 08</span>
+          <h3 id="trim-detail-title">Smyg &amp; foder</h3>
+          <p>Beräkna smyg och foder för fönster och dörrar. Välj typ och ange bredd, höjd och antal för varje öppning. Du väljer även foderbredd.</p>
+          <p>Lägg till upp till 25 olika rader i samma beräkning. Påslaget visas per ifylld rad och inköpsförslaget räknar tillägget per fönster eller dörr.</p>
+          <p>Beräkningsresultatet kan sammanställas i ett PDF-underlag eller skrivas ut.</p>
+          <button class="feature-detail-close" type="button">Stäng</button>
+        </div>
+      </div>
+    </section>
+    <section class="feature-detail" id="projects-detail" aria-labelledby="projects-detail-title" aria-hidden="true">
+      <div class="feature-detail-card" role="dialog" aria-modal="true">
+        <img src="/IMG_2351.jpeg" alt="Skärmbild av Projektarkiv där projekt skapas med projektnamn, kund, adress och anteckningar och sparade projekt visas">
+        <div>
+          <span class="feature-number">VERKTYG 09</span>
+          <h3 id="projects-detail-title">Projektarkiv</h3>
+          <p>Samla projektets uppgifter på ett ställe. Skapa ett projekt med projektnamn, kund, adress och egna anteckningar.</p>
+          <p>Sparade projekt visas i en lista där du kan välja ett projekt och öppna det igen. Projektarkivet samlar projektinformationen och hör ihop med arbetet med bland annat fasadbilder, fönster och dörrar.</p>
+          <button class="feature-detail-close" type="button">Stäng</button>
+        </div>
+      </div>
+    </section>
+    <section class="feature-detail" id="saved-detail" aria-labelledby="saved-detail-title" aria-hidden="true">
+      <div class="feature-detail-card" role="dialog" aria-modal="true">
+        <img src="/IMG_2352.jpeg" alt="Skärmbild av företagets arkiv med sparade beräkningar, sökfält, PDF, JSON-export och möjlighet att ta bort poster">
+        <div>
+          <span class="feature-number">VERKTYG 10</span>
+          <h3 id="saved-detail-title">Sparade beräkningar</h3>
+          <p>Samla företagets sparade beräkningar i en gemensam arbetsyta. Sök bland beräkningarna och se namn, beräkningstyp och datum.</p>
+          <p>Du kan öppna PDF/utskrift, exportera beräkningar som JSON eller ta bort en sparad post. Arkivet kan nås av behöriga medlemmar på flera enheter.</p>
+          <button class="feature-detail-close" type="button">Stäng</button>
+        </div>
+      </div>
+    </section>
+  </section>
+</main>
+<footer class="site-footer">
+  <a class="brand footer-brand" href="/" aria-label="ByggKalk startsida"><img src="/icon.svg" alt="" class="brand-mark"><span>BYGG<span class="brand-accent">KALK</span></span></a>
+  <span>Smarta beräkningar. Enklare byggprojekt.</span>
+  <a class="footer-email" href="mailto:micke@byggkalk.se">micke@byggkalk.se</a>
+  <span class="copyright">© <span id="year">2026</span> BYGGKALK</span>
+</footer>
+<script>
+(() => {
+  const triggers = document.querySelectorAll('.feature-hotspot');
+  const panels = document.querySelectorAll('.feature-detail');
+  let activeTrigger = null;
+  const closePanel = (panel) => {
+    panel.classList.remove('is-open');
+    panel.setAttribute('aria-hidden', 'true');
+    if (activeTrigger) {
+      activeTrigger.setAttribute('aria-expanded', 'false');
+      activeTrigger.focus();
+    }
+    activeTrigger = null;
+    document.body.style.overflow = '';
+  };
+  triggers.forEach((trigger) => {
+    const panel = document.getElementById(trigger.getAttribute('aria-controls'));
+    if (!panel) return;
+    const close = panel.querySelector('.feature-detail-close');
+    const card = panel.querySelector('.feature-detail-card');
+    trigger.addEventListener('click', () => {
+      activeTrigger = trigger;
+      panels.forEach((other) => {
+        other.classList.remove('is-open');
+        other.setAttribute('aria-hidden', 'true');
+      });
+      panel.classList.add('is-open');
+      panel.setAttribute('aria-hidden', 'false');
+      trigger.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+      close.focus();
+    });
+    close.addEventListener('click', () => closePanel(panel));
+    panel.addEventListener('click', (event) => {
+      if (!card.contains(event.target)) closePanel(panel);
+    });
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      const openPanel = document.querySelector('.feature-detail.is-open');
+      if (openPanel) closePanel(openPanel);
+    }
+  });
+})();
+</script>
+<script src="/script.js" defer></script>
+</body>
+</html>
