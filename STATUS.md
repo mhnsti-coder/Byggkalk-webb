@@ -402,3 +402,12 @@ De fyra boxarna och respektive undersida är:
 - På `om-byggkalk.html` har avsnittet **Vår idé** kompletterats med igenkänningen från byggvardagen: en brädbit får agera anteckningsblock och måtten skrivs ner snabbt innan beräkningarna görs.
 - Ändringarna är committade på `byggkalk-aterstallning-varm`. Ingen ändring har gjorts i `main`, produktion eller appen.
 - Cloudflare Preview och visuell återkontroll av de uppdaterade sidorna återstår.
+
+
+## Avstämning 2026-12-08 – Om ByggKalk: budskap och textstil
+- Användaren har förtydligat att ByggKalk är ett digitalt hjälpmedel för materialberäkningar, inte en tjänst för allmän byggkunskap.
+- På `om-byggkalk.html` är huvudbudskapet ändrat från ”Byggkunskap. På din sida.” till ”Rätt material. Rätt beräknat.”
+- Kicker ändrad till ”ETT SMARTARE SÄTT ATT RÄKNA MATERIAL”. Ingressen beskriver nu materialåtgång, överblick och underlag inför beställning.
+- Typografin på Om-sidan har jämnats ut: samma tydliga sans-serif-familjer, mer konsekvent brödtextstorlek och radavstånd. Startsidan och de fyra godkända boxarna är inte ändrade.
+- Arbetat på `byggkalk-aterstallning-varm`, inte `main` eller produktion. Produktionsdomänen `byggkalk.se` är orörd.
+- Ändrade filer: `om-byggkalk.html` och `style.css`. Preview ska kontrolleras visuellt efter Cloudflare-bygg.
