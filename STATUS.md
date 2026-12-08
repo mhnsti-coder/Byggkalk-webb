@@ -85,3 +85,12 @@ Senast uppdaterad: 2026-12-08 kl. 13:55
 - Cacheversionen ändrad till `style.css?v=readability-3` på samtliga fem HTML-sidor.
 - CSS-commit: `5911f3ea0e5db49e7cbdd1fb7b4caaaf9d0f6406`; senaste HTML-commit: `f726c0cc76dc4b51c3ef1ec4cfc648832ee21d27`.
 - Vänta in och verifiera Cloudflare Pages-checken för senaste commit innan publicering sägs vara klar.
+
+
+## Startsida – tydligare information om app-testning 2026-12-08
+- Användaren påpekade att den gula informationsrutan kunde tolkas som att webbplatsen är i testläge.
+- Texten är ändrad för att uttryckligen säga att det är **ByggKalk-appen** som testas inför lansering.
+- Rubrik: ”Vi testar ByggKalk-appen”. Brödtexten förklarar att appens funktioner finslipas inför lanseringen.
+- Ändrat i `index.html` på produktionsgrenen `byggkalk-hemsida-v1`.
+- Commit: `62c4f28bee2231ca138fefcc1eac84ea29987abe`.
+- Cloudflare-publicering för denna commit ska verifieras innan ändringen beskrivs som live.
