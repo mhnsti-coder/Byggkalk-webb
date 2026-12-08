@@ -75,3 +75,13 @@ Senast uppdaterad: 2026-12-08 kl. 13:55
 - CSS-ändringen från commit `a72dcddb6608cfa2a2545d8a1fcd3d8ae2db3996` höjer kontrast och textstorlekar. Cachebustingen säkerställer att webbläsaren hämtar den uppdaterade filen.
 - Senaste HTML-commit: `2a5e76f4ca1bda8f23590efa5b9010ee2d60028f`.
 - Cloudflare Pages-build för senaste commit var `in_progress` vid senaste kontroll. Kontrollera slutstatus innan du säger att ändringen är live.
+
+
+## Läsbarhet – ytterligare kontraststeg 2026-12-08
+- Efter användarens återkoppling att texten blivit bättre men fortfarande kunde bli tydligare har ytterligare förstärkning gjorts direkt på produktionsgrenen.
+- Brödtexter och beskrivningar har nu nästan vit färg (`#f2f3f3`), font-weight 500, tydligare radavstånd och svag textskugga för separation från mörk bakgrund.
+- Textstorlekar för löptext har höjts ytterligare till 16 px desktop och 15 px mobil; mindre korttexter 15 px desktop/14 px mobil.
+- Små hjälprader och valtexter har också höjts. Gula etiketter har ljusats upp.
+- Cacheversionen ändrad till `style.css?v=readability-3` på samtliga fem HTML-sidor.
+- CSS-commit: `5911f3ea0e5db49e7cbdd1fb7b4caaaf9d0f6406`; senaste HTML-commit: `f726c0cc76dc4b51c3ef1ec4cfc648832ee21d27`.
+- Vänta in och verifiera Cloudflare Pages-checken för senaste commit innan publicering sägs vara klar.
