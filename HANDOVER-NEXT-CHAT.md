@@ -53,3 +53,13 @@ Användaren tyckte startsidan såg kompakt ut på datorskärm. Vi gjorde en desk
 - Vid publicering: kontrollera produktionsgrenens commit och Cloudflare-checken. Påstå inte att något är live innan checken är klar och lyckad.
 - Utgå från användarens beslut att köra direkt mot ByggKalk.se; lägg inte in Preview som extra krav.
 - Håll svaren konkreta, arbeta klart och undvik att be användaren göra onödiga kontroller.
+
+
+## Senaste ändring – textläsbarhet 2026-12-08
+Användaren upplevde att mindre text var tunn och gråvit och svår att läsa. Vi har därför gjort en global läsbarhetsjustering direkt på produktionsgrenen:
+- Ljusare textfärger/högre kontrast för brödtext, beskrivningar, navigering, sidfot och hjälpinformation.
+- Större textstorlekar för små texter på desktop och mobil.
+- Guldtonen behålls för accenter, men mindre löptext ska vara tydligt ljusgrå/vit.
+- Ändringen ligger i `style.css`, commit `a72dcddb6608cfa2a2545d8a1fcd3d8ae2db3996`.
+- Cloudflare Pages-build var fortfarande `in_progress` vid senaste kontrollen. Kontrollera produktionsdeployens check-run innan du säger att ändringen är live.
+- Fortsätt arbeta direkt mot ByggKalk.se enligt användarens uttryckliga instruktion. Appen ska inte röras.
