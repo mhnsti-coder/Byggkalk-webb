@@ -1,83 +1,60 @@
 # ByggKalk webb – STATUS
 
-Senast uppdaterad: 2026-12-06
+Senast uppdaterad: 2026-12-08 kl. 13:55
 
-## Repo och arbetsyta
-- Repository: mhnsti-coder/Byggkalk-webb
-- Arbetsgren: byggkalk-hemsida-v1
-- Cloudflare Pages-projekt: byggkalk-webb
-- Aktuell arbets-/förhandsvisningsadress som användaren uppgett: https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev/
-- Registrerad domän: byggkalk.se
-- Arbetet ska fortsätta på arbetsgrenen. Ändra inte main eller produktionsinställningar utan uttryckligt godkännande.
-- Senast verifierade branch-HEAD i tidigare avstämning: 49833808cd9e290dbb0d959ba06954724215ad9c. Kontrollera HEAD igen före kodändring.
+## Projekt och avgränsning
+- Webbplats: https://byggkalk.se
+- GitHub-repo: mhnsti-coder/Byggkalk-webb
+- Produktionsgren: `byggkalk-hemsida-v1`
+- Cloudflare Pages-projekt: `byggkalk-webb`
+- Detta projekt gäller ENDAST ByggKalks webbplats.
+- ByggKalk-appen ska lämnas helt ifred: inget arbete i appens repo, Supabase, Vercel eller appens kod.
+- Användarens arbetssätt från och med 2026-12-08: arbeta direkt mot ByggKalk.se. Preview är inte ett separat godkännandesteg när användaren redan har sagt att Preview är färdig och att vi ska köra direkt mot produktionen. Gör inte användaren till testare av onödiga mellanversioner.
 
-## Syfte och produkt
-ByggKalk är klar som produkt enligt användarens besked. Fortsatt arbete i denna uppgift gäller enbart ByggKalks hemsida, inte apputveckling.
+## Senaste produktionsstatus – desktop-layout
+- Användaren uppmärksammade att startsidan såg för kompakt ut på datorskärm.
+- Beslut: förbättra desktop-layouten utan att försämra mobilversionen.
+- Ändringar i `style.css`:
+  - större desktop-header och navigering
+  - större hero/huvudgrafik och logotyp
+  - större rubrik och ingress
+  - bredare och tydligare lanseringsruta
+  - bredare navigeringsrutor med större text och höjd
+  - luftigare sektion för produktinformation och större innehållsytor
+  - särskilda desktopregler från 1000 px och uppåt, mellanläge för surfplatta och extra breda skärmar
+  - befintliga mobilregler under 700/760 px lämnade kvar
+- `index.html`: cacheversion för CSS ändrad till `style.css?v=desktop-layout-1`.
+- Ändringen gjordes på arbetsgrenen `desktop-layout-2026-12-08`, PR #3 skapades och slogs sedan ihop till produktionsgrenen efter användarens tydliga instruktion att arbeta direkt mot ByggKalk.se.
+- PR #3: https://github.com/mhnsti-coder/Byggkalk-webb/pull/3
+- Merge-/produktionscommit: `a34bf4e660b96c509beafe04385b8edd21bde3d6`
+- Cloudflare Pages check för produktionscommit: **completed / success**, deployed successfully kl. 13:54 UTC den 8 december 2026.
+- Cloudflare angav deployment-ID `65a8a6e8-0748-46b1-8944-72a97be00a2e`.
+- Produktionsdeployen är alltså bekräftad som lyckad. Visuell slutkontroll efter hård omladdning på användarens dator är ännu inte rapporterad.
+- Användaren ska inte hänvisas till Preview-länkar. Kontrollera direkt på https://byggkalk.se efter omladdning.
 
-## Aktuellt startsidelayout – bekräftat av användarens skärmbild
-- Toppmeny med ByggKalk-logotyp.
-- Stor huvudbild med byggarbetsplatsmotiv.
-- Huvudbudskap: ”Räkna rätt. Beställ rätt.”
-- Kort introduktionstext om ByggKalk.
-- Fyra boxar direkt under huvudbilden:
-  01 Om ByggKalk
-  02 Så fungerar det
-  03 Utforska funktionerna
-  04 Kontakt
+## Kontaktformulär – klart och verifierat av användaren
+- Kontaktformuläret har publicerats på ByggKalk.se.
+- Användaren har skickat ett testmeddelande från formuläret och bekräftat att ett mejl kom fram.
+- Formulär och e-postleverans fungerar i användarens test.
+- Formuläret använder befintlig `/api/contact`-funktion och Resend. Användaren hade redan konfigurerat Resend och bad uttryckligen att vi inte skulle börja kontrollera den inställningen om och om igen.
+- Kontaktformuläret ska vara kvar. Rör inte fungerande Resend-/e-postkonfiguration utan uttryckligt behov och godkännande.
 
-## Fastställd navigationsprincip
-När besökaren klickar på respektive box ska en separat undersida öppnas med fördjupad information för den rubriken. Arbetet nu är att färdigställa innehållet på dessa fyra undersidor. Det är inte en uppgift att bygga om huvudbilden eller startsidans grundlayout.
+## Webbplatsens innehåll och design
+- Varumärkesprofil: svart/mörk bas, rött och metalliskt guld.
+- Startsidan har ByggKalk-logotyp, budskapet ”Räkna rätt. Beställ rätt.”, introduktion, lanseringsinformation och fyra navigeringsrutor:
+  1. Om ByggKalk
+  2. Så fungerar det
+  3. Utforska funktionerna
+  4. Kontakt
+- Webbplatsen har separata undersidor för information, funktioner och kontakt.
+- Behåll den etablerade visuella identiteten. Ändra inte mobilens layout när desktop justeras, om det inte uttryckligen efterfrågas.
+- Kontaktformuläret är nu en fungerande del av kontaktsidan.
 
-## Nästa arbetsuppgift
-Arbeta med de fyra separata undersidorna:
-1. Om ByggKalk – information om ByggKalk.
-2. Så fungerar det – förklaring av hur ByggKalk används.
-3. Utforska funktionerna – information om funktionerna.
-4. Kontakt – kontaktinformation.
-
-Utgå från befintlig design och webbplatsens faktiska innehåll. Stäm av rätt kodkälla och aktuell preview innan implementation. Ta en undersida i taget och bevara startsidans nuvarande upplägg.
-
-## Kontakt – fast produktbeslut
-- Kontaktformuläret är nedlagt eftersom det inte fungerade.
-- Formuläret ska inte återinföras.
-- Ingen Resend-integration, kontakt-API eller formulärtest ingår i aktuell uppgift.
-- Kontaktboxens undersida ska erbjuda kontaktväg utan formulär. Tidigare angiven e-postadress: micke@byggkalk.se.
-- Äldre formulärkod kan fortfarande finnas i äldre källkod i repot. Att sådan kod finns innebär inte att funktionen ingår eller ska aktiveras.
-
-## Skillnad mellan aktuell preview och GitHub-filer
-Vid avstämningen 2026-12-06 visade användarens aktuella preview/skärmbild startsidan med de fyra boxarna ovan.
-De avlästa filerna på grenen byggkalk-hemsida-v1 visar däremot:
-- index.html: helskärmsbild-hållsida.
-- index-launch.html: äldre presentationssida med innehållssektioner på samma sida, tio verktygskort och äldre kontaktformulär/dialog.
-- style.css och script.js hör till den äldre presentationssidan.
-De avlästa GitHub-filerna matchar alltså inte fullt ut det upplägg med fyra separata box-undersidor som användaren visade och beskrev. Den angivna preview-adressen är https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev/. Rätt branch/commit/deployment bakom denna preview är ännu inte verifierad. Innan kodändringar måste rätt källa identifieras. Skriv inte över eller bygg vidare på fel version.
-
-## Cloudflare och domän
-- Cloudflare Pages-projektet har tidigare identifierats som byggkalk-webb.
-- Användaren har tidigare lagt till byggkalk.se via Custom domains och tryckt Activate domain.
-- En tidigare skärmbild visade statusen Initializing. Det är historisk status och får inte beskrivas som aktuell.
-- Aktuell status för byggkalk.se, produktionsdeployment och kopplingen mellan den aktuella preview-adressen och GitHub-grenen är inte verifierad i denna avstämning.
-- Ändra inte DNS, MX, SPF, DKIM eller DMARC. Användaren har fungerande e-post på domänen och sådana poster får inte röras utan uttryckligt godkännande.
-
-## GitHub-avstämning 2026-12-06
-Lästa filer på grenen byggkalk-hemsida-v1: STATUS.md, HANDOVER-NEXT-CHAT.md, index.html, index-launch.html, style.css, script.js och README.md.
-Ingen kodändring har gjorts i samband med denna dokumentationsuppdatering. Ingen ny deployment eller Cloudflare-inställning har ändrats.
-
-## Arbetsregler
-- Hemsidan är uppdraget här – inte appen.
-- ByggKalk är klar enligt användaren; ifrågasätt inte det eller be användaren bekräfta det igen.
-- Fyra boxar på startsidan ska leda till fyra separata undersidor.
-- Arbeta metodiskt och verifiera faktisk fil/deployment innan ändring.
-- Uppdatera både STATUS.md och HANDOVER-NEXT-CHAT.md när beslut eller implementation ändras.
-- Kontaktformuläret är nedlagt och får inte återinföras.
-
-
-## Kontaktformulär – utvecklingsarbete 2026-12-08
-- Separat utvecklingsgren: `kontaktformular-2026-12-08`, skapad från produktionsgrenen efter godkänd publicering av hemsidan.
-- Kontaktformuläret är återinfört i `kontakt.html` på utvecklingsgrenen.
-- Ny `contact-form.js` skickar formuläret som JSON till befintligt `/api/contact`.
-- `functions/api/contact.js` återanvänds oförändrad. Den skickar via Resend till `micke@byggkalk.se`, med besökarens adress som reply-to.
-- Formuläret har fältvalidering, statusmeddelanden och honeypot-fält. CSS är tillagd i `style.css`.
-- Användaren har bekräftat att Resend redan är upplagt och att detta kontrollerades upprepade gånger tidigare. Be inte användaren kontrollera eller lägga upp Resend igen.
-- Koden är verifierad i GitHub på utvecklingsgrenen. Den är inte ännu deployad eller testad via Cloudflare Pages. Produktionsgrenen och produktionshemsidan har inte ändrats av detta arbete.
-- Nästa steg: skapa/inspektera PR och kontrollera att Cloudflare skapar en Preview för utvecklingsgrenen. Testa formuläret i Preview innan eventuell publicering.
+## Viktiga arbetsregler
+1. Arbeta med ByggKalk.se och dess repo/Cloudflare Pages-projekt – inte appen.
+2. Användaren har uttryckligen valt direkt arbete mot produktion när Preview är färdig. Fråga inte om Preview-godkännande igen i detta normala arbetssätt.
+3. Var tydlig med vad som är genomfört och verifierat. Kontrollera Cloudflare/GitHub deploymentstatus innan du säger att publicering är klar.
+4. Ändra inte DNS, MX, SPF, DKIM eller DMARC.
+5. Ändra inte appens repo, kod, Supabase eller Vercel.
+6. Uppdatera STATUS.md och HANDOVER-NEXT-CHAT.md när större beslut eller implementationer ändras.
+7. Undvik att skicka användaren runt i Cloudflare-menyer eller be om kontroller som redan gjorts.
