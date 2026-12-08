@@ -1,6 +1,6 @@
 # ByggKalk webb – STATUS
 
-Senast uppdaterad: 2026-12-08 kl. 13:55
+Senast uppdaterad: 2026-12-08 kl. 17:48
 
 ## Projekt och avgränsning
 - Webbplats: https://byggkalk.se
@@ -59,7 +59,6 @@ Senast uppdaterad: 2026-12-08 kl. 13:55
 6. Uppdatera STATUS.md och HANDOVER-NEXT-CHAT.md när större beslut eller implementationer ändras.
 7. Undvik att skicka användaren runt i Cloudflare-menyer eller be om kontroller som redan gjorts.
 
-
 ## Läsbarhet – textkontrast 2026-12-08
 - Användaren påpekade att mindre text upplevdes som tunn och gråvit och svår att läsa.
 - Uppdatering gjord direkt på produktionsgrenen `byggkalk-hemsida-v1` i `style.css`.
@@ -68,14 +67,12 @@ Senast uppdaterad: 2026-12-08 kl. 13:55
 - Commit: `a72dcddb6608cfa2a2545d8a1fcd3d8ae2db3996`.
 - Cloudflare Pages build startade och var `in_progress` vid senaste kontrollen. Kontrollera att check-run slutförs med `success` innan ändringen beskrivs som publicerad.
 
-
 ## Uppföljning läsbarhet – cachefix 2026-12-08
 - Första läsbarhetsändringen syntes inte för användaren. Orsak som identifierats: HTML-sidorna behöll sina tidigare CSS-query-versioner, vilket kunde göra att webbläsaren fortsatte använda cachad CSS.
 - Cacheversionen har därför ändrats till `style.css?v=readability-2` på samtliga fem sidor: index, om ByggKalk, så fungerar det, funktioner och kontakt.
 - CSS-ändringen från commit `a72dcddb6608cfa2a2545d8a1fcd3d8ae2db3996` höjer kontrast och textstorlekar. Cachebustingen säkerställer att webbläsaren hämtar den uppdaterade filen.
 - Senaste HTML-commit: `2a5e76f4ca1bda8f23590efa5b9010ee2d60028f`.
 - Cloudflare Pages-build för senaste commit var `in_progress` vid senaste kontroll. Kontrollera slutstatus innan du säger att ändringen är live.
-
 
 ## Läsbarhet – ytterligare kontraststeg 2026-12-08
 - Efter användarens återkoppling att texten blivit bättre men fortfarande kunde bli tydligare har ytterligare förstärkning gjorts direkt på produktionsgrenen.
@@ -86,7 +83,6 @@ Senast uppdaterad: 2026-12-08 kl. 13:55
 - CSS-commit: `5911f3ea0e5db49e7cbdd1fb7b4caaaf9d0f6406`; senaste HTML-commit: `f726c0cc76dc4b51c3ef1ec4cfc648832ee21d27`.
 - Vänta in och verifiera Cloudflare Pages-checken för senaste commit innan publicering sägs vara klar.
 
-
 ## Startsida – tydligare information om app-testning 2026-12-08
 - Användaren påpekade att den gula informationsrutan kunde tolkas som att webbplatsen är i testläge.
 - Texten är ändrad för att uttryckligen säga att det är **ByggKalk-appen** som testas inför lansering.
@@ -95,7 +91,6 @@ Senast uppdaterad: 2026-12-08 kl. 13:55
 - Commit: `62c4f28bee2231ca138fefcc1eac84ea29987abe`.
 - Cloudflare-publicering för denna commit ska verifieras innan ändringen beskrivs som live.
 
-
 ## Funktionsbild – korrigerad placering av klickytor 2026-12-08
 - Användaren visade att den röda hover-/fokusmarkeringen på funktionsbilden låg förskjuten i förhållande till appens funktionskort.
 - Orsaken finns i `funktioner.html`: tio absoluta `.feature-hotspot`-knappar låg med ungefärliga koordinater ovanpå en beskuren och uppskalad skärmbild.
@@ -103,13 +98,11 @@ Senast uppdaterad: 2026-12-08 kl. 13:55
 - Ändringen är samlad med dokumentationen i en gemensam Git-commit för att undvika onödiga separata publiceringar.
 - Cloudflare-status ska verifieras för den nya produktionscommitten innan ändringen sägs vara publicerad.
 
-
 ## Bildsekvens på Så fungerar det – cachefelsökning 2026-12-08
 - Användaren bekräftar att bildsekvensen fungerade på Preview men inte på ByggKalk.se efter övergången till produktionsgrenen.
 - Verifierat att MP4-filen finns i båda grenarna med samma Git-blob SHA och storlek 17 749 085 byte; HTML har samma videospelare och sökväg.
 - För att kringgå eventuell gammal cache för videofilen har källadressen fått en versionsparameter `?v=20261208-2` och videon använder `preload="auto"`.
 - Ändringen är samlad med dokumentationen i samma commit. Kontrollera Cloudflare Pages-checken innan den anges som publicerad. Om spelaren fortfarande visar 0:00 behöver nästa steg vara att kontrollera HTTP-svar/Range och MIME-typ på produktionsdomänen.
-
 
 ## Bildsekvens på Så fungerar det – överlämning/felsökning 2026-12-08 kl. 14:55
 - Användaren bekräftar att bildsekvensen fungerar på mobil men inte på dator. På datorn används Google Chrome. Webbplatsen ska fungera i vanliga moderna webbläsare, inte bara i användarens egen webbläsare.
@@ -117,6 +110,14 @@ Senast uppdaterad: 2026-12-08 kl. 13:55
 - MP4-filen finns i både byggkalk-hemsida-v1 och byggkalk-aterstallning-varm, med samma Git-blob SHA och storlek 17 749 085 byte.
 - Videokällan i sa-fungerar-det.html har fått query-version ?v=20261208-2 och preload="auto". Den ändringen publicerades, men användaren rapporterar att det fortfarande inte fungerar på dator. Den är alltså inte en lösning.
 - Exakt codec/container/metadata har ännu INTE verifierats. HEVC/H.265 är endast en hypotes och får inte dokumenteras som fastställd orsak.
-- Nästa steg i ny chatt: hämta/inspektera den exakta MP4-filen och kontrollera ffprobe/MediaInfo: video codec, profile, pixel format, resolution, frame rate, audio codec, moov atom/faststart. Kontrollera även HTTP headers och byte-range response från ByggKalk.se.
+- Nästa steg i ny chatt: hämta/inspektera den exakta MP4-filen och kontrollera ffprobe/MediaInfo: video codec, profile, pixel format, resolution, frame rate, audio codec, moov atom/faststart. Kontrollera även HTTP headers och byte-range response på produktionsdomänen.
 - Om filen inte är brett kompatibel: skapa en H.264/AVC + AAC MP4 med yuv420p och faststart, testa i Chrome/Edge/Safari/Firefox innan en enda samlad produktionspublicering. Bevara originalfilen tills ersättaren är verifierad.
 - Ingen ytterligare ändring eller publicering ska göras innan orsaken har verifierats. Samla kod och dokumentation i en commit för att minimera antalet uppdateringar.
+
+
+## Statusavstämning – 2026-12-08 kl. 17:48
+- STATUS.md och HANDOVER-NEXT-CHAT.md har uppdaterats för att dokumentera var felsökningen faktiskt står.
+- Ingen videofil har ännu analyserats med ffprobe/MediaInfo. GitHub-referensen till MP4:an har identifierats, men videons binärdata har inte kunnat hämtas till analysmiljön via den tillgängliga anslutningen.
+- Användaren har därför ombetts ladda upp exakt fil `ByggKalk_Fonster_Dorrar_stillbildssekvens_v9.mp4` i chatten.
+- Ingen kodändring, videokonvertering eller ny publicering har gjorts i denna felsökningsrunda. Tidigare cacheparameter `?v=20261208-2` är redan dokumenterad ovan och har enligt användaren inte löst desktopproblemet.
+- Nästa steg när filen finns tillgänglig: kör ffprobe/MediaInfo och kontrollera codec/profile, pixel format, upplösning, bildfrekvens, ljudcodec och faststart. Därefter kontrollera HTTP Range/MIME på produktionen vid behov.
