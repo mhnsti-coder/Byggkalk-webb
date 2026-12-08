@@ -411,3 +411,10 @@ De fyra boxarna och respektive undersida är:
 - Typografin på Om-sidan har jämnats ut: samma tydliga sans-serif-familjer, mer konsekvent brödtextstorlek och radavstånd. Startsidan och de fyra godkända boxarna är inte ändrade.
 - Arbetat på `byggkalk-aterstallning-varm`, inte `main` eller produktion. Produktionsdomänen `byggkalk.se` är orörd.
 - Ändrade filer: `om-byggkalk.html` och `style.css`. Preview ska kontrolleras visuellt efter Cloudflare-bygg.
+
+
+## Avstämning 2026-12-08 – målgrupp för ByggKalk
+- Användaren har förtydligat att appen även ska kommuniceras som användbar för privatpersoner, inte enbart yrkesverksamma inom bygg.
+- På `om-byggkalk.html` är ingressen och beskrivningen av verktyget justerade till att uttryckligen nämna både yrkesverksamma inom bygg och privatpersoner.
+- Formuleringen ”hantverkare och hemmafixare” används även i brödtexten för att göra målgruppen lätt att känna igen.
+- Startsidan och de fyra godkända boxarna är fortsatt orörda. Endast Om-sidans text och metadata har ändrats i denna omgång.
