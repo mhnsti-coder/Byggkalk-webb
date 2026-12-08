@@ -63,3 +63,7 @@ Användaren upplevde att mindre text var tunn och gråvit och svår att läsa. V
 - Ändringen ligger i `style.css`, commit `a72dcddb6608cfa2a2545d8a1fcd3d8ae2db3996`.
 - Cloudflare Pages-build var fortfarande `in_progress` vid senaste kontrollen. Kontrollera produktionsdeployens check-run innan du säger att ändringen är live.
 - Fortsätt arbeta direkt mot ByggKalk.se enligt användarens uttryckliga instruktion. Appen ska inte röras.
+
+
+## Läsbarhet – uppföljning och cachefix 2026-12-08
+Första färg-/storleksjusteringen syntes inte för användaren. Vi hittade att HTML-sidorna fortfarande refererade till äldre CSS-cacheversioner. Därför uppdaterades cacheparametern till `/style.css?v=readability-2` på alla fem sidor: `index.html`, `om-byggkalk.html`, `sa-fungerar-det.html`, `funktioner.html` och `kontakt.html`. Detta tvingar webbläsaren att hämta den nya CSS-filen. CSS innehåller tydligare kontrast och större text. Senaste HTML-commit `2a5e76f4ca1bda8f23590efa5b9010ee2d60028f`; kontrollera Cloudflare-checken för senaste commit innan publicering sägs vara klar. Arbeta fortsatt direkt mot ByggKalk.se; appen ska inte röras.
