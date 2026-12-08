@@ -530,3 +530,10 @@ Startsidan ska få en snygg post-it-lapp som informerar om att ByggKalk är i te
 - Arbeta endast på `byggkalk-aterstallning-varm`.
 - Rör inte `main`, `byggkalk.se`, DNS, e-postposter eller Cloudflare production settings.
 - Rör inte appen eller dess Supabase-resurser.
+
+
+### Akut layoutfix – 8 december 2026
+- Mobilskärmbilden visade att .home-product var felaktigt placerad inuti main.home-main (flex-container). Hero och produktsektion hamnade därför sida vid sida och innehållet klipptes.
+- Fix: flytta .home-product till efter </main> så att produktpresentationen ligger i en egen fullbreddssektion under startsidans ursprungliga hero. Commit 773c97cfbe63ce1eb744dac237d9f463475fe966.
+- Kontrollera Cloudflare Preview efter deployment och verifiera mobil + desktop. Startsidan ska visa hero först, därefter testnotis (inuti hero) och sedan produktpresentation/omröstning i full bredd.
+- Låt de fyra boxarnas innehåll och länkar vara oförändrade.
