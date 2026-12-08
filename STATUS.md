@@ -430,3 +430,10 @@ De fyra boxarna och respektive undersida är:
 - Kodcommits: `2aff0640fa852dde056eb411fa00a3fd8dbc4e07` (startsida), `d6d9e87fae642939b28132755b341ed764cde60e` (CSS), `e0e59f4eae2a273ebe9f94da3f4efb7935ca55e5` (cacheversion).
 - Cloudflare Preview för dessa commits är inte verifierad. Ingen ändring har gjorts i `main`, `byggkalk.se`, Cloudflare production settings eller app/Supabase.
 - Nästa steg: godkänn separat lagring för anonym omröstning innan röstknapparna aktiveras. Befintlig överlämning förbjuder ändringar i appens Supabase; använd därför inte appens databas utan uttryckligt nytt beslut.
+
+
+## Layoutkorrigering 2026-12-08 – startsidan
+- Efter användarens mobilskärmbild upptäcktes att produktsektionen låg inuti .home-main, vars befintliga flex-layout är avsedd för enbart hero-sektionen. Detta gjorde att hero och produktpresentation placerades bredvid varandra och klipptes på mobil.
+- Korrigerat genom att flytta hela .home-product-sektionen utanför main.home-main, så den ligger under den ursprungliga startsidans hero och använder full bredd.
+- Commit: 773c97cfbe63ce1eb744dac237d9f463475fe966.
+- GitHub-HTML kontrollerad efter ändringen. Cloudflare Preview och visuell kontroll på mobil/desktop återstår. Be användaren kontrollera preview innan ytterligare designändringar.
