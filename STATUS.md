@@ -70,3 +70,14 @@ Ingen kodändring har gjorts i samband med denna dokumentationsuppdatering. Inge
 - Arbeta metodiskt och verifiera faktisk fil/deployment innan ändring.
 - Uppdatera både STATUS.md och HANDOVER-NEXT-CHAT.md när beslut eller implementation ändras.
 - Kontaktformuläret är nedlagt och får inte återinföras.
+
+
+## Kontaktformulär – utvecklingsarbete 2026-12-08
+- Separat utvecklingsgren: `kontaktformular-2026-12-08`, skapad från produktionsgrenen efter godkänd publicering av hemsidan.
+- Kontaktformuläret är återinfört i `kontakt.html` på utvecklingsgrenen.
+- Ny `contact-form.js` skickar formuläret som JSON till befintligt `/api/contact`.
+- `functions/api/contact.js` återanvänds oförändrad. Den skickar via Resend till `micke@byggkalk.se`, med besökarens adress som reply-to.
+- Formuläret har fältvalidering, statusmeddelanden och honeypot-fält. CSS är tillagd i `style.css`.
+- Användaren har bekräftat att Resend redan är upplagt och att detta kontrollerades upprepade gånger tidigare. Be inte användaren kontrollera eller lägga upp Resend igen.
+- Koden är verifierad i GitHub på utvecklingsgrenen. Den är inte ännu deployad eller testad via Cloudflare Pages. Produktionsgrenen och produktionshemsidan har inte ändrats av detta arbete.
+- Nästa steg: skapa/inspektera PR och kontrollera att Cloudflare skapar en Preview för utvecklingsgrenen. Testa formuläret i Preview innan eventuell publicering.

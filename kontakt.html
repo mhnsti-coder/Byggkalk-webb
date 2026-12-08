@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101113">
-<meta name="description" content="Kontakta ByggKalk via e-post.">
+<meta name="description" content="Kontakta ByggKalk via formuläret eller e-post.">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=contact-email-1">
+<link rel="stylesheet" href="/style.css?v=contact-form-1">
 <title>Kontakt – ByggKalk</title>
 </head>
 <body class="contact-page">
@@ -27,9 +27,36 @@
   <section class="contact-intro">
     <div class="about-kicker"><span></span> KONTAKTA OSS</div>
     <h1>Vi hjälper dig<br><em>gärna vidare.</em></h1>
-    <p>Har du en fråga om ByggKalk eller vill veta mer? Hör gärna av dig via e-post.</p>
+    <p>Har du en fråga om ByggKalk, vill veta mer eller lämna en synpunkt? Skicka ett meddelande så återkommer vi.</p>
+
+    <form class="contact-form" id="contact-form" novalidate>
+      <div class="contact-form-grid">
+        <label class="contact-field">
+          <span>NAMN</span>
+          <input type="text" name="name" autocomplete="name" maxlength="100" required>
+        </label>
+        <label class="contact-field">
+          <span>E-POST</span>
+          <input type="email" name="email" autocomplete="email" maxlength="254" required>
+        </label>
+      </div>
+      <label class="contact-field">
+        <span>ÄMNE</span>
+        <input type="text" name="subject" maxlength="150" required>
+      </label>
+      <label class="contact-field">
+        <span>MEDDELANDE</span>
+        <textarea name="message" rows="6" maxlength="5000" required></textarea>
+      </label>
+      <div class="contact-trap" aria-hidden="true">
+        <label> lämna detta fält tomt <input type="text" name="company" tabindex="-1" autocomplete="off"></label>
+      </div>
+      <button class="contact-submit" type="submit"><span>SKICKA MEDDELANDE</span><span aria-hidden="true">↗</span></button>
+      <p class="contact-form-status" id="contact-form-status" role="status" aria-live="polite"></p>
+    </form>
+
     <div class="contact-email-panel">
-      <span class="contact-email-label">MEJLA OSS</span>
+      <span class="contact-email-label">VILL DU HELLRE MEJLA DIREKT?</span>
       <a class="contact-direct" href="mailto:micke@byggkalk.se">micke@byggkalk.se <span>↗</span></a>
     </div>
   </section>
@@ -41,5 +68,6 @@
   <span class="copyright">© <span id="year">2026</span> BYGGKALK</span>
 </footer>
 <script src="/script.js" defer></script>
+<script src="/contact-form.js" defer></script>
 </body>
 </html>
