@@ -129,3 +129,15 @@ Senast uppdaterad: 2026-12-08 kl. 17:52
 - Ändringar görs direkt mot produktionsgrenen `byggkalk-hemsida-v1`, enligt användarens instruktion. Preview är inte ett separat godkännandesteg.
 - Felsökning och förbättringar ska planeras varsamt så att den fungerande webbplatsen inte störs. Verifiera ändringar och produktionsdeploy innan de rapporteras som klara.
 - Detta gäller webbplatsen. ByggKalk-appen är ett separat projekt och ska inte blandas ihop med webbplatsen.
+
+
+## Korrigerad nulägesbild – 2026-12-08 kl. 22:01
+Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck av att fler webbplatsdelar än videosekvensen återstår.
+
+- Användarens aktuella bekräftelse: **ByggKalk.se fungerar som den ska i övrigt.**
+- Startsidan, undersidorna, navigeringen, layouten och kontaktfunktionen/kontaktsidan fungerar. Kontaktsidan är alltså **klar** och ska inte byggas om eller tas bort.
+- Kontaktformuläret/e-postflödet ska lämnas orört. Tidigare test har bekräftat att meddelande kommer fram.
+- **Den enda kvarvarande öppna punkten är bildsekvensen/videon på sidan ”Så fungerar det”.** Den fungerar på mobil men inte på dator enligt tidigare test.
+- Ingen annan funktion eller sida ska behandlas som ett pågående fel eller föreslås ändras utan att användaren först rapporterar ett nytt problem.
+- Nästa tekniska arbete är enbart att fastställa varför videon inte spelas på dator. Analysera den exakta MP4-filen och därefter vid behov HTTP Range/MIME på produktionsdomänen. Ingen gissningsbaserad kod- eller videoförändring.
+- Håll ändringen avgränsad till webbplatsen och minimera antalet publiceringar. Appen, Supabase och Vercel är fortsatt helt utanför uppdraget.
