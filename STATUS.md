@@ -1,6 +1,6 @@
 # ByggKalk webb – STATUS
 
-Senast uppdaterad: 2026-12-08 kl. 17:48
+Senast uppdaterad: 2026-12-08 kl. 17:52
 
 ## Projekt och avgränsning
 - Webbplats: https://byggkalk.se
@@ -121,3 +121,11 @@ Senast uppdaterad: 2026-12-08 kl. 17:48
 - Användaren har därför ombetts ladda upp exakt fil `ByggKalk_Fonster_Dorrar_stillbildssekvens_v9.mp4` i chatten.
 - Ingen kodändring, videokonvertering eller ny publicering har gjorts i denna felsökningsrunda. Tidigare cacheparameter `?v=20261208-2` är redan dokumenterad ovan och har enligt användaren inte löst desktopproblemet.
 - Nästa steg när filen finns tillgänglig: kör ffprobe/MediaInfo och kontrollera codec/profile, pixel format, upplösning, bildfrekvens, ljudcodec och faststart. Därefter kontrollera HTTP Range/MIME på produktionen vid behov.
+
+
+## Förtydligande – webbplatsens driftstatus 2026-12-08 kl. 17:52
+- **ByggKalk.se är i full drift och är den skarpa produktionswebbplatsen.** Den ska inte beskrivas som en webbplats under utveckling, test eller pilot.
+- Allt arbete i detta repo gäller den befintliga live-webbplatsen på https://byggkalk.se.
+- Ändringar görs direkt mot produktionsgrenen `byggkalk-hemsida-v1`, enligt användarens instruktion. Preview är inte ett separat godkännandesteg.
+- Felsökning och förbättringar ska planeras varsamt så att den fungerande webbplatsen inte störs. Verifiera ändringar och produktionsdeploy innan de rapporteras som klara.
+- Detta gäller webbplatsen. ByggKalk-appen är ett separat projekt och ska inte blandas ihop med webbplatsen.
