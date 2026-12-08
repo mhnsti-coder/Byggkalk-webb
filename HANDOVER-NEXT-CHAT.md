@@ -501,3 +501,32 @@ Arbetsmiljö:
 
 ## Ny målgruppsförtydligande – 8 december 2026
 Användaren har bekräftat att även privatpersoner ska kunna använda ByggKalk. Marknadsföringen får därför inte beskriva appen som enbart för yrkesverksamma byggare. På Om-sidan ska målgruppen framgå som både yrkesverksamma inom bygg och privatpersoner/hemmafixare. Nuvarande text lyder i sak: ”ByggKalk är ett digitalt hjälpmedel för både yrkesverksamma inom bygg och privatpersoner … oavsett om du arbetar med bygg varje dag eller planerar ett projekt hemma.” Håll samma inkluderande målgrupp i kommande undersidor, men beskriv bara funktioner som faktiskt finns i appen.
+
+
+---
+
+## NY ÖVERLÄMNING – Startsida: testläge, presentation och omröstning (8 december 2026)
+
+### Användarens uppdrag
+Startsidan ska få en snygg post-it-lapp som informerar om att ByggKalk är i testläge och snart lanseras. Besökarna ska också få en tydlig, korrekt förklaring av vad ByggKalk är innan de svarar Ja, Kanske eller Nej på frågan om produkten verkar intressant.
+
+### Genomfört i arbetsgrenen
+- Repo: `mhnsti-coder/Byggkalk-webb`
+- Branch: `byggkalk-aterstallning-varm`
+- `index.html`: testlägesnotis, förklarande produktsektion och visuellt utformade Ja/Kanske/Nej-alternativ.
+- `style.css`: matchande svart/guld/röd design, responsiv layout för mobil och desktop.
+- Fyra godkända startsidesboxar har lämnats med samma innehåll och länkar.
+- Nuvarande logotypmarkering använder befintlig `/icon.svg`. Den fullständiga logotypbild som användaren bifogade i chatten är ännu inte uppladdad som fil i repo. Använd inte en återskapad ersättningslogotyp; byt först när originalfilen finns i arbetsgrenen.
+- Senaste commits: `2aff0640fa852dde056eb411fa00a3fd8dbc4e07`, `d6d9e87fae642939b28132755b341ed764cde60e`, `e0e59f4eae2a273ebe9f94da3f4efb7935ca55e5`.
+
+### Viktigt om omröstningen
+- Omröstningens utseende är förberett men Ja/Kanske/Nej-knapparna är inaktiverade.
+- Det finns ännu ingen central lagring av anonyma röster och inga resultat kan visas. Aktivera inte knapparna förrän backend och integritetsskydd är överenskomna och testade.
+- Tidigare instruktioner säger att appens Supabase, tabeller, Edge Functions, Auth och data inte får röras. Använd inte appens databas för webbplatsomröstningen utan ett nytt, uttryckligt godkännande.
+- Nästa beslut behövs: vilken separat lagringstjänst/webbplatsbackend får användas för att spara och räkna röster?
+
+### Verifiering och skyddsräcken
+- Cloudflare Preview för de nya commitsen är ännu inte verifierad. Öppna preview och kontrollera mobil/desktop innan användaren ombeds godkänna utseendet.
+- Arbeta endast på `byggkalk-aterstallning-varm`.
+- Rör inte `main`, `byggkalk.se`, DNS, e-postposter eller Cloudflare production settings.
+- Rör inte appen eller dess Supabase-resurser.
