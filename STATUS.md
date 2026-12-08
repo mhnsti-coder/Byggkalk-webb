@@ -444,3 +444,13 @@ De fyra boxarna och respektive undersida är:
 - Flyttat omröstningsblocket in i `.product-explainer` och anpassat CSS så frågan och svarsalternativen blir en naturlig fortsättning på produktbeskrivningen, med en diskret avdelare.
 - Commits: HTML `0ee784f1c3376b8ab38364f4fcc26f42ab4f16e7`, CSS `9f5ac606aeabdbc1c7cf528deb93bf6d4ab9c0b7`.
 - Kontrollera Cloudflare Preview på mobil och desktop innan användaren godkänner. Rösterna är fortfarande inaktiverade i väntan på separat anonym lagring.
+
+
+## Avstämning 2026-12-08 – fungerande omröstning med Cloudflare D1 (kod förberedd)
+- Användaren har godkänt att omröstningen ska använda en separat Cloudflare D1-databas och att resultatet visas i samma ruta som ”Vad är ByggKalk?”.
+- Implementerat på arbetsgrenen: Pages Function `functions/api/votes.js` med GET för sammanställning och POST för röst; D1-schema `migrations/0001_create_poll_votes.sql`; klientkod `poll.js`; aktiva Ja/Kanske/Nej-knappar samt live-resultat med antal/procent i samma ruta i `index.html`; CSS för resultatstaplar i `style.css`.
+- Röstbegränsning: en slumpmässig HttpOnly/Secure/SameSite=Lax-cookie per webbläsare; lagras i D1 endast som SHA-256-hash tillsammans med val och tidpunkt. Ingen IP, namn eller e-post sparas. Rensning av cookies/annan webbläsare kan ge en ny röst, så detta är en enkel intresseundersökning, inte en manipulationssäker enkät.
+- HTML-strukturen för `.product-explainer` och `.home-poll` har skrivits om med korrekt nästling.
+- Setupguide: `CLOUDFLARE-POLL-SETUP.md` med instruktioner för D1, SQL och Pages Preview-binding.
+- Viktigt: Cloudflare D1-databasen är ännu inte skapad och bindingen `VOTES_DB` är inte konfigurerad. Därför är omröstningen inte live-verifierad. Nästa tekniska steg är att skapa separat D1-databas och konfigurera bindingen endast i Preview-miljön, köra SQL-migrationen och deploya om Preview. Cloudflare Dashboard-åtkomst saknas i den här arbetsmiljön.
+- Production binding ska inte skapas; `byggkalk.se`, main, appens Supabase och produktionsinställningar är orörda.
