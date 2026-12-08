@@ -70,7 +70,6 @@ export async function onRequestPost({ request, env }) {
   if (!body || !ALLOWED.has(body.choice)) return json({ error: "Välj Ja, Kanske eller Nej." }, 400);
 
   let visitorId = getCookie(request, COOKIE_NAME);
-  const isNewVisitor = !visitorId;
   if (!visitorId) visitorId = crypto.randomUUID();
 
   try {
