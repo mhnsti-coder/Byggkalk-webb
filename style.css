@@ -260,3 +260,81 @@
 .contact-form-grid{grid-template-columns:1fr;gap:0}
 .contact-field input,.contact-field textarea{font-size:16px}
 }
+
+
+/* Desktop refinement – larger, roomier homepage while preserving the mobile layout */
+@media (min-width: 1000px) {
+  .site-header {
+    height: 92px;
+    padding-left: max(calc((100vw - 1440px)/2), 5vw);
+    padding-right: max(calc((100vw - 1440px)/2), 5vw);
+  }
+  .brand { font-size: 21px; gap: 13px; }
+  .brand-mark { width: 43px; height: 43px; }
+  .desktop-nav { gap: clamp(30px, 3vw, 48px); font-size: 13px; }
+  .home-main {
+    min-height: calc(100svh - 92px);
+    padding: 58px 5vw 68px;
+  }
+  .home-hero { width: min(100%, 1120px); }
+  .home-brand-art {
+    width: min(100%, 660px);
+    height: 430px;
+  }
+  .home-art-top { top: 31px; left: 42px; right: 42px; font-size: 9px; }
+  .home-logo-diamond { width: 176px; height: 176px; }
+  .home-logo { width: 126px; height: 126px; }
+  .home-brand-art h1 { margin-top: 47px; font-size: 48px; }
+  .home-art-tagline { margin-top: 17px; font-size: 9px; }
+  .home-slogan { margin-top: 30px; font-size: 27px; }
+  .home-intro { max-width: 760px; font-size: 15px; }
+  .launch-note {
+    width: min(100%, 900px);
+    margin-top: 30px;
+    padding: 22px 28px 23px 24px;
+    grid-template-columns: 58px 1fr auto;
+    gap: 20px;
+  }
+  .launch-note-mark { width: 56px; height: 56px; }
+  .launch-note-mark img { width: 46px; height: 46px; }
+  .launch-note-kicker { font-size: 8px; }
+  .launch-note-copy strong { font-size: 20px; }
+  .launch-note-copy p { max-width: 650px; font-size: 12px; }
+  .launch-note-stamp { padding: 9px 12px; font-size: 9px; }
+  .home-choices {
+    width: min(100%, 1000px);
+    gap: 14px;
+    margin-top: 36px;
+  }
+  .home-choices a { min-height: 100px; padding: 17px 18px; }
+  .choice-index { font-size: 9px; }
+  .choice-title { font-size: 14px; }
+  .choice-arrow { font-size: 18px; }
+  .home-footer-note { margin-top: 30px; font-size: 9px; }
+  .home-product { padding: 112px 5vw 120px; }
+  .home-product-heading { max-width: 1050px; margin-bottom: 58px; }
+  .home-product-heading h2 { font-size: clamp(48px, 4vw, 66px); }
+  .home-product-heading > p { font-size: 15px; }
+  .product-explainer, .home-poll { max-width: 1100px; }
+  .product-explainer { grid-template-columns: 210px 1fr; gap: 58px; padding: 48px 52px; }
+  .product-explainer-mark { width: 180px; height: 180px; }
+  .product-explainer-mark img { width: 140px; height: 140px; }
+  .product-explainer h3 { font-size: 32px; }
+  .product-explainer p { font-size: 14px; }
+}
+@media (min-width: 701px) and (max-width: 999px) {
+  .home-hero { width: min(100%, 820px); }
+  .home-brand-art { width: min(100%, 560px); height: 390px; }
+  .home-choices { width: min(100%, 760px); }
+  .launch-note { width: min(100%, 760px); }
+}
+@media (min-width: 1500px) {
+  .home-hero { width: min(100%, 1240px); }
+  .home-brand-art { width: 720px; height: 460px; }
+  .home-logo-diamond { width: 190px; height: 190px; }
+  .home-logo { width: 136px; height: 136px; }
+  .home-brand-art h1 { font-size: 52px; }
+  .home-choices { width: min(100%, 1120px); }
+  .home-choices a { min-height: 112px; padding: 19px 21px; }
+  .choice-title { font-size: 15px; }
+}
