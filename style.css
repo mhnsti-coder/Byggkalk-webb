@@ -202,3 +202,13 @@
 .poll-options{grid-template-columns:1fr;gap:8px;margin-top:20px}
 .poll-option{min-height:66px;padding:11px 13px}
 }
+
+/* Omröstningen hör ihop med produktförklaringen och ligger inuti samma ruta */
+.product-explainer .home-poll{max-width:none;margin:30px 0 0;padding:25px 0 0;border:0;border-top:1px solid #49443a;background:transparent}
+.product-explainer .home-poll:before{top:-1px;width:54px}
+.product-explainer .poll-options{grid-template-columns:1fr}
+.product-explainer .poll-option{min-height:68px}
+@media(max-width:700px){
+  .product-explainer .home-poll{margin-top:24px;padding-top:22px}
+  .product-explainer .poll-options{grid-template-columns:1fr}
+}
