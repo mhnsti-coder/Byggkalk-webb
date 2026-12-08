@@ -91,10 +91,14 @@ export async function onRequestPost({ request, env }) {
     return json({ ...results, hasVoted: true, message: "Tack för din röst!" }, 201, {
       "Set-Cookie": makeCookie(visitorId),
     });
-  } catch (error) {
-    // A unique-key collision means the browser has already voted.
-    const results = await getResults(env.VOTES_DB).catch(() => ({ total: 0, counts: { yes: 0, maybe: 0, no: 0 } }));
-    return json({ ...results, hasVoted: true, message: "Du har redan röstat från den här webbläsaren." }, 409,
-      isNewVisitor ? { "Set-Cookie": makeCookie(visitorId) } : {});
+  } catch {
+    const existing = await env.VOTES_DB.prepare(
+      "SELECT 1 AS found FROM poll_votes WHERE visitor_hash = ? LIMIT 1"
+    ).bind(visitorHash).first().catch(() => null);
+    if (existing) {
+      const results = await getResults(env.VOTES_DB);
+      return json({ ...results, hasVoted: true, message: "Du har redan röstat från den här webbläsaren." }, 409);
+    }
+    return json({ error: "Rösten kunde inte sparas just nu. Försök igen om en liten stund." }, 500);
   }
 }
