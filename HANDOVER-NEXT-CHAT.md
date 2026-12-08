@@ -1,6 +1,6 @@
 # HANDOVER – ByggKalk webb
 
-Senast uppdaterad: 2026-12-08 kl. 17:48
+Senast uppdaterad: 2026-12-08 kl. 17:52
 
 ## Läsordning
 Läs först `STATUS.md`, därefter denna fil.
@@ -113,3 +113,12 @@ På sidan `funktioner.html` var de tio absoluta klickytorna ovanpå appens skär
 - Inga kodändringar eller publiceringar har gjorts i den här felsökningsrundan. Ingen orsak är fastställd; H.265/HEVC är fortsatt endast en hypotes.
 - När filen laddats upp: analysera codec/profile, pixel format, resolution, frame rate, audio codec och MP4 faststart. Kontrollera därefter HTTP headers/Range från produktionen om filformatet inte förklarar felet.
 - Fortsätt enligt arbetsreglerna ovan: endast webbplatsen, direkt mot produktionsgrenen när en verifierad samlad ändring är redo, och minimera antalet publiceringar.
+
+
+## Viktigt för nästa chatt – driftstatus för ByggKalk.se (2026-12-08 kl. 17:52)
+**ByggKalk.se är i full drift.** Det är den skarpa, live produktionswebbplatsen – inte en testwebbplats, inte en webbplats under utveckling och inte en pilot.
+
+- Arbetet i detta repo avser den befintliga live-webbplatsen på https://byggkalk.se.
+- Arbeta direkt mot produktionsgrenen `byggkalk-hemsida-v1` enligt användarens uttryckliga arbetssätt. Preview ska inte införas som ett separat godkännandesteg.
+- Var extra noggrann med att inte störa befintlig drift. Felsök grundorsaken före ändringar, samla relaterade ändringar och verifiera produktionsdeploy innan något sägs vara publicerat.
+- ByggKalk-appen är ett separat projekt. Blanda inte ihop appens test/lanseringsstatus med webbplatsens driftstatus.
