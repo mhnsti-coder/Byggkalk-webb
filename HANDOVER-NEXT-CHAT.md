@@ -1,6 +1,6 @@
 # HANDOVER – ByggKalk webb
 
-Senast uppdaterad: 2026-12-08 kl. 13:55
+Senast uppdaterad: 2026-12-08 kl. 17:48
 
 ## Läsordning
 Läs först `STATUS.md`, därefter denna fil.
@@ -54,7 +54,6 @@ Användaren tyckte startsidan såg kompakt ut på datorskärm. Vi gjorde en desk
 - Utgå från användarens beslut att köra direkt mot ByggKalk.se; lägg inte in Preview som extra krav.
 - Håll svaren konkreta, arbeta klart och undvik att be användaren göra onödiga kontroller.
 
-
 ## Senaste ändring – textläsbarhet 2026-12-08
 Användaren upplevde att mindre text var tunn och gråvit och svår att läsa. Vi har därför gjort en global läsbarhetsjustering direkt på produktionsgrenen:
 - Ljusare textfärger/högre kontrast för brödtext, beskrivningar, navigering, sidfot och hjälpinformation.
@@ -64,29 +63,23 @@ Användaren upplevde att mindre text var tunn och gråvit och svår att läsa. V
 - Cloudflare Pages-build var fortfarande `in_progress` vid senaste kontrollen. Kontrollera produktionsdeployens check-run innan du säger att ändringen är live.
 - Fortsätt arbeta direkt mot ByggKalk.se enligt användarens uttryckliga instruktion. Appen ska inte röras.
 
-
 ## Läsbarhet – uppföljning och cachefix 2026-12-08
 Första färg-/storleksjusteringen syntes inte för användaren. Vi hittade att HTML-sidorna fortfarande refererade till äldre CSS-cacheversioner. Därför uppdaterades cacheparametern till `/style.css?v=readability-2` på alla fem sidor: `index.html`, `om-byggkalk.html`, `sa-fungerar-det.html`, `funktioner.html` och `kontakt.html`. Detta tvingar webbläsaren att hämta den nya CSS-filen. CSS innehåller tydligare kontrast och större text. Senaste HTML-commit `2a5e76f4ca1bda8f23590efa5b9010ee2d60028f`; kontrollera Cloudflare-checken för senaste commit innan publicering sägs vara klar. Arbeta fortsatt direkt mot ByggKalk.se; appen ska inte röras.
-
 
 ## Ytterligare läsbarhetsförbättring 2026-12-08
 Användaren tyckte föregående förbättring hjälpte men ville ha ännu tydligare text. Därför höjdes brödtext till nästan vit (`#f2f3f3`), font-weight 500 och större radavstånd. Löptext är nu 16 px desktop / 15 px mobil, kortbeskrivningar 15 px desktop / 14 px mobil. Små hjälprader och etiketter har också förstärkts. Cacheversionen är `readability-3` på samtliga fem sidor. CSS-commit `5911f3ea0e5db49e7cbdd1fb7b4caaaf9d0f6406`, senaste HTML-commit `f726c0cc76dc4b51c3ef1ec4cfc648832ee21d27`. Kontrollera Cloudflare-checken för senaste commit. Arbeta fortsatt direkt mot ByggKalk.se, appen ska inte röras.
 
-
 ## Startsida – appen testas inför lansering 2026-12-08
 Informationsrutan på startsidan är förtydligad. Den ska inte ge intrycket att webbplatsen är i testläge; det är ByggKalk-appen som testas. Rubriken är ”Vi testar ByggKalk-appen” och brödtexten säger att appen testas och finslipas inför lansering. Ändringen gjordes i `index.html` på `byggkalk-hemsida-v1`, commit `62c4f28bee2231ca138fefcc1eac84ea29987abe`. Kontrollera Cloudflare-checken för senaste produktionscommit innan publiceringen sägs vara klar. Appens kod/repo får inte röras.
 
-
 ## Funktionsbild – justerade klickytor 2026-12-08
 På sidan `funktioner.html` var de tio absoluta klickytorna ovanpå appens skärmbild felplacerade. De hade ungefärliga procentpositioner som inte följde de faktiska kortens position och höjd i den beskurna bilden. Samtliga tio hotspots har därför justerats i både vänster- och högerkolumnen. Ändringen görs i samma samlade commit som dokumentationsuppdateringen för att minimera antal publiceringar. Kontrollera Cloudflare Pages-checken för den nya produktionscommitten innan publiceringsstatus anges. Ändra endast webbplatsen; appens repo/kod ska inte röras.
-
 
 ## Bildsekvens på Så fungerar det – cachefelsökning 2026-12-08
 - Användaren bekräftar att bildsekvensen fungerade på Preview men inte på ByggKalk.se efter övergången till produktionsgrenen.
 - Verifierat att MP4-filen finns i båda grenarna med samma Git-blob SHA och storlek 17 749 085 byte; HTML har samma videospelare och sökväg.
 - För att kringgå eventuell gammal cache för videofilen har källadressen fått en versionsparameter `?v=20261208-2` och videon använder `preload="auto"`.
 - Ändringen är samlad med dokumentationen i samma commit. Kontrollera Cloudflare Pages-checken innan den anges som publicerad. Om spelaren fortfarande visar 0:00 behöver nästa steg vara att kontrollera HTTP-svar/Range och MIME-typ på produktionsdomänen.
-
 
 ## Aktuell felsökning – bildsekvensen fungerar på mobil men inte dator (2026-12-08)
 **Detta är den viktigaste öppna punkten inför nästa chatt.**
@@ -111,3 +104,12 @@ På sidan `funktioner.html` var de tio absoluta klickytorna ovanpå appens skär
 - Appens repo, kod, Supabase och Vercel ska lämnas helt ifred.
 - Ingen ytterligare gissningsbaserad publicering. Verifiera rotorsaken först.
 - Håll användaren uppdaterad med konkreta resultat, inte med upprepade frågor eller Cloudflare-menysteg.
+
+
+## Avstämning vid överlämning – 2026-12-08 kl. 17:48
+- Båda överlämningsfilerna har nu uppdaterats på `byggkalk-hemsida-v1`.
+- Vi har ännu inte kunnat köra ffprobe/MediaInfo: MP4-filens binärdata kunde inte hämtas genom GitHub-anslutningen till analysmiljön.
+- Användaren har ombetts bifoga `ByggKalk_Fonster_Dorrar_stillbildssekvens_v9.mp4` i chatten så att vi kan analysera den exakta filen.
+- Inga kodändringar eller publiceringar har gjorts i den här felsökningsrundan. Ingen orsak är fastställd; H.265/HEVC är fortsatt endast en hypotes.
+- När filen laddats upp: analysera codec/profile, pixel format, resolution, frame rate, audio codec och MP4 faststart. Kontrollera därefter HTTP headers/Range från produktionen om filformatet inte förklarar felet.
+- Fortsätt enligt arbetsreglerna ovan: endast webbplatsen, direkt mot produktionsgrenen när en verifierad samlad ändring är redo, och minimera antalet publiceringar.
