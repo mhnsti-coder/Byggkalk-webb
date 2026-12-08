@@ -537,3 +537,10 @@ Startsidan ska få en snygg post-it-lapp som informerar om att ByggKalk är i te
 - Fix: flytta .home-product till efter </main> så att produktpresentationen ligger i en egen fullbreddssektion under startsidans ursprungliga hero. Commit 773c97cfbe63ce1eb744dac237d9f463475fe966.
 - Kontrollera Cloudflare Preview efter deployment och verifiera mobil + desktop. Startsidan ska visa hero först, därefter testnotis (inuti hero) och sedan produktpresentation/omröstning i full bredd.
 - Låt de fyra boxarnas innehåll och länkar vara oförändrade.
+
+
+### Senaste justering – omröstning inuti ”Vad är ByggKalk?” (8 december 2026)
+- Användarens önskade placering: omröstningen ska ligga inne i samma inramade ruta som produktförklaringen ”Vad är ByggKalk?”, som en naturlig fortsättning efter beskrivningstexten.
+- Genomfört i `index.html` genom att flytta `.home-poll` inuti `.product-explainer`; CSS i `style.css` gör omröstningen till en inre sektion med avdelare, utan separat yttre panel.
+- Commits: `0ee784f1c3376b8ab38364f4fcc26f42ab4f16e7` och `9f5ac606aeabdbc1c7cf528deb93bf6d4ab9c0b7`.
+- Kontrollera Preview på iPhone/mobil och desktop. Omröstningen får inte beskrivas som aktiv: knapparna är inaktiverade tills separat anonym rösträkning är byggd och testad.
