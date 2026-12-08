@@ -338,3 +338,84 @@
   .home-choices a { min-height: 112px; padding: 19px 21px; }
   .choice-title { font-size: 15px; }
 }
+
+
+/* Läsbarhet – tydligare textkontrast och storlek på hela webbplatsen */
+:root {
+  --muted: #d0d2d2;
+}
+body { color: #f4f2ed; }
+
+/* Brödtext och beskrivningar: ljusare grå/vit med bättre kontrast */
+.home-intro,
+.about-heading>p,
+.about-copy,
+.about-purpose-card p,
+.about-principle-copy>p,
+.contact-intro>p,
+.how-intro,
+.home-product-heading>p,
+.product-explainer p,
+.poll-heading>p,
+.poll-status,
+.poll-results-heading>span,
+.poll-result>div:first-child>span,
+.poll-option small {
+  color: #d0d2d2;
+}
+
+/* Små etiketter och navigering ska fortfarande vara tydliga, inte dämpade */
+.desktop-nav { color: #e0e1df; }
+.home-footer-note { color: #c4c6c5; }
+.site-footer { color: #c2c4c4; }
+.contact-field>span,
+.contact-email-label,
+.about-kicker,
+.about-section-label,
+.product-kicker,
+.product-overline,
+.how-video-caption { color: #e0c27e; }
+
+/* Läsbar storlek för mindre löptext och hjälpinformation */
+.home-intro { font-size: 14px; }
+.about-heading>p,
+.about-copy,
+.about-principle-copy>p,
+.contact-intro>p,
+.how-intro,
+.home-product-heading>p { font-size: 15px; }
+.about-purpose-card p,
+.product-explainer p,
+.poll-heading>p { font-size: 14px; }
+.poll-option small { font-size: 12px; }
+.poll-status,
+.poll-results-heading>span { font-size: 12px; }
+.home-footer-note { font-size: 10px; }
+.site-footer { font-size: 12px; }
+.choice-title { font-size: 13px; }
+.contact-field>span,
+.contact-email-label,
+.about-kicker,
+.about-section-label,
+.product-kicker,
+.product-overline,
+.how-video-caption { font-size: 10px; }
+
+/* Behåll tydlig läsbarhet även på mobil */
+@media(max-width:760px) {
+  .home-intro { font-size: 13px; }
+  .about-heading>p,
+  .about-copy,
+  .about-principle-copy>p,
+  .contact-intro>p,
+  .how-intro,
+  .home-product-heading>p { font-size: 14px; }
+  .about-purpose-card p,
+  .product-explainer p,
+  .poll-heading>p { font-size: 13px; }
+  .poll-option small,
+  .poll-status,
+  .poll-results-heading>span { font-size: 12px; }
+  .choice-title { font-size: 12px; }
+  .site-footer { font-size: 11px; }
+}
