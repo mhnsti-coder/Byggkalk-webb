@@ -476,3 +476,24 @@ Användaren vill kunna följa hur många som besöker ByggKalks hemsida. Lägg t
 - `kontakt.html`
 
 Alla ändringar är gjorda på arbetsgrenen `byggkalk-aterstallning-varm`. Ändra inte `main` eller produktion. Cloudflare Preview och visuell kontroll av dessa textändringar återstår.
+
+
+---
+
+## Senaste avstämning – 8 december 2026: Om ByggKalk
+
+Användaren har godkänt inriktningen att beskriva ByggKalk som ett praktiskt digitalt hjälpmedel för att beräkna materialåtgång – inte som ”byggkunskap”. Om-sidans huvudrubrik och ingress har därför uppdaterats:
+- Kicker: ”ETT SMARTARE SÄTT ATT RÄKNA MATERIAL”
+- Rubrik: ”Rätt material. Rätt beräknat.”
+- Ingress: ByggKalk är ett digitalt hjälpmedel för byggbranschen för att beräkna materialåtgång, få bättre överblick och ta fram tydliga underlag inför beställning.
+
+Textstilen på Om-sidan har gjorts mer enhetlig med konsekvent brödtextstorlek/radavstånd. Startsidan och dess fyra godkända boxar ska lämnas orörda. Fortsatt arbete gäller endast undersidor/marknadsföring av appens befintliga funktioner. Appen testas separat; när den är produktionsklar ska hemsidan kompletteras med köpalternativ och prisnivåer baserade på antal anställda. Tidigare diskuterat prisförslag: Small 1–15 anställda 399 kr/mån exkl. moms, Plus 16–30 anställda 699 kr/mån exkl. moms, Enterprise 31+ offert. Behandla som tidigare förslag, inte publicerade priser.
+
+Arbetsmiljö:
+- Preview: https://byggkalk-aterstallning-varm.byggkalk-webb.pages.dev/
+- Produktion: https://byggkalk.se (orörd)
+- Repo: mhnsti-coder/Byggkalk-webb
+- Arbetsgren: byggkalk-aterstallning-varm
+- Ändrade filer i denna omgång: `om-byggkalk.html`, `style.css`, `STATUS.md`, `HANDOVER-NEXT-CHAT.md`.
+- Startsidan `index.html`, `main`, DNS och Cloudflare production settings är inte ändrade.
+- Kontrollera Cloudflare Preview och låt användaren granska Om ByggKalk-sidan innan fler undersidor ändras.
