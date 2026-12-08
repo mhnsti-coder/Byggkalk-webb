@@ -437,3 +437,10 @@ De fyra boxarna och respektive undersida är:
 - Korrigerat genom att flytta hela .home-product-sektionen utanför main.home-main, så den ligger under den ursprungliga startsidans hero och använder full bredd.
 - Commit: 773c97cfbe63ce1eb744dac237d9f463475fe966.
 - GitHub-HTML kontrollerad efter ändringen. Cloudflare Preview och visuell kontroll på mobil/desktop återstår. Be användaren kontrollera preview innan ytterligare designändringar.
+
+
+## Justering 2026-12-08 – omröstningen integrerad i produktförklaringen
+- Användaren påpekade att omröstningen ska ligga i samma ruta som avsnittet ”Vad är ByggKalk?”, inte som en fristående panel.
+- Flyttat omröstningsblocket in i `.product-explainer` och anpassat CSS så frågan och svarsalternativen blir en naturlig fortsättning på produktbeskrivningen, med en diskret avdelare.
+- Commits: HTML `0ee784f1c3376b8ab38364f4fcc26f42ab4f16e7`, CSS `9f5ac606aeabdbc1c7cf528deb93bf6d4ab9c0b7`.
+- Kontrollera Cloudflare Preview på mobil och desktop innan användaren godkänner. Rösterna är fortfarande inaktiverade i väntan på separat anonym lagring.
