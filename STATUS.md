@@ -141,3 +141,13 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Ingen annan funktion eller sida ska behandlas som ett pågående fel eller föreslås ändras utan att användaren först rapporterar ett nytt problem.
 - Nästa tekniska arbete är enbart att fastställa varför videon inte spelas på dator. Analysera den exakta MP4-filen och därefter vid behov HTTP Range/MIME på produktionsdomänen. Ingen gissningsbaserad kod- eller videoförändring.
 - Håll ändringen avgränsad till webbplatsen och minimera antalet publiceringar. Appen, Supabase och Vercel är fortsatt helt utanför uppdraget.
+
+
+## Kvällsavstämning – 2026-12-08 kl. 22:24
+- Användarens uppdrag inför fortsatt felsökning är preciserat: undersök bildsekvensen för Fönster & Dörrar på sidan ”Så fungerar det”, eftersom den fungerar i Chrome på mobilen men inte på användarens cirka 15 år gamla dator.
+- Målet är bred kompatibilitet. MP4 med H.264/AVC (och normalt yuv420p; AAC om ljud används) är ett tänkbart målformat, men formatval ska bekräftas mot faktisk filanalys och test – inte antas vara rotorsaken.
+- Användaren har ingen lokal originalfil tillgänglig. Nästa chatt ska därför börja med att inventera GitHub-repot och den angivna grenen: hitta MP4-filen, kontrollera filstorlek och Git-blob, läsa implementationen i `sa-fungerar-det.html` samt relevanta CSS-/JS-regler. Försök därefter hämta videons binärdata på ett sätt som möjliggör ffprobe/MediaInfo.
+- Tidigare dokumenterad filstorlek är 17 749 085 byte. Den tidigare cacheparametern `?v=20261208-2` och `preload="auto"` löste inte problemet.
+- I denna kvällsavstämning har ingen videokonvertering, kodändring eller publicering genomförts. Codec/container och HTTP Range/MIME är fortfarande inte verifierade. Ingen rotorsak är fastställd.
+- När teknisk undersökning är klar ska lösningsförslaget presenteras för användaren innan någon ändring görs.
+- Avgränsning: endast repo `mhnsti-coder/Byggkalk-webb`, gren `byggkalk-hemsida-v1`. Ändra ingenting annat på webbplatsen. Rör inte appen, Supabase eller Vercel. Ändra inte produktionen utan användarens godkännande och undvik onödiga publiceringar.
