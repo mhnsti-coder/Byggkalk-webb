@@ -94,3 +94,11 @@ Senast uppdaterad: 2026-12-08 kl. 13:55
 - Ändrat i `index.html` på produktionsgrenen `byggkalk-hemsida-v1`.
 - Commit: `62c4f28bee2231ca138fefcc1eac84ea29987abe`.
 - Cloudflare-publicering för denna commit ska verifieras innan ändringen beskrivs som live.
+
+
+## Funktionsbild – korrigerad placering av klickytor 2026-12-08
+- Användaren visade att den röda hover-/fokusmarkeringen på funktionsbilden låg förskjuten i förhållande till appens funktionskort.
+- Orsaken finns i `funktioner.html`: tio absoluta `.feature-hotspot`-knappar låg med ungefärliga koordinater ovanpå en beskuren och uppskalad skärmbild.
+- Samtliga tio klickytor har nu fått justerade x-/y-positioner och höjder för att följa respektive kort i den faktiska bilden. Både vänster- och högerkolumnen är justerade.
+- Ändringen är samlad med dokumentationen i en gemensam Git-commit för att undvika onödiga separata publiceringar.
+- Cloudflare-status ska verifieras för den nya produktionscommitten innan ändringen sägs vara publicerad.

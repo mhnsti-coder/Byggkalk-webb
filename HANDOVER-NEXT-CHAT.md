@@ -75,3 +75,7 @@ Användaren tyckte föregående förbättring hjälpte men ville ha ännu tydlig
 
 ## Startsida – appen testas inför lansering 2026-12-08
 Informationsrutan på startsidan är förtydligad. Den ska inte ge intrycket att webbplatsen är i testläge; det är ByggKalk-appen som testas. Rubriken är ”Vi testar ByggKalk-appen” och brödtexten säger att appen testas och finslipas inför lansering. Ändringen gjordes i `index.html` på `byggkalk-hemsida-v1`, commit `62c4f28bee2231ca138fefcc1eac84ea29987abe`. Kontrollera Cloudflare-checken för senaste produktionscommit innan publiceringen sägs vara klar. Appens kod/repo får inte röras.
+
+
+## Funktionsbild – justerade klickytor 2026-12-08
+På sidan `funktioner.html` var de tio absoluta klickytorna ovanpå appens skärmbild felplacerade. De hade ungefärliga procentpositioner som inte följde de faktiska kortens position och höjd i den beskurna bilden. Samtliga tio hotspots har därför justerats i både vänster- och högerkolumnen. Ändringen görs i samma samlade commit som dokumentationsuppdateringen för att minimera antal publiceringar. Kontrollera Cloudflare Pages-checken för den nya produktionscommitten innan publiceringsstatus anges. Ändra endast webbplatsen; appens repo/kod ska inte röras.
