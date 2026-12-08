@@ -419,3 +419,52 @@ body { color: #f4f2ed; }
   .choice-title { font-size: 12px; }
   .site-footer { font-size: 11px; }
 }
+
+
+/* Extra tydlighet – hög kontrast och tydligare typografi */
+.home-intro,
+.about-heading>p,
+.about-copy,
+.about-purpose-card p,
+.about-principle-copy>p,
+.contact-intro>p,
+.how-intro,
+.home-product-heading>p,
+.product-explainer p,
+.poll-heading>p,
+.poll-status,
+.poll-results-heading>span,
+.poll-result>div:first-child>span,
+.poll-option small {
+  color: #f2f3f3 !important;
+  font-weight: 500;
+  text-shadow: 0 1px 1px #0008;
+}
+.home-intro,
+.about-heading>p,
+.about-copy,
+.about-principle-copy>p,
+.contact-intro>p,
+.how-intro,
+.home-product-heading>p { font-size: 16px; line-height: 1.85; }
+.about-purpose-card p,
+.product-explainer p,
+.poll-heading>p { font-size: 15px; line-height: 1.9; }
+.poll-option small,
+.poll-status,
+.poll-results-heading>span { font-size: 13px; font-weight: 500; }
+.home-footer-note,.site-footer { color: #e4e5e5; }
+.desktop-nav { color: #f0f0ef; }
+.choice-title { color: #fff; font-size: 14px; }
+.launch-note-copy p { color: #282317; font-size: 13px; font-weight: 600; }
+.contact-field>span,.contact-email-label,.about-kicker,.about-section-label,
+.product-kicker,.product-overline,.how-video-caption {
+  color: #f0d58f;
+  font-size: 11px;
+}
+@media(max-width:760px) {
+  .home-intro,.about-heading>p,.about-copy,.about-principle-copy>p,
+  .contact-intro>p,.how-intro,.home-product-heading>p { font-size: 15px; }
+  .about-purpose-card p,.product-explainer p,.poll-heading>p { font-size: 14px; }
+  .poll-option small,.poll-status,.poll-results-heading>span { font-size: 13px; }
+}
