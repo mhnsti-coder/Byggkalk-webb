@@ -58,3 +58,12 @@ Senast uppdaterad: 2026-12-08 kl. 13:55
 5. Ändra inte appens repo, kod, Supabase eller Vercel.
 6. Uppdatera STATUS.md och HANDOVER-NEXT-CHAT.md när större beslut eller implementationer ändras.
 7. Undvik att skicka användaren runt i Cloudflare-menyer eller be om kontroller som redan gjorts.
+
+
+## Läsbarhet – textkontrast 2026-12-08
+- Användaren påpekade att mindre text upplevdes som tunn och gråvit och svår att läsa.
+- Uppdatering gjord direkt på produktionsgrenen `byggkalk-hemsida-v1` i `style.css`.
+- Brödtexter, beskrivningar, hjälpinformation, navigering och sidfotsinformation har fått ljusare färger med högre kontrast mot mörk bakgrund.
+- Flera små textstorlekar har höjts, både desktop och mobil. Guld används fortsatt för accent/etiketter men texten är tydligare.
+- Commit: `a72dcddb6608cfa2a2545d8a1fcd3d8ae2db3996`.
+- Cloudflare Pages build startade och var `in_progress` vid senaste kontrollen. Kontrollera att check-run slutförs med `success` innan ändringen beskrivs som publicerad.
