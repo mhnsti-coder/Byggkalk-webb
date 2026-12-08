@@ -544,3 +544,14 @@ Startsidan ska få en snygg post-it-lapp som informerar om att ByggKalk är i te
 - Genomfört i `index.html` genom att flytta `.home-poll` inuti `.product-explainer`; CSS i `style.css` gör omröstningen till en inre sektion med avdelare, utan separat yttre panel.
 - Commits: `0ee784f1c3376b8ab38364f4fcc26f42ab4f16e7` och `9f5ac606aeabdbc1c7cf528deb93bf6d4ab9c0b7`.
 - Kontrollera Preview på iPhone/mobil och desktop. Omröstningen får inte beskrivas som aktiv: knapparna är inaktiverade tills separat anonym rösträkning är byggd och testad.
+
+
+### Fungerande omröstning – Cloudflare D1 (8 december 2026)
+- Användaren har godkänt separat Cloudflare D1 för omröstningen och vill se resultatet i samma ”Vad är ByggKalk?”-ruta.
+- Kod finns i `functions/api/votes.js`, `migrations/0001_create_poll_votes.sql`, `poll.js`, `index.html` och `style.css`.
+- `GET /api/votes` hämtar total/antal och om aktuell webbläsare redan röstat. `POST /api/votes` registrerar ja/maybe/no. Frontend visar totalsumma, antal och procentstaplar och uppdaterar periodiskt.
+- Cookiebaserad begränsning, ingen IP/namn/e-post sparas. Besökaren kan rösta igen om cookie rensas eller annan webbläsare/enhet används. Beskriv detta som begränsning, inte säker verifiering av unik person.
+- D1-tabellens SQL finns i `migrations/0001_create_poll_votes.sql`. Setupinstruktioner finns i `CLOUDFLARE-POLL-SETUP.md`.
+- Cloudflare-resurs och Pages binding är INTE skapade/konfigurerade ännu. Kräver Cloudflare Dashboard: skapa separat D1, kör migrationen, bind `VOTES_DB` i Preview environment för Pages-projektet, redeploy Preview. Gör inte detta i Production. Dashboard-åtkomst saknas i arbetsmiljön.
+- När Preview binding är klar: testa GET, rösta, kontrollera POST, uppdatera resultat och dubbelröstspärr i samma browser; kontrollera också att ny browser ser samma centrala totalsumma.
+- Rör inte appens Supabase, main eller produktionsdomänen `byggkalk.se`.
