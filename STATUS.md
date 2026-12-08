@@ -102,3 +102,10 @@ Senast uppdaterad: 2026-12-08 kl. 13:55
 - Samtliga tio klickytor har nu fått justerade x-/y-positioner och höjder för att följa respektive kort i den faktiska bilden. Både vänster- och högerkolumnen är justerade.
 - Ändringen är samlad med dokumentationen i en gemensam Git-commit för att undvika onödiga separata publiceringar.
 - Cloudflare-status ska verifieras för den nya produktionscommitten innan ändringen sägs vara publicerad.
+
+
+## Bildsekvens på Så fungerar det – cachefelsökning 2026-12-08
+- Användaren bekräftar att bildsekvensen fungerade på Preview men inte på ByggKalk.se efter övergången till produktionsgrenen.
+- Verifierat att MP4-filen finns i båda grenarna med samma Git-blob SHA och storlek 17 749 085 byte; HTML har samma videospelare och sökväg.
+- För att kringgå eventuell gammal cache för videofilen har källadressen fått en versionsparameter `?v=20261208-2` och videon använder `preload="auto"`.
+- Ändringen är samlad med dokumentationen i samma commit. Kontrollera Cloudflare Pages-checken innan den anges som publicerad. Om spelaren fortfarande visar 0:00 behöver nästa steg vara att kontrollera HTTP-svar/Range och MIME-typ på produktionsdomänen.

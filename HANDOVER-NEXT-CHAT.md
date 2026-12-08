@@ -79,3 +79,10 @@ Informationsrutan på startsidan är förtydligad. Den ska inte ge intrycket att
 
 ## Funktionsbild – justerade klickytor 2026-12-08
 På sidan `funktioner.html` var de tio absoluta klickytorna ovanpå appens skärmbild felplacerade. De hade ungefärliga procentpositioner som inte följde de faktiska kortens position och höjd i den beskurna bilden. Samtliga tio hotspots har därför justerats i både vänster- och högerkolumnen. Ändringen görs i samma samlade commit som dokumentationsuppdateringen för att minimera antal publiceringar. Kontrollera Cloudflare Pages-checken för den nya produktionscommitten innan publiceringsstatus anges. Ändra endast webbplatsen; appens repo/kod ska inte röras.
+
+
+## Bildsekvens på Så fungerar det – cachefelsökning 2026-12-08
+- Användaren bekräftar att bildsekvensen fungerade på Preview men inte på ByggKalk.se efter övergången till produktionsgrenen.
+- Verifierat att MP4-filen finns i båda grenarna med samma Git-blob SHA och storlek 17 749 085 byte; HTML har samma videospelare och sökväg.
+- För att kringgå eventuell gammal cache för videofilen har källadressen fått en versionsparameter `?v=20261208-2` och videon använder `preload="auto"`.
+- Ändringen är samlad med dokumentationen i samma commit. Kontrollera Cloudflare Pages-checken innan den anges som publicerad. Om spelaren fortfarande visar 0:00 behöver nästa steg vara att kontrollera HTTP-svar/Range och MIME-typ på produktionsdomänen.
