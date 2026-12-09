@@ -534,3 +534,155 @@ body { color: #f4f2ed; }
  .home-page .home-poll{margin-top:20px;padding:24px 18px 21px;}
  .home-page .poll-options{grid-template-columns:1fr;}
 }
+
+
+/* Startsidan använder samma visuella grund som Om ByggKalk */
+.home-main {
+  min-height: 0;
+  display: block;
+  padding: 0 0 56px;
+  background: radial-gradient(ellipse at 75% 9%,#29231a 0%,transparent 34%),var(--black);
+}
+.home-about-hero {
+  padding-top: 76px;
+  padding-bottom: 36px;
+}
+.home-about-hero .about-hero-grid {
+  grid-template-columns: 1.05fr .75fr;
+  gap: 8%;
+}
+.home-about-hero .about-heading h1 {
+  font-size: clamp(48px,5.5vw,74px);
+  line-height: 1.02;
+  letter-spacing: -.07em;
+}
+.home-about-hero .about-heading > p {
+  max-width: 490px;
+  margin-top: 24px;
+  color: #b8b9b6;
+  font-size: 16px;
+  line-height: 1.8;
+}
+.home-about-hero .about-emblem {
+  width: min(100%,360px);
+}
+.home-choices {
+  width: min(calc(100% - 60px),1100px);
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 13px;
+  margin: 0 auto;
+}
+.home-choices a {
+  min-height: 100px;
+  padding: 17px 18px;
+  position: relative;
+  background: linear-gradient(145deg,#222427,#191b1e);
+  border: 1px solid #3b3b38;
+}
+.home-choices a:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 38px;
+  height: 2px;
+  background: var(--red);
+}
+.home-choices a:hover {
+  background: linear-gradient(145deg,#292a2b,#201f1b);
+  border-color: #a98a50;
+}
+.home-choices .home-choice-featured {
+  grid-column: 1 / -1;
+  min-height: 86px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 18px 48px;
+}
+.home-choices .home-choice-featured .choice-index {
+  position: absolute;
+  top: 14px;
+  left: 18px;
+}
+.home-choices .home-choice-featured .choice-title {
+  width: 100%;
+  text-align: center;
+  font-size: 15px;
+}
+.home-choices .home-choice-featured .choice-arrow {
+  position: absolute;
+  right: 18px;
+  bottom: 16px;
+}
+.home-choices .choice-title { font-size: 14px; }
+.home-choices .choice-index { font-size: 9px; }
+.home-choices .choice-arrow { font-size: 18px; }
+.home-main .launch-note {
+  width: min(calc(100% - 60px),900px);
+  margin: 30px auto 0;
+}
+.home-main .home-poll {
+  width: min(calc(100% - 60px),950px);
+  max-width: none;
+  margin: 24px auto 0;
+}
+.home-main .poll-heading { max-width: 680px; }
+.home-main .poll-heading h3 { font-size: clamp(26px,3vw,34px); }
+.home-main .poll-options { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.home-main .home-footer-note {
+  width: min(calc(100% - 60px),1100px);
+  justify-content: center;
+  margin: 28px auto 0;
+  font-size: 10px;
+}
+@media(max-width:700px) {
+  .home-main { padding-bottom: 42px; }
+  .home-about-hero { padding: 52px 22px 32px; }
+  .home-about-hero .about-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-top: 25px;
+  }
+  .home-about-hero .about-heading h1 {
+    font-size: clamp(45px,11vw,60px);
+  }
+  .home-about-hero .about-heading > p {
+    max-width: 490px;
+    margin-top: 18px;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+  .home-about-hero .about-emblem {
+    justify-self: center;
+    width: min(78%,300px);
+    aspect-ratio: 1.12;
+  }
+  .home-about-hero .about-emblem img { width: 94px; height: 94px; }
+  .home-about-hero .about-emblem strong { font-size: 22px; }
+  .home-choices {
+    width: calc(100% - 44px);
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 8px;
+  }
+  .home-choices a { min-height: 76px; padding: 12px; }
+  .home-choices .home-choice-featured {
+    min-height: 70px;
+    padding: 18px 44px;
+  }
+  .home-choices .home-choice-featured .choice-index { top: 10px; left: 12px; }
+  .home-choices .home-choice-featured .choice-arrow { right: 12px; bottom: 10px; }
+  .home-choices .choice-title { font-size: 12px; }
+  .home-choices .home-choice-featured .choice-title { font-size: 14px; }
+  .home-main .launch-note,
+  .home-main .home-poll { width: calc(100% - 44px); }
+  .home-main .launch-note { margin-top: 22px; }
+  .home-main .home-poll { margin-top: 18px; padding: 27px 19px 24px; }
+  .home-main .poll-options { grid-template-columns: 1fr; }
+  .home-main .home-footer-note {
+    width: calc(100% - 44px);
+    margin-top: 22px;
+    font-size: 8px;
+    text-align: center;
+  }
+}

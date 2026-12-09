@@ -289,3 +289,14 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - .launch-note flyttas till direkt före .home-poll.
 - Ordning: slogan → intro → logotyp → fem boxar → post-it → omröstning. Boxar, länkar, pollkod och övrigt innehåll lämnas orörda.
 - Båda dokumentationsfilerna uppdateras i samma commit efter varje ändring. Kontrollera Cloudflare-check före live-besked.
+
+
+## Samlad designanpassning – startsidan använder Om ByggKalk som designreferens (2026-12-09)
+- Användarens godkända visuella referens är sidan Om ByggKalk: mörk bakgrund med diskret guldradial, liten guldkicker, stor Manrope-rubrik med vit/guldfärgad emfas, luftig ljus ingress och inramad logotypyta.
+- Granskning av index.html, om-byggkalk.html, vad-ar-byggkalk.html, sa-fungerar-det.html, funktioner.html, kontakt.html och style.css visade att undersidorna redan använder gemensamma about-kicker/heading/emblem och närliggande stilar. Startsidan var avvikaren.
+- Startsidan har byggts om till samma about-hero-struktur och typografiska system. Desktop visar text och emblem i två kolumner; mobil staplar texten ovanför emblemet enligt den gemensamma responsiva layouten.
+- Bevara fem boxar och deras länkar (Vad är ByggKalk? fullbredd först), därefter gul post-it, därefter befintlig omröstning, avslutande notis och demoavsnitt.
+- Navigeringsboxar får matchande mörk gradient, tunn ram och kort röd toppaccent. Post-it behåller sin gula identitet.
+- Omröstningens markup, poll.js och API lämnas helt orörda. Kontaktformulär och övriga undersidor lämnas orörda.
+- Senaste webbändring omfattar index.html och style.css. STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit. Inga ändringar på app, Supabase, Vercel, DNS eller e-post.
+- Kontrollera Cloudflare Pages-check innan ändringen anges som live.

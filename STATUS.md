@@ -274,3 +274,13 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - .launch-note har flyttats från efter omröstningen till direkt före .home-poll.
 - De fem boxarna, deras länkar, omröstningsfunktion, övriga texter och ordning i övrigt är oförändrade. Inga ändringar på andra sidor.
 - STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit. Kontrollera Cloudflare Pages-check innan live-besked.
+
+
+## Samlad designanpassning – startsidan följer nu Om ByggKalk (2026-12-09)
+- Genomgång av samtliga publika sidor visade att undersidorna redan i huvudsak delar samma grafiska grund via de gemensamma about-klasserna: mörk bakgrund med diskret guldradial, guldfärgade kicker-etiketter, stora Manrope-rubriker med guldfärgad emfas, ljus brödtext och inramade mörka/guldfärgade ytor.
+- Startsidan var avvikaren med ett eget äldre .home-brand-art-system. Den har nu byggts om så att heron återanvänder samma about-hero/about-kicker/about-heading/about-emblem-struktur och typografi som Om ByggKalk.
+- Startsidan visar nu sloganen som stor vit/guldfärgad rubrik, den korta beskrivningen under rubriken och den inramade ByggKalk-emblemytan bredvid på desktop/under texten på mobil.
+- De fem navigeringsboxarna, fullbreddsboxen ”Vad är ByggKalk?”, deras länkar, omröstningens HTML/JS/API, gula post-it-lappen och demoavsnittet har bevarats. Ordningen på startsidan är: gemensam hero → fem boxar → post-it → omröstning → avslutande notis → demoavsnitt.
+- Navigeringsboxarna har fått samma mörka gradient, tunna ramar och röda toppaccent som övriga informationskort. Post-it behåller avsiktligt sin gula färg som separat testnotis.
+- Endast index.html och style.css ändrade i webbplatsen. Inga undersidor, formulär, omröstningsfunktioner, API:er, app, Supabase, Vercel, DNS eller e-postinställningar ändrade.
+- Båda dokumentationsfilerna uppdateras i samma commit. Kontrollera Cloudflare Pages-check före live-besked.
