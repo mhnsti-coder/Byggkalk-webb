@@ -161,3 +161,10 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Länkarna öppnas i ny flik med `rel="noopener noreferrer"`; tydliga textetiketter och tillgängliga aria-labels används. Sidfotens layout har justerats för både desktop och mobil i `style.css`.
 - Ändringen är avgränsad till sidfot och tillhörande CSS. Ingen annan webbplatsfunktion, videofil, app, Supabase eller Vercel har ändrats.
 - Publiceringsstatus ska verifieras via Cloudflare Pages efter commit. Videofelsökningen är fortfarande separat och olöst.
+
+
+## Korrigering av sociala länkar – 2026-12-09
+- Användarens skärmbild visade att sociala SVG-ikoner renderades i mycket stor standardstorlek och att sidfotslayouten bröts på mobil.
+- Orsaken bedöms vara cache av äldre `style.css`: HTML hade uppdaterats men stylesheetens URL hade oförändrad versionsparameter. CSS-reglerna för de nya ikonerna/layouten nådde därför inte klienten.
+- Åtgärd: versionsparametern för `style.css` bumpad till `footer-social-2` på samtliga fem sidor. SVG-ikonerna har även fått explicita bredd-/höjdattribut som extra skydd.
+- Kontrollera mobil och desktop efter att Cloudflare Pages byggt och cache hunnit uppdateras. Ingen produktion har manuellt publicerats.

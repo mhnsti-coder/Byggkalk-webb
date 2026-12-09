@@ -178,3 +178,10 @@ Ingen videokonvertering, kodändring eller publicering har gjorts i kvällens av
 - Nya länkar öppnas i ny flik och har tillgängliga namn. `style.css` innehåller layout/stil för sociala länkar samt mobilanpassning.
 - Ändringen är avgränsad till sidfoten och dess CSS. Videon har inte ändrats; dess codec och kompatibilitet ska fortfarande undersökas enligt tidigare överlämning. Appen, Supabase och Vercel är utanför uppdraget.
 - Kontrollera Cloudflare Pages-status efter commit innan du säger att ändringen är live.
+
+
+## Korrigering av sociala länkar – 2026-12-09
+- Användarens skärmbild visade enorma svarta SVG-ikoner och trasig mobil-footer.
+- Trolig orsak: HTML-uppdateringen levererades medan klienten fortfarande använde cachad `style.css` eftersom stylesheetens versionsparameter inte hade ändrats.
+- Korrigering gjord: uppdatera `/style.css?v=footer-social-2` på samtliga fem HTML-sidor och sätt explicita `width="18" height="18"` på sociala SVG-ikoner.
+- Efter Cloudflare Pages deployment: kontrollera sidfoten på mobil och desktop. Om cache fortfarande visar gammalt, prova privat flik/omladdning. Ingen annan webbplatsfunktion har ändrats.
