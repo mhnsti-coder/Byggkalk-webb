@@ -336,3 +336,16 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - Produktionscommits: Om ByggKalk `619de37cd5803a5f57459d7d51770ea9fc3cfcef`; Så fungerar det `6a2399289fd095c070fdb63a6c99565684391cad`; Funktioner `6aeba90e4fb8bbff075663344ce5c2d67ae912e6`; Kontakt `a55395c45222ee899023a09ccddbb367f108148d`; CSS `11abbfc0380ee96cdc9a885594fb48677f2bc948`.
 
 - Förtydligande: även `vad-ar-byggkalk.html` ingår i den gemensamma undersidedesignen. Dess befintliga original-logotyp behölls; de gemensamma hero-/mobilreglerna omfattar nu även denna sida. CSS-cacheversionen synkroniserades. Commit: `c8e27926f3af13d23c37b1d7063e47dfb0d769da`.
+
+
+## Korrigering av logotypstorlek på tre undersidor – 2026-12-10
+- Användaren förtydligade att det gäller exakt tre undersidor: **Om ByggKalk**, **Så fungerar det** och **Kontakt**. Startsidan ingår inte i denna korrigering.
+- Visuell återkoppling från användarens mobilskärmbilder: originalbilden/logotypen var **för liten på Om ByggKalk**, men **för stor på Så fungerar det och Kontakt**.
+- Korrigering gjord direkt på produktionsgrenen `byggkalk-hemsida-v1`:
+  - Om ByggKalk: logotypytans maxbredd höjd från 660 till 760 px på större skärmar och från 560 till 660 px på mobil.
+  - Så fungerar det och Kontakt: logotypbilden begränsad till max 380 px på större skärmar och 300 px på mobil, centrerad.
+  - CSS-cacheversionen uppdaterad separat på de tre berörda HTML-sidorna till `subpage-logo-sizing-20261210-2`.
+- Ändrade filer: `style.css`, `om-byggkalk.html`, `sa-fungerar-det.html`, `kontakt.html`. Startsidan och övriga sidor har inte ändrats i denna korrigering.
+- Produktionscommits: CSS `b2c5077b449f84707583f35ba62a7bb21d7c5f80`; Om ByggKalk `ab72e3ec845f45197123c0a62d713e6776864451`; Så fungerar det `95e7aa0e5592d8fa1a65aa4d41962b3f297ed795`; Kontakt `0c56e327dc10d0ff8bdb5ebf6a8798bfef84a3d7`. Produktionsgrenens senast kontrollerade HEAD: `0c56e327dc10d0ff8bdb5ebf6a8798bfef84a3d7`.
+- **Överlämnings- och avstämningsfilerna uppdateras i efterföljande dokumentationscommit** med denna notering. Cloudflare-publicering och faktisk visning på byggkalk.se är ännu inte verifierad. Säg inte att ändringen är live innan deploymenten är bekräftad.
+- Nästa steg: kontrollera Cloudflare Pages-checken för aktuell produktions-HEAD och därefter verifiera de tre sidorna i mobilvy. Bedöm storlekarna utifrån användarens skärmbilder; gör inga ändringar på startsidan.
