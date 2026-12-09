@@ -250,3 +250,11 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - De fem boxarnas innehåll, utseende, bredd, centrering och länkar är oförändrade. Omröstningen ligger kvar på startsidan direkt efter boxarna och använder befintlig röstfunktion.
 - Endast ordningen på befintliga block i index.html har ändrats. STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit.
 - Kontrollera Cloudflare Pages-check innan ändringen anges som live.
+
+
+## Finjustering av startsidan – slogan ovanför logotypen (2026-12-09)
+- Efter användarens feedback har endast sloganen ”Räkna rätt. Beställ rätt.” flyttats från platsen efter omröstningen till precis ovanför den stora ByggKalk-logotypen.
+- Önskad ordning: slogan → stor logotyp → fem navigeringsboxar (Vad är ByggKalk? i full bredd först) → omröstning → introduktionstext → testnotis.
+- Övrig startsidesstruktur, innehåll, boxdesign/länkar, omröstningsfunktion och CSS har lämnats oförändrade. Ändringen är en ren flytt av ett enda textblock.
+- STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit.
+- Kontrollera Cloudflare Pages-check innan ändringen anges som live.

@@ -265,3 +265,11 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - Boxarnas utseende, centrerade rubrik i fullbreddsboxen, länkar och omröstningsfunktion är oförändrade. Omröstningen ligger fortsatt på startsidan direkt under boxarna.
 - Endast blockens placering ändrad. STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit.
 - Verifiera Cloudflare-check före live-besked. Rör inte app, Supabase, Vercel eller DNS/e-postinställningar.
+
+
+## Senaste finjustering – slogan ovanför logotypen (2026-12-09)
+- Användaren vill minimera ommöblering: enda ytterligare ändringen är att texten ”Räkna rätt. Beställ rätt.” flyttas ovanför stora logotypbilden.
+- Ordningen i startsidans hero ska vara slogan → .home-brand-art → .home-choices (5 boxar, första fullbredd) → .home-poll → .home-intro → .launch-note → avslutande notis.
+- Boxarnas placering direkt under logotypen, poll på startsidan och allt annat innehåll/styling ska behållas. Ingen CSS ändras.
+- STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit.
+- Kontrollera Cloudflare-check före live-besked. Rör inte app, Supabase, Vercel eller DNS/e-postinställningar.
