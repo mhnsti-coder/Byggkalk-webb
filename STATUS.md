@@ -233,3 +233,12 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Både STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit.
 - Kontrollera Cloudflare Pages-checken innan ändringen anges som live.
 - Endast webbplatsens repo/gren berörs. Appen, Supabase, Vercel och DNS/e-postinställningar är inte berörda.
+
+
+## Justering efter användarens feedback – centrera boxrubrik och behåll omröstningen på startsidan (2026-12-09)
+- Användaren förtydligade att rubriken i den fullbredda boxen ”Vad är ByggKalk?” ska vara centrerad.
+- Omröstningen ska ligga kvar på startsidan, inte på den nya informationssidan. Den har därför flyttats tillbaka från `vad-ar-byggkalk.html` till startsidan direkt under de fem navigeringsboxarna, så att den syns tidigare och inte göms längre ner på en undersida.
+- Omröstningens befintliga markup, val, resultatvisning och `poll.js`/`/api/votes`-funktion återanvänds utan ändring. Skriptet laddas nu på startsidan och inte på informationssidan.
+- Nya CSS-regler centrerar rubriken i fullbreddsboxen och ger omröstningen en tydlig egen yta under navigeringen. Undersidans förklarande text och design behålls.
+- Både STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit.
+- Kontrollera Cloudflare Pages-check innan ändringen anges som live.

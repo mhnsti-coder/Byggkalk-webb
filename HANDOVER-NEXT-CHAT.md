@@ -248,3 +248,12 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - Filer ändrade: `index.html`, `vad-ar-byggkalk.html` (ny), `style.css`, `STATUS.md`, `HANDOVER-NEXT-CHAT.md`.
 - Kontrollera Cloudflare Pages-check för den nya committen innan användaren ombeds verifiera live-sidan.
 - Endast ByggKalk-webb på grenen `byggkalk-hemsida-v1` berörs. App, Supabase, Vercel och DNS/e-postinställningar ska lämnas orörda.
+
+
+## Senaste korrigering – omröstning tillbaka på startsidan (2026-12-09)
+- Användaren korrigerade upplägget: rubriken i den fullbredda navigeringsboxen ”Vad är ByggKalk?” ska centreras och omröstningen ska vara kvar på första sidan, inte flyttas till informationssidan.
+- Omröstningen har flyttats från `vad-ar-byggkalk.html` till startsidan direkt efter de fem navigeringsboxarna. Därmed ligger den tidigare i besökarens flöde och är inte gömd på en undersida.
+- Omröstningsmarkup och livefunktion är oförändrade; samma `poll.js` och `/api/votes` används. poll.js laddas på startsidan, tas bort från informationssidan.
+- Den nya informationssidan behåller sin förklarande text men ingen omröstning.
+- CSS justerar boxrubrikens centrering och omröstningens presentation på startsidan.
+- Uppdatera båda dokumentationsfilerna i samma commit efter varje ändring. Kontrollera Cloudflare-check före live-besked.

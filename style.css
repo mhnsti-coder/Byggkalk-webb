@@ -517,3 +517,20 @@ body { color: #f4f2ed; }
   .what-is-main .about-emblem { display: none; }
   .what-is-story { padding-top: 48px; padding-bottom: 62px; }
 }
+
+
+/* Centrerad rubrik i den fullbredda navigeringsboxen */
+.home-choices .home-choice-featured{position:relative;align-items:center;text-align:center;justify-content:center;padding:18px 48px;}
+.home-choices .home-choice-featured .choice-index{position:absolute;top:14px;left:18px;}
+.home-choices .home-choice-featured .choice-title{text-align:center;width:100%;font-size:13px;}
+.home-choices .home-choice-featured .choice-arrow{position:absolute;right:18px;bottom:16px;}
+.home-page .home-poll{width:min(100%,680px);margin:24px auto 0;padding:27px 28px 24px;}
+.home-page .poll-heading{text-align:center;margin:0 auto;}
+.home-page .poll-options{grid-template-columns:1fr;}
+@media(max-width:700px){
+ .home-choices .home-choice-featured{min-height:67px;padding:18px 44px;}
+ .home-choices .home-choice-featured .choice-index{top:10px;left:12px;}
+ .home-choices .home-choice-featured .choice-arrow{right:12px;bottom:10px;}
+ .home-page .home-poll{margin-top:20px;padding:24px 18px 21px;}
+ .home-page .poll-options{grid-template-columns:1fr;}
+}
