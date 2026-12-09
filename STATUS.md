@@ -181,7 +181,7 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Ingen annan sida, appen, Supabase, Vercel, DNS eller e-postkonfiguration har ändrats.
 
 
-### Publiceringsstatus – personlig demo-ruta (2026-12-09 kl. 19:xx)
+### Publiceringsstatus – personlig demo-ruta (2026-12-09)
 - Kod- och dokumentationsändringen ligger på produktionsgrenen i commit `884cbf5fa488d69ddee3c7da2fe258e1af68f785`.
 - Cloudflare Pages-check/deployment-ID: `a9e9b21b-4a55-4af9-941b-683b219942bc`.
 - Senaste kontroll visade att bygget fortfarande pågick (`in_progress`). Ändringen ska därför inte beskrivas som live förrän Cloudflare-checken har avslutats med lyckat resultat.
