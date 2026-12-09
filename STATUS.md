@@ -242,3 +242,11 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Nya CSS-regler centrerar rubriken i fullbreddsboxen och ger omröstningen en tydlig egen yta under navigeringen. Undersidans förklarande text och design behålls.
 - Både STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit.
 - Kontrollera Cloudflare Pages-check innan ändringen anges som live.
+
+
+## Återställning av startsidans ordning – navigeringsboxar direkt under logotypen (2026-12-09)
+- Användaren påpekade att de fem navigeringsboxarna hade hamnat för långt ner efter senaste omflyttningen.
+- Ordningen är nu återställd till: stor ByggKalk-logotyp → fem navigeringsboxar → omröstning → slogan och introduktion → testinformationen.
+- De fem boxarnas innehåll, utseende, bredd, centrering och länkar är oförändrade. Omröstningen ligger kvar på startsidan direkt efter boxarna och använder befintlig röstfunktion.
+- Endast ordningen på befintliga block i index.html har ändrats. STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit.
+- Kontrollera Cloudflare Pages-check innan ändringen anges som live.

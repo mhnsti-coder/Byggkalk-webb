@@ -257,3 +257,11 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - Den nya informationssidan behåller sin förklarande text men ingen omröstning.
 - CSS justerar boxrubrikens centrering och omröstningens presentation på startsidan.
 - Uppdatera båda dokumentationsfilerna i samma commit efter varje ändring. Kontrollera Cloudflare-check före live-besked.
+
+
+## Senaste korrigering – fem boxar direkt under logotypen (2026-12-09)
+- Användaren påpekade att de fem navigeringsboxarna hamnat längre ner än ursprungligen. De ska ligga direkt under den stora logotypbilden.
+- index.html har återställts till ordningen: .home-brand-art → .home-choices (alla fem boxar) → .home-poll → .home-slogan/.home-intro → .launch-note → övrigt.
+- Boxarnas utseende, centrerade rubrik i fullbreddsboxen, länkar och omröstningsfunktion är oförändrade. Omröstningen ligger fortsatt på startsidan direkt under boxarna.
+- Endast blockens placering ändrad. STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit.
+- Verifiera Cloudflare-check före live-besked. Rör inte app, Supabase, Vercel eller DNS/e-postinställningar.
