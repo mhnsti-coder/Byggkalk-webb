@@ -308,3 +308,13 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Originalbilden visas med naturliga proportioner och begränsas till sidans innehållsbredd på mobil.
 - Endast `vad-ar-byggkalk.html`, gemensam `style.css` och denna dokumentation ändras. Startsida och övriga undersidor får ingen HTML-ändring.
 - CSS-cacheversionen på den berörda sidan uppdaterades. Kontrollera Cloudflare Pages-status innan publicering anges som live.
+
+
+## Produktionsuppdatering – enhetlig design på undersidor, 10 december 2026
+- Arbetet är utfört direkt på produktionsgrenen `byggkalk-hemsida-v1` i stället för testgrenen.
+- Uppdaterade produktionsfiler: `om-byggkalk.html`, `sa-fungerar-det.html`, `funktioner.html`, `kontakt.html` och `style.css`.
+- Undersidorna har nu en gemensam grunddesign: mörk bakgrund med diskret guldfält, gemensam Manrope-rubrikskala, tydligare ljus brödtext, samordnade marginaler och responsiva mobilregler.
+- Original-logotypen `/IMG_2663.jpeg` används i stället för att bygga upp logotypen av appikonen och text. Den befintliga sidan `vad-ar-byggkalk.html` har redan original-logotypen och lämnades orörd.
+- Startsidan, omröstningen, formulärfunktioner, video och funktionsinnehåll har inte avsiktligt ändrats. Appen och Supabase har inte rörts.
+- Produktionsgrenen har uppdaterats; Cloudflare Pages publiceringsstatus och den live-renderade sidan behöver fortfarande verifieras. Inga ändringar har gjorts i testgrenen som del av denna produktionsuppdatering.
+- Produktionscommits: Om ByggKalk `619de37cd5803a5f57459d7d51770ea9fc3cfcef`; Så fungerar det `6a2399289fd095c070fdb63a6c99565684391cad`; Funktioner `6aeba90e4fb8bbff075663344ce5c2d67ae912e6`; Kontakt `a55395c45222ee899023a09ccddbb367f108148d`; CSS `11abbfc0380ee96cdc9a885594fb48677f2bc948`.
