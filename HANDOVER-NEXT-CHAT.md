@@ -185,3 +185,14 @@ Ingen videokonvertering, kodändring eller publicering har gjorts i kvällens av
 - Trolig orsak: HTML-uppdateringen levererades medan klienten fortfarande använde cachad `style.css` eftersom stylesheetens versionsparameter inte hade ändrats.
 - Korrigering gjord: uppdatera `/style.css?v=footer-social-2` på samtliga fem HTML-sidor och sätt explicita `width="18" height="18"` på sociala SVG-ikoner.
 - Efter Cloudflare Pages deployment: kontrollera sidfoten på mobil och desktop. Om cache fortfarande visar gammalt, prova privat flik/omladdning. Ingen annan webbplatsfunktion har ändrats.
+
+
+## Senaste ändring – personlig demo på startsidan (2026-12-09)
+Användaren bad att besökare enkelt ska kunna boka en personlig demonstration av ByggKalk.
+- Startsidan har fått en ny sektion ”Vill du se vad ByggKalk kan göra för ditt företag?” med erbjudande om att Micke kommer ut till företaget och visar verktygen i praktiken.
+- Knappen ”BOKA EN DEMO” leder till det befintliga kontaktformuläret med `?arende=demo` och ankare till formuläret.
+- På kontaktsidan förifylls ämnet ”Bokning av personlig demo” och ett förslag på meddelande. Besökaren kan redigera uppgifterna innan inskick.
+- Befintlig formulärhantering, `/api/contact` och Resend-flöde har lämnats orörda.
+- Berörda filer: `index.html`, `style.css`, `kontakt.html`, `contact-form.js`. Cacheversioner är uppdaterade.
+- Kontrollera Cloudflare Pages deployment för produktionsgrenen innan ändringen rapporteras som live.
+- Arbetet är avgränsat till ByggKalk-webbplatsen. Appen, Supabase och Vercel är inte berörda.

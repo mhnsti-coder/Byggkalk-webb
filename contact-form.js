@@ -3,6 +3,14 @@
   const status = document.querySelector("#contact-form-status");
   if (!form || !status) return;
 
+  const params = new URLSearchParams(window.location.search);
+  if (params.get("arende") === "demo") {
+    const subject = form.querySelector('[name="subject"]');
+    const message = form.querySelector('[name="message"]');
+    if (subject) subject.value = "Bokning av personlig demo";
+    if (message) message.value = "Hej! Jag är intresserad av en personlig demonstration av ByggKalk. Kontakta mig gärna så kommer vi överens om en tid.";
+  }
+
   const submit = form.querySelector('button[type="submit"]');
   const setStatus = (message, isError = false) => {
     status.textContent = message;

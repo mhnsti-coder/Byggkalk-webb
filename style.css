@@ -468,3 +468,35 @@ body { color: #f4f2ed; }
   .about-purpose-card p,.product-explainer p,.poll-heading>p { font-size: 14px; }
   .poll-option small,.poll-status,.poll-results-heading>span { font-size: 13px; }
 }
+
+
+/* Personlig demo – startsidans tydliga kontaktväg */
+.demo-cta {
+  width: min(100%, 1100px);
+  margin: 0 auto 34px;
+  padding: 30px 34px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 30px;
+  border: 1px solid #6d5938;
+  background: radial-gradient(ellipse at 90% 0%, #302719 0%, transparent 48%), linear-gradient(135deg, #202225, #151619 72%);
+  position: relative;
+  text-align: left;
+}
+.demo-cta:before { content: ""; position: absolute; left: 0; top: 0; width: 58px; height: 2px; background: var(--red); }
+.demo-cta-kicker { display: flex; align-items: center; gap: 10px; color: var(--gold-light); font-size: 10px; font-weight: 800; letter-spacing: .19em; }
+.demo-cta-kicker i { width: 20px; height: 1px; background: var(--red); }
+.demo-cta h3 { max-width: 720px; margin: 13px 0 10px; font-family: Manrope, sans-serif; font-size: clamp(23px, 3vw, 34px); line-height: 1.18; letter-spacing: -.045em; }
+.demo-cta-copy > p { max-width: 720px; margin: 0; color: #f2f3f3; font-size: 15px; font-weight: 500; line-height: 1.8; text-shadow: 0 1px 1px #0008; }
+.demo-cta-note { display: block; margin-top: 12px; color: var(--gold-light); font-size: 12px; font-weight: 600; }
+.demo-cta-button { min-width: 190px; min-height: 54px; padding: 0 18px; display: inline-flex; align-items: center; justify-content: space-between; gap: 20px; border: 1px solid #a68a56; background: linear-gradient(110deg, #b99a5c, #e1c77f); color: #171614; font-size: 10px; font-weight: 900; letter-spacing: .13em; transition: filter .18s ease, transform .18s ease; }
+.demo-cta-button:hover { filter: brightness(1.08); transform: translateY(-2px); }
+.demo-cta-button span:last-child { color: #8e2924; font-size: 18px; }
+@media(max-width:700px) {
+  .demo-cta { grid-template-columns: 1fr; gap: 20px; margin-bottom: 26px; padding: 24px 20px; }
+  .demo-cta h3 { font-size: 23px; }
+  .demo-cta-copy > p { font-size: 14px; }
+  .demo-cta-note { font-size: 12px; line-height: 1.6; }
+  .demo-cta-button { width: 100%; min-height: 52px; }
+}

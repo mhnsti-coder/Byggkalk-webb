@@ -168,3 +168,14 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Orsaken bedöms vara cache av äldre `style.css`: HTML hade uppdaterats men stylesheetens URL hade oförändrad versionsparameter. CSS-reglerna för de nya ikonerna/layouten nådde därför inte klienten.
 - Åtgärd: versionsparametern för `style.css` bumpad till `footer-social-2` på samtliga fem sidor. SVG-ikonerna har även fått explicita bredd-/höjdattribut som extra skydd.
 - Kontrollera mobil och desktop efter att Cloudflare Pages byggt och cache hunnit uppdateras. Ingen produktion har manuellt publicerats.
+
+
+## Personlig demo på startsidan – 2026-12-09
+- Användaren godkände att lägga till en tydlig ruta för att boka en personlig demonstration av ByggKalk.
+- En CTA-sektion har lagts till på startsidan efter produktintroduktionen och före den längre produktförklaringen. Den följer befintlig svart/röd/guld-profil och är anpassad för desktop och mobil.
+- Texten erbjuder att Micke kommer ut till företaget och visar ByggKalk i praktiken; ingen kostnadsfrihet eller annan prisuppgift utlovas.
+- Knappen ”BOKA EN DEMO” länkar till det befintliga kontaktformuläret med ärendeparametern `arende=demo`.
+- Kontaktformulärets befintliga klientkod förifyller ämnet ”Bokning av personlig demo” och ett redigerbart meddelande. Den befintliga `/api/contact`- och Resend-leveransen har inte ändrats.
+- Ändrade filer: `index.html`, `style.css`, `kontakt.html`, `contact-form.js`. CSS- och JS-cacheversioner har uppdaterats för att undvika gammal cache.
+- Publicering sker via ordinarie Cloudflare Pages auto-deployment från `byggkalk-hemsida-v1`. Kontrollera att deployment blir lyckad innan ändringen beskrivs som live.
+- Ingen annan sida, appen, Supabase, Vercel, DNS eller e-postkonfiguration har ändrats.
