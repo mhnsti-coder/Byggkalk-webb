@@ -570,13 +570,26 @@ body { color: #f4f2ed; }
   font-size: 16px;
   line-height: 1.8;
 }
-.home-about-hero .about-emblem {
+.home-about-hero .about-emblem.home-logo-art {
   width: min(100%,660px);
-  aspect-ratio: 660 / 430;
+  height: auto;
+  aspect-ratio: auto;
+  justify-self: end;
+  display: block;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  overflow: visible;
 }
-.home-about-hero .about-emblem img {
-  width: 126px;
-  height: 126px;
+.home-about-hero .about-emblem.home-logo-art:before {
+  content: none;
+}
+.home-about-hero .about-emblem.home-logo-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: none;
 }
 .home-choices {
   width: min(calc(100% - 60px),1100px);

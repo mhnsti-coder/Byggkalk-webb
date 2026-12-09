@@ -308,3 +308,11 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - vad-ar-byggkalk.html hade mobil-CSS som satte .what-is-main .about-emblem { display:none; }, plus mindre rubriktypografi än övriga about-sidor. Ta bort den avvikelsen: visa emblemet på mobil och använd samma rubrikstorlek som Om ByggKalk.
 - Behåll samma HTML-innehåll och alla befintliga funktioner; ändra endast index.html, vad-ar-byggkalk.html och style.css. Uppdatera CSS-cacheversion på de två sidorna.
 - STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit. Kontrollera Cloudflare innan ändringen anges som live.
+
+
+## Återställd huvudlogotyp på startsidan – 2026-12-10
+- Användarens korrekta originalbild är `IMG_2663.jpeg`, uppladdad på grenen `byggkalk-aterstallning-varm`.
+- Bildens exakta Git-blob har kopierats till produktionsgrenen `byggkalk-hemsida-v1`; ingen annan gren har slagits ihop.
+- Startsidan använder nu hela originalbilden i den stora logotypytan i stället för den felaktiga kombinationen av ikon, text och separat slogan.
+- Bildens naturliga proportioner bevaras på desktop och mobil. Headerns lilla navigationslogotyp och övriga undersidor ändras inte.
+- Cacheversionen för startsidans CSS uppdaterad. Kontrollera Cloudflare Pages-deploy för committen innan ändringen anges som publicerad.

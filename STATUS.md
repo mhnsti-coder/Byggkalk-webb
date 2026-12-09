@@ -292,3 +292,11 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Vad är ByggKalk? använder nu samma mobiltypografi som Om ByggKalk och visar hero-emblemet även på mobil i samma responsiva placering. Den tidigare regeln som dolde emblemet tas bort.
 - Endast index.html, vad-ar-byggkalk.html och style.css ändras. CSS-cacheversion uppdateras på de två berörda HTML-sidorna. Funktioner, länkar, omröstning, formulär och övriga sidor lämnas orörda.
 - Kontrollera Cloudflare Pages-check innan live-besked.
+
+
+## Återställd huvudlogotyp på startsidan – 2026-12-10
+- Användarens korrekta originalbild är `IMG_2663.jpeg`, uppladdad på grenen `byggkalk-aterstallning-varm`.
+- Bildens exakta Git-blob har kopierats till produktionsgrenen `byggkalk-hemsida-v1`; ingen annan gren har slagits ihop.
+- Startsidan använder nu hela originalbilden i den stora logotypytan i stället för den felaktiga kombinationen av ikon, text och separat slogan.
+- Bildens naturliga proportioner bevaras på desktop och mobil. Headerns lilla navigationslogotyp och övriga undersidor ändras inte.
+- Cacheversionen för startsidans CSS uppdaterad. Kontrollera Cloudflare Pages-deploy för committen innan ändringen anges som publicerad.
