@@ -151,3 +151,13 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - I denna kvällsavstämning har ingen videokonvertering, kodändring eller publicering genomförts. Codec/container och HTTP Range/MIME är fortfarande inte verifierade. Ingen rotorsak är fastställd.
 - När teknisk undersökning är klar ska lösningsförslaget presenteras för användaren innan någon ändring görs.
 - Avgränsning: endast repo `mhnsti-coder/Byggkalk-webb`, gren `byggkalk-hemsida-v1`. Ändra ingenting annat på webbplatsen. Rör inte appen, Supabase eller Vercel. Ändra inte produktionen utan användarens godkännande och undvik onödiga publiceringar.
+
+
+## Sociala länkar i sidfoten – 2026-12-09 kl. 01:05
+- Användaren bad att ByggKalks Facebook- och Instagramkonton skulle länkas från webbplatsen och godkände att det genomförs direkt.
+- Länkarna har lagts till i den gemensamma sidfoten på samtliga fem HTML-sidor: startsidan, Om ByggKalk, Så fungerar det, Funktioner och Kontakt.
+- Facebook: https://www.facebook.com/share/1aPF6zpAv2/?mibextid=wwXIfr
+- Instagram: https://www.instagram.com/bygg_kalk?avpt=MWF0bDdobzhwZTQ5NA%3D%3D&utm_source=qr
+- Länkarna öppnas i ny flik med `rel="noopener noreferrer"`; tydliga textetiketter och tillgängliga aria-labels används. Sidfotens layout har justerats för både desktop och mobil i `style.css`.
+- Ändringen är avgränsad till sidfot och tillhörande CSS. Ingen annan webbplatsfunktion, videofil, app, Supabase eller Vercel har ändrats.
+- Publiceringsstatus ska verifieras via Cloudflare Pages efter commit. Videofelsökningen är fortfarande separat och olöst.

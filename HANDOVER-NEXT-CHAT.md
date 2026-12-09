@@ -168,3 +168,13 @@ Felsök endast bildsekvensen för Fönster & Dörrar på sidan ”Så fungerar d
 - Kontaktsidan och kontaktformuläret är klara och ska lämnas orörda.
 
 Ingen videokonvertering, kodändring eller publicering har gjorts i kvällens avstämning. Codec och rotorsak återstår att fastställa.
+
+
+## Sociala länkar i sidfoten – 2026-12-09 kl. 01:05
+- Användaren bad om att lägga in ByggKalks Facebook och Instagram på webbplatsen och godkände genomförande direkt.
+- Länkarna har lagts in i den gemensamma sidfoten på samtliga fem sidor: `index.html`, `om-byggkalk.html`, `sa-fungerar-det.html`, `funktioner.html` och `kontakt.html`.
+- Facebook: https://www.facebook.com/share/1aPF6zpAv2/?mibextid=wwXIfr
+- Instagram: https://www.instagram.com/bygg_kalk?avpt=MWF0bDdobzhwZTQ5NA%3D%3D&utm_source=qr
+- Nya länkar öppnas i ny flik och har tillgängliga namn. `style.css` innehåller layout/stil för sociala länkar samt mobilanpassning.
+- Ändringen är avgränsad till sidfoten och dess CSS. Videon har inte ändrats; dess codec och kompatibilitet ska fortfarande undersökas enligt tidigare överlämning. Appen, Supabase och Vercel är utanför uppdraget.
+- Kontrollera Cloudflare Pages-status efter commit innan du säger att ändringen är live.
