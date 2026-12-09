@@ -334,3 +334,5 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - Startsidan, omröstningen, formulärfunktioner, video och funktionsinnehåll har inte avsiktligt ändrats. Appen och Supabase har inte rörts.
 - Produktionsgrenen har uppdaterats; Cloudflare Pages publiceringsstatus och den live-renderade sidan behöver fortfarande verifieras. Inga ändringar har gjorts i testgrenen som del av denna produktionsuppdatering.
 - Produktionscommits: Om ByggKalk `619de37cd5803a5f57459d7d51770ea9fc3cfcef`; Så fungerar det `6a2399289fd095c070fdb63a6c99565684391cad`; Funktioner `6aeba90e4fb8bbff075663344ce5c2d67ae912e6`; Kontakt `a55395c45222ee899023a09ccddbb367f108148d`; CSS `11abbfc0380ee96cdc9a885594fb48677f2bc948`.
+
+- Förtydligande: även `vad-ar-byggkalk.html` ingår i den gemensamma undersidedesignen. Dess befintliga original-logotyp behölls; de gemensamma hero-/mobilreglerna omfattar nu även denna sida. CSS-cacheversionen synkroniserades. Commit: `c8e27926f3af13d23c37b1d7063e47dfb0d769da`.
