@@ -500,3 +500,20 @@ body { color: #f4f2ed; }
   .demo-cta-note { font-size: 12px; line-height: 1.6; }
   .demo-cta-button { width: 100%; min-height: 52px; }
 }
+
+
+/* Startsida: fem navigeringsboxar med Vad är ByggKalk? överst */
+.home-choices .home-choice-featured { grid-column: 1 / -1; min-height: 86px; }
+@media(max-width:700px){
+  .home-choices .home-choice-featured { min-height: 67px; }
+}
+.what-is-main .about-heading h1 { font-size: clamp(36px, 4.2vw, 56px); line-height: 1.08; letter-spacing: -.055em; }
+.what-is-story { padding-top: 20px; }
+.what-is-explainer { max-width: 100%; }
+@media(max-width:700px){
+  .what-is-main .about-hero { padding-top: 48px; padding-bottom: 48px; }
+  .what-is-main .about-heading h1 { font-size: clamp(31px, 8vw, 42px); }
+  .what-is-main .about-hero-grid { grid-template-columns: 1fr; }
+  .what-is-main .about-emblem { display: none; }
+  .what-is-story { padding-top: 48px; padding-bottom: 62px; }
+}

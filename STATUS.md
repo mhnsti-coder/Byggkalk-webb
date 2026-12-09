@@ -221,3 +221,15 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Ingen CSS/layoutregel, text eller CTA-länk har ändrats; endast HTML-strukturen har korrigerats så att hero behåller sin tidigare layout och demo-rutan får full tillgänglig bredd.
 - STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit.
 - Kontrollera Cloudflare Pages-checken innan korrigeringen rapporteras som live.
+
+
+## Ny navigeringsbox och egen sida: Vad är ByggKalk? (2026-12-09)
+- På användarens godkännande har startsidans fyra navigeringsboxar blivit fem.
+- En ny box med exakt rubrik **Vad är ByggKalk?** ligger överst och spänner över hela navigeringsrutans bredd. De fyra befintliga boxarna ligger kvar under med samma utseende och länkar; deras numrering har justerats till 02–05.
+- Den nya boxen länkar till `/vad-ar-byggkalk.html`, en separat informationssida med samma visuella grund som webbplatsens övriga undersidor.
+- Den tidigare förklarande texten och omröstningen har flyttats från startsidan till den nya sidan. Omröstningen använder fortsatt befintlig `poll.js` och `/api/votes`; inga röster, API- eller lagringsfunktioner har ändrats.
+- Startsidan har inte längre den långa produktförklaringen/omröstningen under demo-rutan. Den nya sidan laddar omröstningsskriptet, startsidan gör det inte.
+- Cacheversionen för startsidans och nya sidans CSS har uppdaterats. Övriga sidor och befintliga navigeringslänkar är oförändrade.
+- Både STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit.
+- Kontrollera Cloudflare Pages-checken innan ändringen anges som live.
+- Endast webbplatsens repo/gren berörs. Appen, Supabase, Vercel och DNS/e-postinställningar är inte berörda.

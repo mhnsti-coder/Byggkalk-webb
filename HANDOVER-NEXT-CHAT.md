@@ -237,3 +237,14 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - Hero-layout, befintlig CSS, demo-text och bokningslänk är oförändrade. Ändringen enbart korrigerar DOM-strukturen.
 - Uppdatera alltid både STATUS.md och HANDOVER-NEXT-CHAT.md i samma commit efter varje ändring.
 - Kontrollera Cloudflare Pages-check för committen innan användaren ombeds verifiera live-sidan.
+
+
+## Senaste ändring – femte navigeringsboxen ”Vad är ByggKalk?” (2026-12-09)
+- Användaren godkände att startsidan ska ha fem navigeringsboxar: en ny fullbreddsbox överst med exakt rubrik **Vad är ByggKalk?**, därefter de fyra befintliga boxarna i sin ordning.
+- De befintliga fyra boxarna behåller sina destinationer och design; deras visade numrering är nu 02–05. Den nya boxen länkar till `/vad-ar-byggkalk.html`.
+- Ny sida skapad från webbplatsens befintliga undersidesstruktur/design. Den innehåller ByggKalk-förklaringen, logotyp/emblem och omröstningen ”Skulle ByggKalk vara intressant för dig?”.
+- Förklaring och omröstning har tagits bort från startsidans nedre produktsektion, så att startsidan inte duplicerar innehållet. Omröstningens befintliga `poll.js` och `/api/votes` återanvänds oförändrade och laddas nu endast på den nya sidan.
+- CSS-tillägg gör att första boxen spänner över hela navigeringsrutans bredd både desktop och mobil. Ny sida följer befintlig undersidesdesign.
+- Filer ändrade: `index.html`, `vad-ar-byggkalk.html` (ny), `style.css`, `STATUS.md`, `HANDOVER-NEXT-CHAT.md`.
+- Kontrollera Cloudflare Pages-check för den nya committen innan användaren ombeds verifiera live-sidan.
+- Endast ByggKalk-webb på grenen `byggkalk-hemsida-v1` berörs. App, Supabase, Vercel och DNS/e-postinställningar ska lämnas orörda.
