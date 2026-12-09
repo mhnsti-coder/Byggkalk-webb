@@ -555,3 +555,14 @@ Startsidan ska få en snygg post-it-lapp som informerar om att ByggKalk är i te
 - Cloudflare-resurs och Pages binding är INTE skapade/konfigurerade ännu. Kräver Cloudflare Dashboard: skapa separat D1, kör migrationen, bind `VOTES_DB` i Preview environment för Pages-projektet, redeploy Preview. Gör inte detta i Production. Dashboard-åtkomst saknas i arbetsmiljön.
 - När Preview binding är klar: testa GET, rösta, kontrollera POST, uppdatera resultat och dubbelröstspärr i samma browser; kontrollera också att ny browser ser samma centrala totalsumma.
 - Rör inte appens Supabase, main eller produktionsdomänen `byggkalk.se`.
+
+
+## Samlad enhetlig design för undersidor – 10 december 2026
+- Användarens godkända referens är designen från Om ByggKalk: mörk bakgrund med diskret guldton, röd/guldig kicker, Manrope-rubriker, ljus brödtext, tydliga marginaler och samma fullständiga original-logotyp.
+- På arbetsgrenen `byggkalk-aterstallning-varm` har samma gemensamma hero-typografi, textkontrast, bakgrund, breddbegränsning och responsiva mobilregler tillämpats på `om-byggkalk.html`, `sa-fungerar-det.html`, `funktioner.html` och `kontakt.html`.
+- Originalbilden `/IMG_2663.jpeg` används nu som fullständig logotypbild på alla fyra undersidor. Den är inte återskapad från appikonen.
+- Om-sidans hero är enkelkolumn: rubrik och beskrivning först, originalbilden centrerad under. Övriga undersidor följer samma ordning för sidans introduktion och originalbild, utan att ta bort sidornas egna funktioner/innehåll.
+- Mobilregler begränsar rubrik- och textbredd, använder min-width:0 och säker radbrytning så innehåll inte skjuter utanför skärmen.
+- Gemensam CSS-cacheversion: `interior-unified-20261210-1`.
+- Endast de fyra undersidorna och `style.css` ändrades i kod. Startsidan, omröstningen, appen, Supabase, main och produktionsgrenen `byggkalk-hemsida-v1` lämnades orörda.
+- Cloudflare Preview och visuell kontroll på faktisk mobil/desktop återstår. Ändringarna ska inte beskrivas som publicerade eller visuellt verifierade förrän Preview är färdigbyggd och kontrollerad.
