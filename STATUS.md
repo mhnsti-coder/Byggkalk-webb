@@ -196,3 +196,11 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Övriga formulärfält, demo-förifyllning, Resend-flöde och e-postinställningar är oförändrade.
 - Ändringen är avgränsad till webbplatsen. Appen, Supabase, Vercel och DNS/e-postinställningar är inte berörda.
 - Publiceringsstatus ska verifieras via Cloudflare Pages-checken för den nya committen innan ändringen sägs vara live.
+
+
+## Kontaktformulär – mobilnummer obligatoriskt 2026-12-09
+- Användaren har förtydligat att mobilnummer ska vara ett krav eftersom han vill kunna ringa och komma överens om tid för personlig demo.
+- Fältetiketten är nu endast **MOBILNUMMER** (ingen text om frivillighet).
+- HTML-fältet har attributet `required`, och serverfunktionen kräver också ett ifyllt mobilnummer. Valideringen finns alltså både i formuläret och på serversidan.
+- Mobilnumret skickas med i mejlet till Micke. Övriga fält och befintligt Resend-flöde är oförändrade.
+- Denna ändring ersätter föregående notering om frivilligt mobilnummer.

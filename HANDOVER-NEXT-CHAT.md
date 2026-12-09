@@ -212,3 +212,11 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - Fältet är frivilligt. Övrig formulärlogik, demo-förifyllning, Resend och befintliga inställningar är lämnade orörda.
 - Endast webbplatsens repo/produktionsgren berörs. Appen, Supabase, Vercel och DNS/e-postinställningar får inte ändras.
 - Kontrollera Cloudflare Pages-checken för committen innan ändringen rapporteras som live.
+
+
+## Kontaktformulär – mobilnummer obligatoriskt 2026-12-09
+- Användaren har förtydligat att mobilnummer ska vara ett krav eftersom han vill kunna ringa och komma överens om tid för personlig demo.
+- Fältetiketten är nu endast **MOBILNUMMER** (ingen text om frivillighet).
+- HTML-fältet har attributet `required`, och serverfunktionen kräver också ett ifyllt mobilnummer. Valideringen finns alltså både i formuläret och på serversidan.
+- Mobilnumret skickas med i mejlet till Micke. Övriga fält och befintligt Resend-flöde är oförändrade.
+- Denna ändring ersätter föregående notering om frivilligt mobilnummer.

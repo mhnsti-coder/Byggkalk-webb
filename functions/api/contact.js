@@ -36,7 +36,7 @@ export async function onRequestPost({ request, env }) {
   const message = typeof data.message === "string" ? data.message.trim() : "";
 
   if (!name || name.length > 100 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254 ||
-      phone.length > 30 || !subject || subject.length > 150 || !message || message.length > 5000) {
+      !phone || phone.length > 30 || !subject || subject.length > 150 || !message || message.length > 5000) {
     return json({ error: "Kontrollera att alla fält är ifyllda korrekt." }, 400);
   }
 
