@@ -815,3 +815,28 @@ body { color: #f4f2ed; }
   .contact-main { min-height:0; padding:52px 22px 70px; }
   .contact-intro .interior-logo { margin:28px auto 36px; }
 }
+
+
+/* Korrigerade logotypstorlekar för de tre informationssidorna */
+.about-main .about-emblem.original-logo-art {
+  width: min(100%, 760px);
+}
+.how-content .interior-logo,
+.contact-intro .interior-logo {
+  width: min(100%, 380px);
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (max-width: 760px) {
+  .about-main .about-emblem.original-logo-art {
+    width: 100%;
+    max-width: 660px;
+  }
+  .how-content .interior-logo,
+  .contact-intro .interior-logo {
+    width: min(100%, 300px);
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
