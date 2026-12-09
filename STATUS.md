@@ -454,3 +454,14 @@ De fyra boxarna och respektive undersida är:
 - Setupguide: `CLOUDFLARE-POLL-SETUP.md` med instruktioner för D1, SQL och Pages Preview-binding.
 - Viktigt: Cloudflare D1-databasen är ännu inte skapad och bindingen `VOTES_DB` är inte konfigurerad. Därför är omröstningen inte live-verifierad. Nästa tekniska steg är att skapa separat D1-databas och konfigurera bindingen endast i Preview-miljön, köra SQL-migrationen och deploya om Preview. Cloudflare Dashboard-åtkomst saknas i den här arbetsmiljön.
 - Production binding ska inte skapas; `byggkalk.se`, main, appens Supabase och produktionsinställningar är orörda.
+
+
+## Samlad enhetlig design för undersidor – 10 december 2026
+- Användarens godkända referens är designen från Om ByggKalk: mörk bakgrund med diskret guldton, röd/guldig kicker, Manrope-rubriker, ljus brödtext, tydliga marginaler och samma fullständiga original-logotyp.
+- På arbetsgrenen `byggkalk-aterstallning-varm` har samma gemensamma hero-typografi, textkontrast, bakgrund, breddbegränsning och responsiva mobilregler tillämpats på `om-byggkalk.html`, `sa-fungerar-det.html`, `funktioner.html` och `kontakt.html`.
+- Originalbilden `/IMG_2663.jpeg` används nu som fullständig logotypbild på alla fyra undersidor. Den är inte återskapad från appikonen.
+- Om-sidans hero är enkelkolumn: rubrik och beskrivning först, originalbilden centrerad under. Övriga undersidor följer samma ordning för sidans introduktion och originalbild, utan att ta bort sidornas egna funktioner/innehåll.
+- Mobilregler begränsar rubrik- och textbredd, använder min-width:0 och säker radbrytning så innehåll inte skjuter utanför skärmen.
+- Gemensam CSS-cacheversion: `interior-unified-20261210-1`.
+- Endast de fyra undersidorna och `style.css` ändrades i kod. Startsidan, omröstningen, appen, Supabase, main och produktionsgrenen `byggkalk-hemsida-v1` lämnades orörda.
+- Cloudflare Preview och visuell kontroll på faktisk mobil/desktop återstår. Ändringarna ska inte beskrivas som publicerade eller visuellt verifierade förrän Preview är färdigbyggd och kontrollerad.
