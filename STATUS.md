@@ -213,3 +213,11 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Både STATUS.md och HANDOVER-NEXT-CHAT.md uppdaterades i samma commit som HTML-ändringen.
 - Kontrollera Cloudflare Pages-checken för denna commit innan ändringen anges som publicerad/live.
 - Arbetet gäller endast webbplatsen. Appen, Supabase, Vercel och DNS/e-postinställningar är inte berörda.
+
+
+## Korrigering – demo-rutans placering på startsidan 2026-12-09
+- Efter användarens skärmbild konstaterades att föregående flytt placerade demo-rutan inuti .home-main, som är en centrerad flexcontainer med begränsad höjd. Det fick demo-rutan att hamna bredvid hero-innehållet och pressa ihop mobilvyn.
+- Korrigering: .home-main avslutas nu direkt efter .home-hero. Demo-rutan ligger som ett eget block direkt efter hela hero-sektionen och före .home-product.
+- Ingen CSS/layoutregel, text eller CTA-länk har ändrats; endast HTML-strukturen har korrigerats så att hero behåller sin tidigare layout och demo-rutan får full tillgänglig bredd.
+- STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit.
+- Kontrollera Cloudflare Pages-checken innan korrigeringen rapporteras som live.

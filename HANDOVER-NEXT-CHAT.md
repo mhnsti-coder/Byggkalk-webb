@@ -229,3 +229,11 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - STATUS.md och HANDOVER-NEXT-CHAT.md uppdaterades i samma commit som index.html. Fortsätt rutinen: uppdatera båda filerna efter varje genomförd ändring, i samma commit när det är möjligt.
 - Kontrollera Cloudflare Pages-check för den nya committen innan ändringen sägs vara live.
 - Endast webbplatsens repo/gren `byggkalk-hemsida-v1` berörs. Rör inte appen, Supabase, Vercel eller DNS/e-postinställningar.
+
+
+## Korrigering – demo-rutan låg i fel layoutcontainer (2026-12-09)
+- Användarens mobilskärmbild visade att demo-rutan hamnade i en högerspalt bredvid hero-innehållet. Rotorsak: den hade flyttats inuti .home-main, som använder flexlayout och centrerar sitt innehåll.
+- Korrigerad struktur: stäng </main> omedelbart efter .home-hero; placera .demo-cta som ett fristående fullbreddsblock efter main och före .home-product.
+- Hero-layout, befintlig CSS, demo-text och bokningslänk är oförändrade. Ändringen enbart korrigerar DOM-strukturen.
+- Uppdatera alltid både STATUS.md och HANDOVER-NEXT-CHAT.md i samma commit efter varje ändring.
+- Kontrollera Cloudflare Pages-check för committen innan användaren ombeds verifiera live-sidan.
