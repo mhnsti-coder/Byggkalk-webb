@@ -31,11 +31,12 @@ export async function onRequestPost({ request, env }) {
 
   const name = typeof data.name === "string" ? data.name.trim() : "";
   const email = typeof data.email === "string" ? data.email.trim() : "";
+  const phone = typeof data.phone === "string" ? data.phone.trim() : "";
   const subject = typeof data.subject === "string" ? data.subject.trim() : "";
   const message = typeof data.message === "string" ? data.message.trim() : "";
 
   if (!name || name.length > 100 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254 ||
-      !subject || subject.length > 150 || !message || message.length > 5000) {
+      phone.length > 30 || !subject || subject.length > 150 || !message || message.length > 5000) {
     return json({ error: "Kontrollera att alla fält är ifyllda korrekt." }, 400);
   }
 
@@ -45,6 +46,7 @@ export async function onRequestPost({ request, env }) {
     "",
     "Namn: " + name,
     "E-post: " + email,
+    "Mobilnummer: " + (phone || "Ej angivet"),
     "Ämne: " + safeSubject,
     "",
     "Meddelande:",

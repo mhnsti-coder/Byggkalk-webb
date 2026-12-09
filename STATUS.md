@@ -1,6 +1,6 @@
 # ByggKalk webb – STATUS
 
-Senast uppdaterad: 2026-12-08 kl. 17:52
+Senast uppdaterad: 2026-12-09
 
 ## Projekt och avgränsning
 - Webbplats: https://byggkalk.se
@@ -186,3 +186,13 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Cloudflare Pages-check/deployment-ID: `a9e9b21b-4a55-4af9-941b-683b219942bc`.
 - Senaste kontroll visade att bygget fortfarande pågick (`in_progress`). Ändringen ska därför inte beskrivas som live förrän Cloudflare-checken har avslutats med lyckat resultat.
 - Inga manuella ändringar i Cloudflare eller andra delar av webbplatsen har gjorts.
+
+
+## Kontaktformulär – frivilligt mobilnummer 2026-12-09
+- Efter att användaren bekräftat att demoformuläret och mejlleveransen fungerar önskades även mobilnummer.
+- Ett nytt fält **MOBILNUMMER (FRIVILLIGT)** har lagts till på kontaktsidan, direkt efter namn/e-post.
+- Fältet använder telefonfält/autocomplete för mobilnummer och är inte obligatoriskt.
+- Cloudflare Pages-funktionen `functions/api/contact.js` tar emot numret, begränsar längden till 30 tecken och inkluderar det i mejlet. Om inget nummer anges står det ”Ej angivet”.
+- Övriga formulärfält, demo-förifyllning, Resend-flöde och e-postinställningar är oförändrade.
+- Ändringen är avgränsad till webbplatsen. Appen, Supabase, Vercel och DNS/e-postinställningar är inte berörda.
+- Publiceringsstatus ska verifieras via Cloudflare Pages-checken för den nya committen innan ändringen sägs vara live.

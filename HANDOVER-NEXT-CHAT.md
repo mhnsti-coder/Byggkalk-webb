@@ -203,3 +203,12 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - Cloudflare Pages deployment/check: `a9e9b21b-4a55-4af9-941b-683b219942bc`.
 - Senaste avstämning: bygget var fortfarande `in_progress`. Kontrollera check-run för committen innan ändringen anges som publicerad/live.
 - Själva kodändringen och denna dokumentation finns redan i produktionsgrenen. Ingen extra ändring av Cloudflare-inställningar har gjorts.
+
+
+## Senaste ändring – mobilnummer i kontaktformuläret (2026-12-09)
+- Användaren bekräftade att bokningslänken för personlig demo och det befintliga mejlflödet fungerar.
+- På önskemål har kontaktsidan fått fältet **MOBILNUMMER (FRIVILLIGT)** efter namn/e-post.
+- Backend i `functions/api/contact.js` läser `phone`, begränsar fältet till 30 tecken och lägger till ”Mobilnummer: …” i mejlet. Saknas nummer anges ”Ej angivet”.
+- Fältet är frivilligt. Övrig formulärlogik, demo-förifyllning, Resend och befintliga inställningar är lämnade orörda.
+- Endast webbplatsens repo/produktionsgren berörs. Appen, Supabase, Vercel och DNS/e-postinställningar får inte ändras.
+- Kontrollera Cloudflare Pages-checken för committen innan ändringen rapporteras som live.
