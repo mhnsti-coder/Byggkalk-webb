@@ -566,3 +566,5 @@ Startsidan ska få en snygg post-it-lapp som informerar om att ByggKalk är i te
 - Gemensam CSS-cacheversion: `interior-unified-20261210-1`.
 - Endast de fyra undersidorna och `style.css` ändrades i kod. Startsidan, omröstningen, appen, Supabase, main och produktionsgrenen `byggkalk-hemsida-v1` lämnades orörda.
 - Cloudflare Preview och visuell kontroll på faktisk mobil/desktop återstår. Ändringarna ska inte beskrivas som publicerade eller visuellt verifierade förrän Preview är färdigbyggd och kontrollerad.
+
+- Efter den gemensamma CSS-ändringen gjordes även en separat justering i den inbäddade CSS:en i `funktioner.html`, eftersom dess interna regler annars hade företräde framför gemensamma mobil-/rubrikregler. Cacheversionen på sidan är också synkroniserad. Commit: `f16a153ef50fae7dcaeb6b9ff483187d4bc7b89a`.
