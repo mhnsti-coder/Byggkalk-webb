@@ -349,3 +349,12 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - Produktionscommits: CSS `b2c5077b449f84707583f35ba62a7bb21d7c5f80`; Om ByggKalk `ab72e3ec845f45197123c0a62d713e6776864451`; Så fungerar det `95e7aa0e5592d8fa1a65aa4d41962b3f297ed795`; Kontakt `0c56e327dc10d0ff8bdb5ebf6a8798bfef84a3d7`. Produktionsgrenens senast kontrollerade HEAD: `0c56e327dc10d0ff8bdb5ebf6a8798bfef84a3d7`.
 - **Överlämnings- och avstämningsfilerna uppdateras i efterföljande dokumentationscommit** med denna notering. Cloudflare-publicering och faktisk visning på byggkalk.se är ännu inte verifierad. Säg inte att ändringen är live innan deploymenten är bekräftad.
 - Nästa steg: kontrollera Cloudflare Pages-checken för aktuell produktions-HEAD och därefter verifiera de tre sidorna i mobilvy. Bedöm storlekarna utifrån användarens skärmbilder; gör inga ändringar på startsidan.
+
+
+## Rubrikens två färger på ”Vad är ByggKalk?” – 2026-12-10
+- Användaren visade referensbilden för rubrikstilen: första delen vit och den avslutande frasen guldfärgad, samma uttryck som på övriga undersidor.
+- Endast rubrikens HTML i `vad-ar-byggkalk.html` ändrades: `Ett praktiskt verktyg från första måttet till` är vit och `färdigt beställningsunderlag.` ligger i ett `<em>`-element.
+- Den befintliga CSS-regeln för `.about-heading h1 em` ger redan guldfärgen. Ingen CSS-fil ändrades.
+- Endast en kodfil ändrad. Startsidan, övriga undersidor, bilder, layout, formulär och funktioner lämnades orörda.
+- Produktionscommit: `05b136eb3835ef33dc7a7c828e816741b4e4dab4`.
+- Cloudflare Pages-publicering och livevisning är ännu inte verifierade. Nästa steg är endast att kontrollera att denna commit har publicerats och att rubriken visas med två färger. Gör inga andra ändringar utan nytt uttryckligt önskemål.
