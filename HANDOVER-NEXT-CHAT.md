@@ -196,3 +196,10 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - Berörda filer: `index.html`, `style.css`, `kontakt.html`, `contact-form.js`. Cacheversioner är uppdaterade.
 - Kontrollera Cloudflare Pages deployment för produktionsgrenen innan ändringen rapporteras som live.
 - Arbetet är avgränsat till ByggKalk-webbplatsen. Appen, Supabase och Vercel är inte berörda.
+
+
+### Aktuell publiceringsstatus för demo-rutan
+- Produktionsgrenens commit: `884cbf5fa488d69ddee3c7da2fe258e1af68f785`.
+- Cloudflare Pages deployment/check: `a9e9b21b-4a55-4af9-941b-683b219942bc`.
+- Senaste avstämning: bygget var fortfarande `in_progress`. Kontrollera check-run för committen innan ändringen anges som publicerad/live.
+- Själva kodändringen och denna dokumentation finns redan i produktionsgrenen. Ingen extra ändring av Cloudflare-inställningar har gjorts.

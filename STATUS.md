@@ -179,3 +179,10 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Ändrade filer: `index.html`, `style.css`, `kontakt.html`, `contact-form.js`. CSS- och JS-cacheversioner har uppdaterats för att undvika gammal cache.
 - Publicering sker via ordinarie Cloudflare Pages auto-deployment från `byggkalk-hemsida-v1`. Kontrollera att deployment blir lyckad innan ändringen beskrivs som live.
 - Ingen annan sida, appen, Supabase, Vercel, DNS eller e-postkonfiguration har ändrats.
+
+
+### Publiceringsstatus – personlig demo-ruta (2026-12-09 kl. 19:xx)
+- Kod- och dokumentationsändringen ligger på produktionsgrenen i commit `884cbf5fa488d69ddee3c7da2fe258e1af68f785`.
+- Cloudflare Pages-check/deployment-ID: `a9e9b21b-4a55-4af9-941b-683b219942bc`.
+- Senaste kontroll visade att bygget fortfarande pågick (`in_progress`). Ändringen ska därför inte beskrivas som live förrän Cloudflare-checken har avslutats med lyckat resultat.
+- Inga manuella ändringar i Cloudflare eller andra delar av webbplatsen har gjorts.
