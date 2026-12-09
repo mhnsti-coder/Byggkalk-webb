@@ -316,3 +316,11 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - Startsidan använder nu hela originalbilden i den stora logotypytan i stället för den felaktiga kombinationen av ikon, text och separat slogan.
 - Bildens naturliga proportioner bevaras på desktop och mobil. Headerns lilla navigationslogotyp och övriga undersidor ändras inte.
 - Cacheversionen för startsidans CSS uppdaterad. Kontrollera Cloudflare Pages-deploy för committen innan ändringen anges som publicerad.
+
+
+## Mobilfix och originalbild på sidan ”Vad är ByggKalk?” – 2026-12-10
+- Användarens skärmbild visade att sidan `vad-ar-byggkalk.html` fortfarande hade den gamla logotypuppbyggnaden (ikon plus separat text). Den är nu ersatt med originalbilden `IMG_2663.jpeg`, samma original som startsidan använder.
+- Mobilrubriken var för stor och sidans innehåll kunde skjuta utanför viewporten. Mobilreglerna har nu fått minsta grid-kolumn, `min-width: 0`, begränsad rubrik-/brödtextbredd, mindre rubrikstorlek och säker radbrytning.
+- Originalbilden visas med naturliga proportioner och begränsas till sidans innehållsbredd på mobil.
+- Endast `vad-ar-byggkalk.html`, gemensam `style.css` och denna dokumentation ändras. Startsida och övriga undersidor får ingen HTML-ändring.
+- CSS-cacheversionen på den berörda sidan uppdaterades. Kontrollera Cloudflare Pages-status innan publicering anges som live.
