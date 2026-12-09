@@ -273,3 +273,11 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - Boxarnas placering direkt under logotypen, poll på startsidan och allt annat innehåll/styling ska behållas. Ingen CSS ändras.
 - STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit.
 - Kontrollera Cloudflare-check före live-besked. Rör inte app, Supabase, Vercel eller DNS/e-postinställningar.
+
+
+## Senaste korrigering – slogan OCH beskrivning ovanför logotypen (2026-12-09)
+- Användaren förtydligade att både rubriken ”Räkna rätt. Beställ rätt.” och dess tillhörande beskrivning ska ligga ovanför stora ByggKalk-logotypen.
+- Beskrivningen ”Beräkna materialåtgång, skapa materiallistor och ta fram tydliga PDF-underlag till bygghandeln.” har flyttats från platsen efter omröstningen till direkt under sloganen och före .home-brand-art.
+- Ordning: .home-slogan → .home-intro → .home-brand-art → .home-choices (5 boxar) → .home-poll → .launch-note och övrigt befintligt innehåll.
+- Inga andra block, CSS, boxar, länkar eller funktioner ändrade. Uppdatera båda dokumentationsfilerna i samma commit efter varje ändring.
+- Kontrollera Cloudflare Pages-check före live-besked. Rör inte app, Supabase, Vercel eller DNS/e-postinställningar.

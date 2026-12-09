@@ -258,3 +258,11 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Övrig startsidesstruktur, innehåll, boxdesign/länkar, omröstningsfunktion och CSS har lämnats oförändrade. Ändringen är en ren flytt av ett enda textblock.
 - STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit.
 - Kontrollera Cloudflare Pages-check innan ändringen anges som live.
+
+
+## Korrigering – hela introduktionstexten flyttad ovanför logotypen (2026-12-09)
+- Användaren påpekade att inte bara rubriken utan även den tillhörande texten ska ligga ovanför logotypen.
+- Texten ”Beräkna materialåtgång, skapa materiallistor och ta fram tydliga PDF-underlag till bygghandeln.” har flyttats från sin tidigare plats efter omröstningen till direkt under sloganen ”Räkna rätt. Beställ rätt.” och ovanför den stora logotypen.
+- Önskad ordning: slogan → beskrivande text → logotyp → fem boxar → omröstning → testinformationen. Inga andra block, CSS-regler, boxar, länkar eller funktioner har ändrats.
+- Både STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit.
+- Kontrollera Cloudflare Pages-check innan ändringen anges som live.
