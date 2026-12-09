@@ -320,3 +320,14 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Produktionscommits: Om ByggKalk `619de37cd5803a5f57459d7d51770ea9fc3cfcef`; Så fungerar det `6a2399289fd095c070fdb63a6c99565684391cad`; Funktioner `6aeba90e4fb8bbff075663344ce5c2d67ae912e6`; Kontakt `a55395c45222ee899023a09ccddbb367f108148d`; CSS `11abbfc0380ee96cdc9a885594fb48677f2bc948`.
 
 - Förtydligande: även `vad-ar-byggkalk.html` ingår i den gemensamma undersidedesignen. Dess befintliga original-logotyp behölls; de gemensamma hero-/mobilreglerna omfattar nu även denna sida. CSS-cacheversionen synkroniserades. Commit: `c8e27926f3af13d23c37b1d7063e47dfb0d769da`.
+
+
+## Avstämning – logotypstorlek på tre undersidor 2026-12-10
+- Omfattning: endast **Om ByggKalk**, **Så fungerar det** och **Kontakt**. Startsidan ska lämnas orörd.
+- Användarens mobilbilder visade att logotypbilden var för liten på Om ByggKalk och för stor på de två andra sidorna.
+- Produktions-CSS korrigerad: Om ByggKalk får större logotypyta (max 760 px desktop / 660 px mobil). Så fungerar det och Kontakt får mindre, centrerad logotyp (max 380 px desktop / 300 px mobil).
+- Cacheversionen ändrad på de tre HTML-sidorna till `subpage-logo-sizing-20261210-2`.
+- Uppdaterade kodfiler: `style.css`, `om-byggkalk.html`, `sa-fungerar-det.html`, `kontakt.html`.
+- Produktionscommits: CSS `b2c5077b449f84707583f35ba62a7bb21d7c5f80`; Om ByggKalk `ab72e3ec845f45197123c0a62d713e6776864451`; Så fungerar det `95e7aa0e5592d8fa1a65aa4d41962b3f297ed795`; Kontakt `0c56e327dc10d0ff8bdb5ebf6a8798bfef84a3d7`.
+- Överlämningsfilen och STATUS-filen dokumenterar denna korrigering i denna dokumentationsuppdatering. Cloudflare Pages-deploy och livevisning är ännu inte verifierade.
+- Nästa kontroll: Cloudflare-check för produktions-HEAD, sedan mobilkontroll av endast de tre nämnda undersidorna. Startsidan ska inte ändras.
