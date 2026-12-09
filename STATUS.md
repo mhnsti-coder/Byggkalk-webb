@@ -266,3 +266,11 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Önskad ordning: slogan → beskrivande text → logotyp → fem boxar → omröstning → testinformationen. Inga andra block, CSS-regler, boxar, länkar eller funktioner har ändrats.
 - Både STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit.
 - Kontrollera Cloudflare Pages-check innan ändringen anges som live.
+
+
+## Finjustering av ingress och post-it-placering (2026-12-09)
+- Användarens avsikt bekräftad: både sloganen och beskrivningen ska ligga ovanför logotypen; beskrivningen ska bara få en mer välformad ingressstil. Gula post-it-lappen ska ligga direkt före omröstningsrutan.
+- .home-intro har fått bättre läsbar bredd, något större text, mer radavstånd, centrerad text och balanserade marginaler. Texten är fortsatt ovanför logotypen.
+- .launch-note har flyttats från efter omröstningen till direkt före .home-poll.
+- De fem boxarna, deras länkar, omröstningsfunktion, övriga texter och ordning i övrigt är oförändrade. Inga ändringar på andra sidor.
+- STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit. Kontrollera Cloudflare Pages-check innan live-besked.

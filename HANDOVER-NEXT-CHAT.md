@@ -281,3 +281,11 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - Ordning: .home-slogan → .home-intro → .home-brand-art → .home-choices (5 boxar) → .home-poll → .launch-note och övrigt befintligt innehåll.
 - Inga andra block, CSS, boxar, länkar eller funktioner ändrade. Uppdatera båda dokumentationsfilerna i samma commit efter varje ändring.
 - Kontrollera Cloudflare Pages-check före live-besked. Rör inte app, Supabase, Vercel eller DNS/e-postinställningar.
+
+
+## Senaste korrigering – snyggare ingress och post-it före omröstningen (2026-12-09)
+- Användaren bekräftade att både ”Räkna rätt. Beställ rätt.” och beskrivningen ska ligga ovanför logotypen. Beskrivningen ska inte flyttas ner; endast dess visuella utformning förbättras.
+- .home-intro: maxbredd 560px, centrerad, något större text, bättre line-height och marginaler så den fungerar som en snygg ingress ovanför logotypen.
+- .launch-note flyttas till direkt före .home-poll.
+- Ordning: slogan → intro → logotyp → fem boxar → post-it → omröstning. Boxar, länkar, pollkod och övrigt innehåll lämnas orörda.
+- Båda dokumentationsfilerna uppdateras i samma commit efter varje ändring. Kontrollera Cloudflare-check före live-besked.
