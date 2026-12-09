@@ -220,3 +220,12 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - HTML-fältet har attributet `required`, och serverfunktionen kräver också ett ifyllt mobilnummer. Valideringen finns alltså både i formuläret och på serversidan.
 - Mobilnumret skickas med i mejlet till Micke. Övriga fält och befintligt Resend-flöde är oförändrade.
 - Denna ändring ersätter föregående notering om frivilligt mobilnummer.
+
+
+## Senaste ändring – demo-rutan flyttad upp på startsidan (2026-12-09)
+- Användaren godkände att demo-rutan skulle bli lättare att upptäcka.
+- Hela `.demo-cta`-sektionen har flyttats från insidan av `.home-product` till direkt efter den första startsidessektionen (`.home-hero`), före den längre produktinformationen.
+- Innehåll, designklasser, knapptext och länk `/kontakt.html?arende=demo#contact-form` är oförändrade. Detta är en ren positionsändring.
+- STATUS.md och HANDOVER-NEXT-CHAT.md uppdaterades i samma commit som index.html. Fortsätt rutinen: uppdatera båda filerna efter varje genomförd ändring, i samma commit när det är möjligt.
+- Kontrollera Cloudflare Pages-check för den nya committen innan ändringen sägs vara live.
+- Endast webbplatsens repo/gren `byggkalk-hemsida-v1` berörs. Rör inte appen, Supabase, Vercel eller DNS/e-postinställningar.

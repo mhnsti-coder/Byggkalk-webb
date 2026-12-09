@@ -204,3 +204,12 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - HTML-fältet har attributet `required`, och serverfunktionen kräver också ett ifyllt mobilnummer. Valideringen finns alltså både i formuläret och på serversidan.
 - Mobilnumret skickas med i mejlet till Micke. Övriga fält och befintligt Resend-flöde är oförändrade.
 - Denna ändring ersätter föregående notering om frivilligt mobilnummer.
+
+
+## Startsida – demo-rutan flyttad högre upp 2026-12-09
+- På användarens uttryckliga godkännande har sektionen för personlig demonstration flyttats från den längre produktinformationsdelen till direkt efter startsidans första presentationssektion.
+- Demo-rutan ligger nu före den längre produktinformationen och blir därmed synlig tidigare när besökaren scrollar från startsidans första vy.
+- Text, utformning, knapp och länk till det befintliga demoformuläret är oförändrade. Endast placeringen i sidans struktur har ändrats.
+- Både STATUS.md och HANDOVER-NEXT-CHAT.md uppdaterades i samma commit som HTML-ändringen.
+- Kontrollera Cloudflare Pages-checken för denna commit innan ändringen anges som publicerad/live.
+- Arbetet gäller endast webbplatsen. Appen, Supabase, Vercel och DNS/e-postinställningar är inte berörda.
