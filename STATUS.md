@@ -331,3 +331,12 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Produktionscommits: CSS `b2c5077b449f84707583f35ba62a7bb21d7c5f80`; Om ByggKalk `ab72e3ec845f45197123c0a62d713e6776864451`; Så fungerar det `95e7aa0e5592d8fa1a65aa4d41962b3f297ed795`; Kontakt `0c56e327dc10d0ff8bdb5ebf6a8798bfef84a3d7`.
 - Överlämningsfilen och STATUS-filen dokumenterar denna korrigering i denna dokumentationsuppdatering. Cloudflare Pages-deploy och livevisning är ännu inte verifierade.
 - Nästa kontroll: Cloudflare-check för produktions-HEAD, sedan mobilkontroll av endast de tre nämnda undersidorna. Startsidan ska inte ändras.
+
+
+## Avstämning – tvåfärgad rubrik på ”Vad är ByggKalk?” – 2026-12-10
+- Användarens önskemål: rubriken på undersidan `vad-ar-byggkalk.html` ska ha samma tvåfärgade utseende som referensbilden – vit inledning och guldfärgad avslutning.
+- Genomfört genom att omsluta endast texten `färdigt beställningsunderlag.` med `<em>` i sidans befintliga H1.
+- Befintlig CSS-regel `.about-heading h1 em` används; ingen CSS ändrades.
+- Endast `vad-ar-byggkalk.html` ändrades. Inga andra filer eller sidor berördes.
+- Commit: `05b136eb3835ef33dc7a7c828e816741b4e4dab4`.
+- Cloudflare-publicering och livekontroll är inte verifierade ännu. Fortsatt arbete: kontrollera enbart publiceringsstatus och rubrikens utseende. Ändra ingenting annat.
