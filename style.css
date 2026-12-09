@@ -507,14 +507,21 @@ body { color: #f4f2ed; }
 @media(max-width:700px){
   .home-choices .home-choice-featured { min-height: 67px; }
 }
-.what-is-main .about-heading h1 { font-size: clamp(36px, 4.2vw, 56px); line-height: 1.08; letter-spacing: -.055em; }
+/* Vad är ByggKalk? använder samma hero-typografi och emblem som övriga informationssidor */
 .what-is-story { padding-top: 20px; }
 .what-is-explainer { max-width: 100%; }
 @media(max-width:700px){
-  .what-is-main .about-hero { padding-top: 48px; padding-bottom: 48px; }
-  .what-is-main .about-heading h1 { font-size: clamp(31px, 8vw, 42px); }
-  .what-is-main .about-hero-grid { grid-template-columns: 1fr; }
-  .what-is-main .about-emblem { display: none; }
+  .what-is-main .about-hero { padding-top: 52px; padding-bottom: 55px; }
+  .what-is-main .about-hero-grid { grid-template-columns: 1fr; gap: 30px; margin-top: 25px; }
+  .what-is-main .about-heading h1 { font-size: clamp(45px, 11vw, 60px); }
+  .what-is-main .about-emblem {
+    display: grid;
+    justify-self: center;
+    width: min(78%, 300px);
+    aspect-ratio: 1.12;
+  }
+  .what-is-main .about-emblem img { width: 94px; height: 94px; }
+  .what-is-main .about-emblem strong { font-size: 22px; }
   .what-is-story { padding-top: 48px; padding-bottom: 62px; }
 }
 
@@ -564,7 +571,12 @@ body { color: #f4f2ed; }
   line-height: 1.8;
 }
 .home-about-hero .about-emblem {
-  width: min(100%,360px);
+  width: min(100%,660px);
+  aspect-ratio: 660 / 430;
+}
+.home-about-hero .about-emblem img {
+  width: 126px;
+  height: 126px;
 }
 .home-choices {
   width: min(calc(100% - 60px),1100px);
@@ -655,8 +667,8 @@ body { color: #f4f2ed; }
   }
   .home-about-hero .about-emblem {
     justify-self: center;
-    width: min(78%,300px);
-    aspect-ratio: 1.12;
+    width: min(100%,430px);
+    aspect-ratio: 430 / 310;
   }
   .home-about-hero .about-emblem img { width: 94px; height: 94px; }
   .home-about-hero .about-emblem strong { font-size: 22px; }

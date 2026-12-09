@@ -284,3 +284,11 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Navigeringsboxarna har fått samma mörka gradient, tunna ramar och röda toppaccent som övriga informationskort. Post-it behåller avsiktligt sin gula färg som separat testnotis.
 - Endast index.html och style.css ändrade i webbplatsen. Inga undersidor, formulär, omröstningsfunktioner, API:er, app, Supabase, Vercel, DNS eller e-postinställningar ändrade.
 - Båda dokumentationsfilerna uppdateras i samma commit. Kontrollera Cloudflare Pages-check före live-besked.
+
+
+## Korrigering efter visuell kontroll på mobil (2026-12-09)
+- Mobilskärmbilder visade två fel i föregående designändring: startsidans logotypyta hade krympts från den tidigare mobilstorleken 430 × 310 px till max 300 px kvadrat, och hero-emblemet på Vad är ByggKalk? dolde sig helt på mobil.
+- Startsidan återställs till den tidigare generösa logotypytan: upp till 660 × 430 px på desktop och 430 × 310 px på mobil. Logotypbildens storlek återställs till 126 px desktop och 94 px mobil.
+- Vad är ByggKalk? använder nu samma mobiltypografi som Om ByggKalk och visar hero-emblemet även på mobil i samma responsiva placering. Den tidigare regeln som dolde emblemet tas bort.
+- Endast index.html, vad-ar-byggkalk.html och style.css ändras. CSS-cacheversion uppdateras på de två berörda HTML-sidorna. Funktioner, länkar, omröstning, formulär och övriga sidor lämnas orörda.
+- Kontrollera Cloudflare Pages-check innan live-besked.

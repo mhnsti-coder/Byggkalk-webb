@@ -300,3 +300,11 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - Omröstningens markup, poll.js och API lämnas helt orörda. Kontaktformulär och övriga undersidor lämnas orörda.
 - Senaste webbändring omfattar index.html och style.css. STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit. Inga ändringar på app, Supabase, Vercel, DNS eller e-post.
 - Kontrollera Cloudflare Pages-check innan ändringen anges som live.
+
+
+## Mobilkorrigering: logotypstorlek och Vad är ByggKalk? (2026-12-09)
+- Skärmbilder från användaren visade att startsidans logotypyta blivit för liten efter att den gamla .home-brand-art bytts mot .about-emblem. Felet var att mobilbredden ändrades från 430 px max till 300 px och desktopytan från 660 px till 360 px.
+- Återställ startsidans generösa proportioner: emblemram upp till 660 × 430 px desktop och 430 × 310 px mobil; logotypbild 126 px desktop / 94 px mobil.
+- vad-ar-byggkalk.html hade mobil-CSS som satte .what-is-main .about-emblem { display:none; }, plus mindre rubriktypografi än övriga about-sidor. Ta bort den avvikelsen: visa emblemet på mobil och använd samma rubrikstorlek som Om ByggKalk.
+- Behåll samma HTML-innehåll och alla befintliga funktioner; ändra endast index.html, vad-ar-byggkalk.html och style.css. Uppdatera CSS-cacheversion på de två sidorna.
+- STATUS.md och HANDOVER-NEXT-CHAT.md uppdateras i samma commit. Kontrollera Cloudflare innan ändringen anges som live.
