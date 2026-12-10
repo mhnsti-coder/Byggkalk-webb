@@ -1,6 +1,6 @@
 # HANDOVER – ByggKalk webb
 
-Senast uppdaterad: 2026-12-08 kl. 17:52
+Senast uppdaterad: 2026-12-10
 
 ## Läsordning
 Läs först `STATUS.md`, därefter denna fil.
@@ -358,3 +358,13 @@ Användaren bad att besökare enkelt ska kunna boka en personlig demonstration a
 - Endast en kodfil ändrad. Startsidan, övriga undersidor, bilder, layout, formulär och funktioner lämnades orörda.
 - Produktionscommit: `05b136eb3835ef33dc7a7c828e816741b4e4dab4`.
 - Cloudflare Pages-publicering och livevisning är ännu inte verifierade. Nästa steg är endast att kontrollera att denna commit har publicerats och att rubriken visas med två färger. Gör inga andra ändringar utan nytt uttryckligt önskemål.
+
+## Aktuell avstämning – 2026-12-10, efter användarens bekräftelse
+- Den senaste ändringen gäller rubriken på `vad-ar-byggkalk.html`: vit inledning och guldfärgad avslutning.
+- Ändringen är gjord genom att endast omsluta texten `färdigt beställningsunderlag.` med befintlig `<em>`-markering i H1. Befintlig CSS-regel används; ingen CSS ändrades.
+- Ändringen i webbplatskoden finns i commit `05b136eb3835ef33dc7a7c828e816741b4e4dab4`.
+- Användaren har nu bekräftat att det är den avsedda rubriken/visningen. Nuläget betraktas därmed som godkänt av användaren. Ingen ytterligare kontroll eller ändring efterfrågas just nu.
+- Viktig precision: användarens visuella bekräftelse är dokumenterad; ingen separat ny kontroll av Cloudflare Pages-check/deployment har utförts i denna avstämning. Påstå därför inte att en ny teknisk deploymentkontroll har gjorts.
+- Inga webbplatsfiler har ändrats i denna avstämning. Endast denna handover och `STATUS.md` uppdateras.
+- Nästa steg: invänta användarens nästa instruktion. Gör inga egna ändringar eller extra kontroller. När en ny uppgift kommer, ändra endast uttryckligen berörda delar.
+- Alla tidigare avgränsningar gäller: endast webbplatsens repo och gren `byggkalk-hemsida-v1`; appen, Supabase, Vercel, DNS och e-postinställningar ska lämnas ifred.

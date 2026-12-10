@@ -1,6 +1,6 @@
 # ByggKalk webb – STATUS
 
-Senast uppdaterad: 2026-12-09
+Senast uppdaterad: 2026-12-10
 
 ## Projekt och avgränsning
 - Webbplats: https://byggkalk.se
@@ -340,3 +340,13 @@ Denna avstämning ersätter eventuella äldre formuleringar ovan som ger intryck
 - Endast `vad-ar-byggkalk.html` ändrades. Inga andra filer eller sidor berördes.
 - Commit: `05b136eb3835ef33dc7a7c828e816741b4e4dab4`.
 - Cloudflare-publicering och livekontroll är inte verifierade ännu. Fortsatt arbete: kontrollera enbart publiceringsstatus och rubrikens utseende. Ändra ingenting annat.
+
+## Aktuell status – 2026-12-10, efter användarens bekräftelse
+- Senaste webbplatsändring: rubriken på `vad-ar-byggkalk.html` har vit inledning och guldfärgad avslutning.
+- Kodändringen omfattar endast en `<em>`-markering runt texten `färdigt beställningsunderlag.` i sidans befintliga H1. Befintlig CSS-regel används; ingen CSS ändrades.
+- Kodcommit: `05b136eb3835ef33dc7a7c828e816741b4e4dab4`.
+- Användaren har bekräftat att det är den avsedda rubriken/visningen. Ändringen betraktas som godkänd utifrån användarens visuella bekräftelse.
+- Ingen separat ny kontroll av Cloudflare Pages-check/deployment har utförts i denna avstämning. Skilj på användarens bekräftelse av visningen och teknisk verifiering av deploymentstatus.
+- Inga webbplatsfiler, CSS, bilder eller funktioner har ändrats efter rubrikändringen. Denna uppdatering gäller endast dokumentationen.
+- Aktuellt beslut: inget mer arbete behövs just nu. Invänta nästa uttryckliga instruktion och gör inga oombedda ändringar eller kontroller.
+- Projektavgränsningen är oförändrad: endast webbplatsens repo `mhnsti-coder/Byggkalk-webb`, produktionsgren `byggkalk-hemsida-v1`. Appen, Supabase, Vercel, DNS och e-postinställningar ska inte beröras.
