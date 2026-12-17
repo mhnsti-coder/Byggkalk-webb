@@ -1085,3 +1085,56 @@ body { color: #f4f2ed; }
   }
   body.home-page .home-refresh-visual figcaption { font-size:9px !important; text-align:center; }
 }
+
+
+/* Hero composition: keep the current app preview readable beside its audience copy */
+@media (min-width:761px) {
+  body.home-page .home-refresh-hero {
+    display:grid !important;
+    grid-template-columns:minmax(0,1.1fr) minmax(260px,.75fr) !important;
+    align-items:center !important; column-gap:42px !important;
+  }
+  body.home-page .home-refresh-copy { grid-column:1/-1 !important; }
+  body.home-page .home-refresh-proof {
+    grid-column:1 !important; grid-row:2 !important;
+    align-self:center !important; margin:0 !important;
+    max-width:430px !important; font-size:17px !important; line-height:1.65 !important;
+  }
+  body.home-page .home-refresh-proof strong { display:block; margin-bottom:9px; color:#f4f2ed; }
+  body.home-page .home-refresh-proof p { margin:0; color:#aeb1b5; }
+  body.home-page .home-refresh-visual {
+    grid-column:2 !important; grid-row:2 !important;
+    width:100% !important; max-width:360px !important;
+    justify-self:end !important; margin:0 !important;
+  }
+}
+@media (max-width:760px) {
+  body.home-page .home-refresh-hero {
+    display:grid !important;
+    grid-template-columns:minmax(0,1fr) minmax(145px,.9fr) !important;
+    align-items:center !important; column-gap:17px !important;
+    row-gap:25px !important;
+  }
+  body.home-page .home-refresh-copy { grid-column:1/-1 !important; }
+  body.home-page .home-refresh-proof {
+    grid-column:1 !important; grid-row:2 !important;
+    align-self:center !important; margin:0 !important;
+    font-size:14px !important; line-height:1.65 !important;
+    min-width:0 !important;
+  }
+  body.home-page .home-refresh-proof strong { display:block; margin-bottom:8px; color:#f4f2ed; }
+  body.home-page .home-refresh-proof p { margin:0; color:#aeb1b5; }
+  body.home-page .home-refresh-visual {
+    grid-column:2 !important; grid-row:2 !important;
+    width:100% !important; max-width:210px !important;
+    justify-self:end !important; align-self:center !important;
+    margin:0 !important; padding:7px !important;
+  }
+  body.home-page .home-refresh-visual img {
+    width:100% !important; height:auto !important;
+    max-height:none !important; object-fit:contain !important;
+  }
+  body.home-page .home-refresh-visual figcaption {
+    font-size:8px !important; line-height:1.35 !important; text-align:center !important;
+  }
+}
