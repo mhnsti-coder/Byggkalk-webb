@@ -99,6 +99,40 @@
 .interior-logo { width:min(100%,660px); margin:34px auto 52px; }
 .interior-logo img { display:block; width:100%; height:auto; object-fit:contain; }
 @media(max-width:760px) { .features-intro { width:100%; margin-bottom:32px; } .features-intro h1 { font-size:clamp(35px,9vw,54px); line-height:1.08; letter-spacing:-.06em; overflow-wrap:anywhere; } .features-intro>p { font-size:15px; line-height:1.8; } .interior-logo { width:100%; max-width:560px; margin:28px auto 38px; } }
+
+/* Mobil: ersätt den nedskalade helskärmsbilden med en läsbar funktionslista */
+.mobile-feature-list { display:none; }
+@media(max-width:760px) {
+  .features-main { width:100%; box-sizing:border-box; padding:42px 20px 60px; }
+  .features-intro { margin-bottom:28px; }
+  .features-intro h1 { font-size:clamp(36px,9vw,48px); line-height:1.08; }
+  .features-intro>p { font-size:15px; line-height:1.75; }
+  .features-intro .interior-logo { display:none; }
+  .feature-overview {
+    display:block; width:100%; box-sizing:border-box;
+    padding:0; border:0; background:transparent;
+  }
+  .feature-screenshot { display:none; }
+  .feature-copy {
+    width:100%; box-sizing:border-box; padding:23px 20px;
+    border:1px solid #383d42; border-radius:12px;
+    background:linear-gradient(145deg,#202327,#17191c);
+  }
+  .feature-copy h2 { font-size:25px; line-height:1.2; margin:12px 0; }
+  .feature-copy p { font-size:15px; line-height:1.75; color:#d0d2d2; }
+  .mobile-feature-list { display:grid; grid-template-columns:1fr; gap:8px; margin-top:22px; }
+  .mobile-feature-list button {
+    display:flex; align-items:center; justify-content:space-between; gap:12px;
+    width:100%; min-height:50px; padding:12px 13px;
+    border:1px solid #41464b; border-radius:8px;
+    background:#121416; color:#f4f2ed; text-align:left;
+    font:600 14px/1.35 "DM Sans",Arial,sans-serif; cursor:pointer;
+  }
+  .mobile-feature-list button span { flex:0 0 auto; color:#f06a70; font-size:11px; font-weight:700; }
+  .mobile-feature-list button:focus-visible { outline:2px solid #f06a70; outline-offset:2px; }
+  .feature-detail { z-index:1000; }
+}
+
 </style>
 </head>
 <body class="features-page">
@@ -141,6 +175,20 @@
       <h2 id="overview-title">Allt samlat på ett ställe</h2>
       <p>När du öppnar ByggKalk möts du av en tydlig översikt över verktygen. Här väljer du vad du vill arbeta med – från materialberäkningar och tak till fönster, dörrar och trall. Du hittar också dina projekt och tidigare sparade beräkningar.</p>
       <p>Varje funktion har sin egen plats, så att du enkelt kan komma igång med den beräkning du behöver.</p>
+
+    <div class="mobile-feature-list" aria-label="Alla funktioner">
+      <button class="feature-hotspot" type="button" aria-controls="material-detail" aria-expanded="false">Materialåtgång <span>Visa mer ↗</span></button>
+      <button class="feature-hotspot" type="button" aria-controls="windows-detail" aria-expanded="false">Fönster &amp; dörrar <span>Visa mer ↗</span></button>
+      <button class="feature-hotspot" type="button" aria-controls="framing-detail" aria-expanded="false">Reglar, stomme &amp; panel <span>Visa mer ↗</span></button>
+      <button class="feature-hotspot" type="button" aria-controls="roof-detail" aria-expanded="false">Takberäkning <span>Visa mer ↗</span></button>
+      <button class="feature-hotspot" type="button" aria-controls="fence-detail" aria-expanded="false">Staket <span>Visa mer ↗</span></button>
+      <button class="feature-hotspot" type="button" aria-controls="facade-detail" aria-expanded="false">Fasad &amp; panel <span>Visa mer ↗</span></button>
+      <button class="feature-hotspot" type="button" aria-controls="deck-detail" aria-expanded="false">Trall <span>Visa mer ↗</span></button>
+      <button class="feature-hotspot" type="button" aria-controls="trim-detail" aria-expanded="false">Smyg &amp; foder <span>Visa mer ↗</span></button>
+      <button class="feature-hotspot" type="button" aria-controls="projects-detail" aria-expanded="false">Projektarkiv <span>Visa mer ↗</span></button>
+      <button class="feature-hotspot" type="button" aria-controls="saved-detail" aria-expanded="false">Sparade beräkningar <span>Visa mer ↗</span></button>
+    </div>
+
     </div>
     <section class="feature-detail" id="material-detail" aria-labelledby="material-detail-title" aria-hidden="true">
       <div class="feature-detail-card" role="dialog" aria-modal="true">
