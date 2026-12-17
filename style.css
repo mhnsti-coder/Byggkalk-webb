@@ -1138,3 +1138,55 @@ body { color: #f4f2ed; }
     font-size:8px !important; line-height:1.35 !important; text-align:center !important;
   }
 }
+
+
+/* Final explicit placement for the homepage demo copy and app screenshot */
+@media (max-width:760px) {
+  body.home-page .home-refresh-hero {
+    display:grid !important;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr) !important;
+    grid-template-areas:
+      "copy copy"
+      "proof visual" !important;
+    align-items:center !important;
+    gap:22px 14px !important;
+  }
+  body.home-page .home-refresh-copy { grid-area:copy !important; }
+  body.home-page .home-refresh-proof {
+    grid-area:proof !important;
+    width:auto !important; max-width:none !important;
+    margin:0 !important; font-size:13px !important;
+    line-height:1.55 !important;
+  }
+  body.home-page .home-refresh-visual {
+    grid-area:visual !important;
+    width:100% !important; max-width:none !important;
+    margin:0 !important; justify-self:stretch !important;
+    padding:7px !important;
+  }
+  body.home-page .home-refresh-visual img {
+    display:block !important; width:100% !important;
+    height:auto !important; max-height:none !important;
+    object-fit:contain !important;
+  }
+}
+@media (min-width:761px) {
+  body.home-page .home-refresh-hero {
+    display:grid !important;
+    grid-template-columns:minmax(0,1fr) minmax(300px,.8fr) !important;
+    grid-template-areas:
+      "copy copy"
+      "proof visual" !important;
+    gap:28px 48px !important;
+  }
+  body.home-page .home-refresh-copy { grid-area:copy !important; }
+  body.home-page .home-refresh-proof {
+    grid-area:proof !important; margin:0 !important;
+    font-size:17px !important; line-height:1.65 !important;
+  }
+  body.home-page .home-refresh-visual {
+    grid-area:visual !important; width:100% !important;
+    max-width:380px !important; justify-self:end !important;
+    margin:0 !important;
+  }
+}
