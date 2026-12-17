@@ -1257,3 +1257,44 @@ body { color: #f4f2ed; }
     line-height:1.55 !important;
   }
 }
+
+
+/* About ByggKalk refresh */
+.about-refresh .about-main { background:#101113; }
+.about-refresh .about-hero { padding-top:72px; padding-bottom:72px; }
+.about-refresh .about-hero-grid { grid-template-columns:minmax(0,1.15fr) minmax(240px,.65fr); gap:8%; }
+.about-refresh .about-heading h1 { font-size:clamp(48px,6vw,76px); }
+.about-refresh .about-heading>p { max-width:650px; color:#b8bbbe; font-size:16px; line-height:1.8; }
+.about-refresh-emblem {
+  width:min(100%,320px); aspect-ratio:1.05; justify-self:end;
+  display:flex; flex-direction:column; justify-content:center; align-items:center;
+  gap:14px; border:1px solid #383d42; border-radius:15px;
+  background:radial-gradient(ellipse at 75% 15%,#382023 0%,transparent 48%),linear-gradient(145deg,#202327,#151719);
+}
+.about-refresh-mark { font:800 clamp(28px,4vw,40px)/1 Manrope,sans-serif; letter-spacing:-.05em; color:#f4f2ed; }
+.about-refresh-mark span { color:#e0444b; }
+.about-refresh-emblem p { margin:0; color:#aeb1b5; font-size:9px; font-weight:800; letter-spacing:.18em; }
+.about-refresh .about-purpose-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.about-refresh .about-purpose-card { min-height:180px; }
+.about-refresh .about-purpose-card p { font-size:13px; line-height:1.7; }
+.about-refresh-closing {
+  max-width:1100px; margin:0 auto; padding:76px 30px 88px;
+}
+.about-refresh-closing h2 { margin:14px 0 12px; font:800 clamp(30px,4vw,46px)/1.1 Manrope,sans-serif; letter-spacing:-.05em; }
+.about-refresh-closing>p { max-width:650px; margin:0 0 22px; color:#b8bbbe; font-size:15px; line-height:1.75; }
+@media(max-width:760px) {
+  .about-refresh .about-hero { padding:48px 22px 52px; }
+  .about-refresh .about-hero-grid { grid-template-columns:1fr; gap:25px; }
+  .about-refresh .about-heading h1 { font-size:clamp(42px,10vw,54px); }
+  .about-refresh .about-heading>p { font-size:15px; line-height:1.7; }
+  .about-refresh-emblem { width:100%; max-width:none; aspect-ratio:auto; min-height:125px; justify-self:stretch; }
+  .about-refresh-mark { font-size:34px; }
+  .about-refresh .about-story { padding:55px 22px 62px; }
+  .about-refresh .about-purpose { padding:54px 22px 38px; }
+  .about-refresh .about-purpose-grid { grid-template-columns:1fr; gap:10px; }
+  .about-refresh .about-purpose-card { min-height:0; padding:20px; }
+  .about-refresh .about-purpose-card h3 { margin:18px 0 8px; }
+  .about-refresh .about-purpose-card p { font-size:14px; line-height:1.65; }
+  .about-refresh-closing { padding:55px 22px 64px; }
+  .about-refresh-closing>p { font-size:14px; line-height:1.7; }
+}
