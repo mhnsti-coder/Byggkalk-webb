@@ -1214,3 +1214,46 @@ body { color: #f4f2ed; }
     padding:13px 15px !important; font-size:13px !important;
   }
 }
+
+
+/* Compact pricing presentation on mobile – prices and terms unchanged */
+@media(max-width:760px) {
+  body.home-page .home-refresh-pricing { padding:0 20px 38px !important; }
+  body.home-page .home-refresh-pricing-panel {
+    padding:20px 17px !important;
+    border-radius:14px !important;
+  }
+  body.home-page .home-refresh-pricing-panel h2 {
+    font-size:29px !important; line-height:1.12 !important;
+    margin:9px 0 10px !important;
+  }
+  body.home-page .home-refresh-pricing-panel>p {
+    font-size:13px !important; line-height:1.6 !important;
+    margin:0 0 14px !important;
+  }
+  body.home-page .home-refresh-price-row {
+    display:grid !important; grid-template-columns:1fr !important;
+    gap:9px !important; margin-top:15px !important;
+  }
+  body.home-page .home-refresh-price {
+    padding:15px 16px !important; border-radius:9px !important;
+  }
+  body.home-page .home-refresh-price small {
+    font-size:9px !important; letter-spacing:.08em !important;
+  }
+  body.home-page .home-refresh-price strong {
+    font-size:29px !important; line-height:1.1 !important;
+    margin:7px 0 3px !important;
+  }
+  body.home-page .home-refresh-price strong span {
+    display:inline !important; margin:0 !important;
+    font-size:12px !important;
+  }
+  body.home-page .home-refresh-price p {
+    font-size:12px !important; line-height:1.5 !important;
+  }
+  body.home-page .home-refresh-pricing-panel>p:last-child {
+    margin-top:12px !important; font-size:12px !important;
+    line-height:1.55 !important;
+  }
+}
