@@ -1190,3 +1190,27 @@ body { color: #f4f2ed; }
     margin:0 !important;
   }
 }
+
+
+/* Keep the demo CTA with its explanatory copy; make features link secondary */
+.home-refresh-features-link {
+  display:inline-flex; align-items:center; gap:7px;
+  margin-top:18px; color:#f06a70; font-weight:700;
+  font-size:14px; text-decoration:none;
+}
+.home-refresh-features-link:hover { color:#fff; }
+.home-refresh-proof .home-refresh-actions {
+  display:flex !important; flex-wrap:wrap !important;
+  margin-top:20px !important; gap:10px !important;
+}
+.home-refresh-proof .home-button-primary {
+  display:inline-flex !important; width:auto !important;
+  max-width:100% !important; white-space:normal !important;
+}
+@media(max-width:760px) {
+  body.home-page .home-refresh-features-link { margin-top:14px; font-size:13px; }
+  body.home-page .home-refresh-proof .home-refresh-actions { margin-top:16px !important; }
+  body.home-page .home-refresh-proof .home-button-primary {
+    padding:13px 15px !important; font-size:13px !important;
+  }
+}
