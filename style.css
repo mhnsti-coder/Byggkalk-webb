@@ -1066,3 +1066,22 @@ body { color: #f4f2ed; }
   body.home-page .site-footer .footer-email { grid-column:1 !important; }
   body.home-page .site-footer .copyright { grid-column:2 !important; }
 }
+
+
+/* Homepage: app screenshot is a supporting preview, never the main content */
+.home-refresh-hero { grid-template-columns:minmax(0,1.15fr) minmax(220px,.55fr); align-items:center; }
+.home-refresh-visual { width:100%; max-width:360px; justify-self:end; padding:10px; }
+.home-refresh-visual img { width:100%; max-height:560px; object-fit:contain; object-position:top center; }
+@media(max-width:760px) {
+  body.home-page .home-refresh-hero { display:flex !important; flex-direction:column !important; align-items:stretch !important; gap:26px !important; }
+  body.home-page .home-refresh-visual {
+    display:block !important; width:min(100%,260px) !important;
+    max-width:260px !important; margin:0 auto !important;
+    padding:8px !important; justify-self:center !important;
+  }
+  body.home-page .home-refresh-visual img {
+    display:block !important; width:100% !important; height:auto !important;
+    max-height:360px !important; object-fit:contain !important;
+  }
+  body.home-page .home-refresh-visual figcaption { font-size:9px !important; text-align:center; }
+}
