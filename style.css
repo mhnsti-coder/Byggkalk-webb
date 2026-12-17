@@ -1298,3 +1298,117 @@ body { color: #f4f2ed; }
   .about-refresh-closing { padding:55px 22px 64px; }
   .about-refresh-closing>p { font-size:14px; line-height:1.7; }
 }
+
+
+/* Clean, consistent About page: remove decorative gold backdrop and tighten typography */
+body.about-page {
+  background:#101113 !important;
+}
+body.about-page .about-main {
+  background:#101113 !important;
+  position:relative;
+}
+body.about-page .about-main:before,
+body.about-page .about-main:after { content:none !important; display:none !important; }
+body.about-page .about-refresh .about-hero,
+body.about-page .about-refresh .about-story,
+body.about-page .about-refresh .about-purpose,
+body.about-page .about-refresh .about-refresh-closing {
+  max-width:1100px;
+}
+body.about-page .about-refresh .about-hero {
+  padding-top:72px; padding-bottom:70px;
+}
+body.about-page .about-refresh .about-hero-grid {
+  display:block; margin-top:28px;
+}
+body.about-page .about-refresh .about-heading { max-width:850px; }
+body.about-page .about-refresh .about-heading h1 {
+  font-size:clamp(48px,6.2vw,78px); line-height:1.02;
+}
+body.about-page .about-refresh .about-heading>p {
+  max-width:760px; color:#b8bbbe; font-size:17px; line-height:1.8;
+  text-shadow:none;
+}
+body.about-page .about-refresh .about-demo-link { margin-top:14px; display:inline-flex; }
+body.about-page .about-refresh .about-story {
+  border-top:1px solid #ffffff14;
+  padding-top:72px; padding-bottom:78px;
+}
+body.about-page .about-refresh .about-story-grid { gap:8%; }
+body.about-page .about-refresh .about-copy p {
+  color:#b8bbbe; font-size:15px; line-height:1.8;
+}
+body.about-page .about-refresh .about-copy .about-lead {
+  color:#f2f2f2; font-size:18px; font-weight:600;
+}
+body.about-page .about-refresh .about-purpose {
+  max-width:none; padding:76px max(calc((100vw - 1100px)/2),30px) 82px;
+  background:#17191c; border-top:1px solid #ffffff12; border-bottom:1px solid #ffffff12;
+}
+body.about-page .about-refresh .about-purpose-grid { gap:14px; }
+body.about-page .about-refresh .about-purpose-card {
+  min-height:185px; padding:25px; border-radius:12px;
+  background:#1d2023; border:1px solid #353a3f;
+}
+body.about-page .about-refresh .about-purpose-card h3 {
+  font-size:19px; margin:24px 0 11px;
+}
+body.about-page .about-refresh .about-purpose-card p {
+  color:#b8bbbe; font-size:14px; line-height:1.7;
+}
+body.about-page .about-refresh-closing {
+  padding-top:76px; padding-bottom:82px;
+}
+body.about-page .about-refresh-closing>p {
+  color:#b8bbbe; font-size:16px; line-height:1.8;
+}
+@media(max-width:760px) {
+  body.about-page .about-refresh .about-hero {
+    padding:48px 22px 54px;
+  }
+  body.about-page .about-refresh .about-hero-grid { margin-top:20px; }
+  body.about-page .about-refresh .about-heading h1 {
+    font-size:clamp(42px,10vw,54px); line-height:1.04;
+  }
+  body.about-page .about-refresh .about-heading>p {
+    font-size:15px; line-height:1.7; margin-top:15px;
+  }
+  body.about-page .about-refresh .about-demo-link { margin-top:10px; }
+  body.about-page .about-refresh .about-story {
+    padding:52px 22px 58px;
+  }
+  body.about-page .about-refresh .about-story-grid {
+    grid-template-columns:1fr; gap:18px;
+  }
+  body.about-page .about-refresh .about-story h2 {
+    font-size:clamp(36px,8.5vw,46px);
+  }
+  body.about-page .about-refresh .about-copy p {
+    font-size:14px; line-height:1.75;
+  }
+  body.about-page .about-refresh .about-copy .about-lead { font-size:16px; }
+  body.about-page .about-refresh .about-purpose {
+    padding:52px 22px 58px;
+  }
+  body.about-page .about-refresh .about-purpose h2 {
+    font-size:clamp(36px,8.5vw,46px); margin-bottom:24px;
+  }
+  body.about-page .about-refresh .about-purpose-grid {
+    grid-template-columns:1fr; gap:11px;
+  }
+  body.about-page .about-refresh .about-purpose-card {
+    min-height:0; padding:20px;
+  }
+  body.about-page .about-refresh .about-purpose-card h3 {
+    font-size:17px; margin:17px 0 8px;
+  }
+  body.about-page .about-refresh .about-purpose-card p {
+    font-size:14px; line-height:1.65;
+  }
+  body.about-page .about-refresh-closing {
+    padding:52px 22px 62px;
+  }
+  body.about-page .about-refresh-closing h2 { font-size:30px; }
+  body.about-page .about-refresh-closing>p { font-size:14px; line-height:1.7; }
+}
