@@ -981,3 +981,88 @@ body { color: #f4f2ed; }
   .home-refresh-price strong span { display:block; margin-top:4px; font-size:13px; }
   .home-refresh-demo-inner { width:100%; box-sizing:border-box; }
 }
+
+
+/* FINAL mobile width reset – homepage sections must use the full viewport */
+@media screen and (max-width: 760px) {
+  body.home-page { width:100% !important; min-width:0 !important; overflow-x:hidden !important; }
+  body.home-page .site-header {
+    display:flex !important; width:100% !important; max-width:none !important;
+    min-width:0 !important; height:68px !important; padding:0 19px !important;
+  }
+  body.home-page .home-refresh-main {
+    display:block !important; width:100% !important; max-width:none !important;
+    min-width:0 !important; margin:0 !important; padding:0 !important;
+  }
+  body.home-page .home-refresh-hero,
+  body.home-page .home-refresh-strip,
+  body.home-page .home-refresh-section,
+  body.home-page .home-refresh-pricing,
+  body.home-page .home-refresh-demo,
+  body.home-page .home-refresh-poll {
+    display:block !important; position:relative !important;
+    width:100% !important; max-width:none !important; min-width:0 !important;
+    margin:0 !important; box-sizing:border-box !important;
+  }
+  body.home-page .home-refresh-hero { padding:48px 20px 42px !important; }
+  body.home-page .home-refresh-copy,
+  body.home-page .home-refresh-visual,
+  body.home-page .home-refresh-section-heading,
+  body.home-page .home-refresh-feature-grid,
+  body.home-page .home-refresh-pricing-panel,
+  body.home-page .home-refresh-demo-inner,
+  body.home-page .home-refresh-poll .home-poll {
+    display:block !important; width:100% !important; max-width:none !important;
+    min-width:0 !important; margin-left:0 !important; margin-right:0 !important;
+    box-sizing:border-box !important;
+  }
+  body.home-page .home-refresh-visual { margin-top:30px !important; }
+  body.home-page .home-refresh-strip { padding:0 20px !important; }
+  body.home-page .home-refresh-strip-inner {
+    display:grid !important; grid-template-columns:1fr !important;
+    width:100% !important; max-width:none !important; padding:17px 0 !important;
+    gap:12px !important; font-size:12px !important;
+  }
+  body.home-page .home-refresh-section { padding:52px 20px !important; }
+  body.home-page .home-refresh-section-heading { margin:0 0 24px !important; }
+  body.home-page .home-refresh-section-heading h2 {
+    width:100% !important; max-width:none !important; font-size:32px !important;
+    line-height:1.12 !important; overflow-wrap:anywhere !important;
+  }
+  body.home-page .home-refresh-section-heading p,
+  body.home-page .home-refresh-feature p,
+  body.home-page .home-refresh-pricing-panel>p,
+  body.home-page .home-refresh-price p,
+  body.home-page .home-refresh-demo p,
+  body.home-page .home-refresh-poll .poll-heading p {
+    width:100% !important; max-width:none !important; font-size:14px !important;
+    line-height:1.75 !important; overflow-wrap:anywhere !important;
+  }
+  body.home-page .home-refresh-feature-grid {
+    display:grid !important; grid-template-columns:minmax(0,1fr) !important;
+    gap:10px !important;
+  }
+  body.home-page .home-refresh-feature {
+    display:block !important; width:100% !important; min-width:0 !important;
+    min-height:0 !important; padding:20px !important; box-sizing:border-box !important;
+  }
+  body.home-page .home-refresh-pricing { padding:0 20px 52px !important; }
+  body.home-page .home-refresh-pricing-panel { padding:23px 19px !important; }
+  body.home-page .home-refresh-price-row { display:grid !important; grid-template-columns:1fr !important; }
+  body.home-page .home-refresh-demo { padding:0 20px 52px !important; }
+  body.home-page .home-refresh-demo-inner { padding:22px 19px !important; }
+  body.home-page .home-refresh-poll { padding:0 20px 52px !important; }
+  body.home-page .home-refresh-poll .poll-options { display:grid !important; grid-template-columns:1fr !important; }
+  body.home-page .site-footer {
+    display:grid !important; width:100% !important; max-width:none !important;
+    min-width:0 !important; box-sizing:border-box !important;
+    grid-template-columns:minmax(0,1fr) auto !important;
+    padding:20px !important; gap:12px !important;
+  }
+  body.home-page .site-footer > * { min-width:0 !important; }
+  body.home-page .site-footer .footer-brand,
+  body.home-page .site-footer > span:nth-child(2),
+  body.home-page .site-footer .footer-socials { grid-column:1/-1 !important; }
+  body.home-page .site-footer .footer-email { grid-column:1 !important; }
+  body.home-page .site-footer .copyright { grid-column:2 !important; }
+}
