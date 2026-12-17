@@ -135,6 +135,32 @@
 }
 
 </style>
+
+<style>
+/* Textbaserad funktionssida – inga appskärmbilder eller klickbara bildytor */
+.features-text-only { max-width:1120px; }
+.features-text-only .features-intro { max-width:850px; margin:0 auto 54px; }
+.feature-group { margin:0 auto 54px; }
+.feature-group>h2 { display:flex; align-items:center; gap:14px; margin:0 0 20px; font:800 clamp(21px,3vw,28px)/1.2 Manrope,sans-serif; letter-spacing:-.03em; }
+.feature-group>h2:before { content:""; display:block; width:5px; height:27px; flex:0 0 5px; border-radius:3px; background:#df343b; }
+.feature-card-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.feature-info-card { min-width:0; padding:22px 23px; border:1px solid #383d42; border-radius:12px; background:linear-gradient(145deg,#202327,#17191c); }
+.feature-info-card h3 { margin:0 0 9px; color:#f4f2ed; font:700 18px/1.3 Manrope,sans-serif; }
+.feature-info-card p { margin:0; color:#b8bbbe; font-size:14px; line-height:1.75; }
+@media(max-width:760px) {
+  .features-text-only { width:100%; padding:42px 20px 60px; }
+  .features-text-only .features-intro { width:100%; margin:0 0 38px; }
+  .features-text-only .features-intro h1 { font-size:clamp(36px,9vw,48px); }
+  .features-text-only .features-intro>p { font-size:15px; line-height:1.75; }
+  .feature-group { margin-bottom:38px; }
+  .feature-group>h2 { font-size:21px; margin-bottom:15px; }
+  .feature-card-grid { grid-template-columns:1fr; gap:10px; }
+  .feature-info-card { padding:18px 17px; }
+  .feature-info-card h3 { font-size:17px; }
+  .feature-info-card p { font-size:14px; line-height:1.7; }
+}
+</style>
+
 </head>
 <body class="features-page">
 <header class="site-header">
@@ -147,188 +173,43 @@
     <a href="/kontakt.html" class="nav-cta">Kontakt <span>↗</span></a>
   </nav>
 </header>
-<main class="features-main">
+<main class="features-main features-text-only">
   <section class="features-intro" aria-labelledby="features-title">
     <div class="about-kicker"><span></span> UTFORSKA BYGGKALK</div>
     <h1 id="features-title">Verktygen för<br><em>nästa byggprojekt.</em></h1>
-    <p>Här får du en närmare titt på funktionerna i ByggKalk och hur de hjälper dig genom materialberäkningen.</p>
-    <div class="interior-logo"><img src="/IMG_2663.jpeg?v=20261210-1" alt="ByggKalks original-logotyp"></div>
+    <p>ByggKalk samlar projekt, planering, arbetstid och materialberäkningar på ett ställe. Här ser du vad de olika delarna hjälper dig med.</p>
   </section>
-  <section class="feature-overview" aria-labelledby="overview-title">
-    <figure class="feature-screenshot">
-      <div class="feature-screenshot-window">
-        <img src="/bilder/byggkalk-app-startvy-funktionsoversikt.png" alt="ByggKalks startsida med översikt över appens tio verktyg och funktioner" loading="eager">
-        <button class="feature-hotspot" type="button" aria-label="Visa information om Materialåtgång" aria-controls="material-detail" aria-expanded="false"></button>
-        <button class="feature-hotspot feature-hotspot-window" type="button" aria-label="Visa information om Fönster och dörrar" aria-controls="windows-detail" aria-expanded="false"></button>
-        <button class="feature-hotspot feature-hotspot-framing" type="button" aria-label="Visa information om Reglar, stomme och panel" aria-controls="framing-detail" aria-expanded="false"></button>
-        <button class="feature-hotspot feature-hotspot-roof" type="button" aria-label="Visa information om Takberäkning" aria-controls="roof-detail" aria-expanded="false"></button>
-        <button class="feature-hotspot feature-hotspot-fence" type="button" aria-label="Visa information om Staket och panel med lockläkt" aria-controls="fence-detail" aria-expanded="false"></button>
-        <button class="feature-hotspot feature-hotspot-facade" type="button" aria-label="Visa information om Fasad och panel" aria-controls="facade-detail" aria-expanded="false"></button>
-        <button class="feature-hotspot feature-hotspot-deck" type="button" aria-label="Visa information om Trall" aria-controls="deck-detail" aria-expanded="false"></button>
-        <button class="feature-hotspot feature-hotspot-trim" type="button" aria-label="Visa information om Smyg och foder" aria-controls="trim-detail" aria-expanded="false"></button>
-        <button class="feature-hotspot feature-hotspot-projects" type="button" aria-label="Visa information om Projektarkiv" aria-controls="projects-detail" aria-expanded="false"></button>
-        <button class="feature-hotspot feature-hotspot-saved" type="button" aria-label="Visa information om Sparade beräkningar" aria-controls="saved-detail" aria-expanded="false"></button>
-      </div>
-      <figcaption class="feature-hint">Tryck på Materialåtgång i bilden för att läsa mer.</figcaption>
-    </figure>
-    <div class="feature-copy">
-      <span class="feature-number">01 / ÖVERSIKT</span>
-      <h2 id="overview-title">Allt samlat på ett ställe</h2>
-      <p>När du öppnar ByggKalk möts du av en tydlig översikt över verktygen. Här väljer du vad du vill arbeta med – från materialberäkningar och tak till fönster, dörrar och trall. Du hittar också dina projekt och tidigare sparade beräkningar.</p>
-      <p>Varje funktion har sin egen plats, så att du enkelt kan komma igång med den beräkning du behöver.</p>
 
-    <div class="mobile-feature-list" aria-label="Alla funktioner">
-      <button class="feature-hotspot" type="button" aria-controls="material-detail" aria-expanded="false">Materialåtgång <span>Visa mer ↗</span></button>
-      <button class="feature-hotspot" type="button" aria-controls="windows-detail" aria-expanded="false">Fönster &amp; dörrar <span>Visa mer ↗</span></button>
-      <button class="feature-hotspot" type="button" aria-controls="framing-detail" aria-expanded="false">Reglar, stomme &amp; panel <span>Visa mer ↗</span></button>
-      <button class="feature-hotspot" type="button" aria-controls="roof-detail" aria-expanded="false">Takberäkning <span>Visa mer ↗</span></button>
-      <button class="feature-hotspot" type="button" aria-controls="fence-detail" aria-expanded="false">Staket <span>Visa mer ↗</span></button>
-      <button class="feature-hotspot" type="button" aria-controls="facade-detail" aria-expanded="false">Fasad &amp; panel <span>Visa mer ↗</span></button>
-      <button class="feature-hotspot" type="button" aria-controls="deck-detail" aria-expanded="false">Trall <span>Visa mer ↗</span></button>
-      <button class="feature-hotspot" type="button" aria-controls="trim-detail" aria-expanded="false">Smyg &amp; foder <span>Visa mer ↗</span></button>
-      <button class="feature-hotspot" type="button" aria-controls="projects-detail" aria-expanded="false">Projektarkiv <span>Visa mer ↗</span></button>
-      <button class="feature-hotspot" type="button" aria-controls="saved-detail" aria-expanded="false">Sparade beräkningar <span>Visa mer ↗</span></button>
+  <section class="feature-group" aria-labelledby="project-tools-title">
+    <h2 id="project-tools-title">Projekt och administration</h2>
+    <div class="feature-card-grid">
+      <article class="feature-info-card"><h3>Skapa projekt</h3><p>Samla grunduppgifterna för ett nytt byggprojekt och kom igång med arbetet på ett och samma ställe.</p></article>
+      <article class="feature-info-card"><h3>Dagbok</h3><p>Registrera arbetstid och anteckningar kopplade till projekten. Följ upp arbetet och ta fram underlag när du behöver det.</p></article>
+      <article class="feature-info-card"><h3>Våra Projekt</h3><p>Håll ordning på dina och företagets projekt. Se vilka som är planerade, aktiva och avslutade.</p></article>
+      <article class="feature-info-card"><h3>Projektöverblick</h3><p>Få en samlad överblick över företagets projekt, planerade arbeten och ansvariga medarbetare.</p></article>
     </div>
+  </section>
 
+  <section class="feature-group" aria-labelledby="time-tools-title">
+    <h2 id="time-tools-title">Tid och sparade underlag</h2>
+    <div class="feature-card-grid">
+      <article class="feature-info-card"><h3>Tidsuppskattning</h3><p>Uppskatta arbetstiden för olika arbetsmoment och samla beräknad tid i projektet.</p></article>
+      <article class="feature-info-card"><h3>Sparade beräkningar</h3><p>Samla dina sparade beräkningar så att du enkelt kan hitta och arbeta vidare med dem.</p></article>
     </div>
-    <section class="feature-detail" id="material-detail" aria-labelledby="material-detail-title" aria-hidden="true">
-      <div class="feature-detail-card" role="dialog" aria-modal="true">
-        <img src="/IMG_2333.jpeg" alt="Skärmbild av verktyget Materialåtgång med val av materialgrupp, dimension, yta, spill och längd">
-        <div>
-          <span class="feature-number">VERKTYG 01</span>
-          <h3 id="material-detail-title">Materialåtgång</h3>
-          <p>Beräkna åtgång av virke och byggmaterial. Välj materialgrupp och dimension, ange yta, spill och längd per bräda eller regel – och tryck på <strong>Visa resultat</strong> när du är klar.</p>
-          <p>Efter beräkningen kan du spara den, skapa en PDF eller skriva ut resultatet. Samma möjligheter finns i alla verktyg i ByggKalk.</p>
-          <button class="feature-detail-close" type="button">Stäng</button>
-        </div>
-      </div>
-    </section>
-    <section class="feature-detail windows-detail" id="windows-detail" aria-labelledby="windows-detail-title" aria-hidden="true">
-      <div class="feature-detail-card windows-detail-card" role="dialog" aria-modal="true">
-        <div class="windows-detail-heading">
-          <span class="feature-number">VERKTYG 02</span>
-          <h3 id="windows-detail-title">Fönster &amp; dörrar</h3>
-        </div>
-        <article class="window-step">
-          <img src="/IMG_2339.jpeg" alt="Projektväljaren där användaren skapar eller väljer ett projekt för fönster och dörrar">
-          <div class="window-step-copy">
-            <h4>Steg 1 – Skapa projektet</h4>
-            <p>Börja med att välja ett befintligt projekt eller skapa ett nytt. Det är här du kommer igång innan du går vidare till uppmätningen.</p>
-          </div>
-        </article>
-        <article class="window-step">
-          <img src="/IMG_2340.jpeg" alt="Fasadfotografering där fönster och dörrar markeras och modulmått registreras">
-          <div class="window-step-copy">
-            <h4>Steg 2 – Fotografera och märk upp</h4>
-            <p>När projektet är skapat går du vidare till nästa vy. Där fotograferar du husets fasader eller väljer befintliga bilder, markerar fönster och dörrar och anger modulmåtten för varje öppning.</p>
-          </div>
-        </article>
-        <p class="windows-detail-note">Bilder och mått sparas i projektet. När du är klar kan du skapa en PDF som underlag.</p>
-        <button class="feature-detail-close" type="button">Stäng</button>
-      </div>
-    </section>
-    <section class="feature-detail" id="framing-detail" aria-labelledby="framing-detail-title" aria-hidden="true">
-      <div class="feature-detail-card" role="dialog" aria-modal="true">
-        <img src="/IMG_2342.jpeg" alt="Skärmbild av verktyget Reglar, stomme och panel med väggmått, centrumavstånd och val av stomdelar">
-        <div>
-          <span class="feature-number">VERKTYG 03</span>
-          <h3 id="framing-detail-title">Reglar, stomme &amp; panel</h3>
-          <p>Här räknar du material för en vägg eller gavel i taget. Ange väggens längd och höjd samt önskat centrumavstånd mellan reglarna.</p>
-          <p>Välj vilka stomdelar som ska ingå i beräkningen, till exempel syll, hammarband och bärlina. Du kan även ange om det gäller en gavelspets.</p>
-          <p>Lägg till fler väggar eller gavlar i samma beräkning för att samla materialåtgången för hela projektet.</p>
-          <button class="feature-detail-close" type="button">Stäng</button>
-        </div>
-      </div>
-    </section>
-    <section class="feature-detail" id="roof-detail" aria-labelledby="roof-detail-title" aria-hidden="true">
-      <div class="feature-detail-card" role="dialog" aria-modal="true">
-        <img src="/IMG_2343.jpeg" alt="Skärmbild av verktyget Takberäkning med val av takpannetyp, underlag, nocklängd, takfot till nock och virkeslängder">
-        <div>
-          <span class="feature-number">VERKTYG 04</span>
-          <h3 id="roof-detail-title">Takberäkning</h3>
-          <p>Beräkna material till taket – takpannor, nock, läkt och råspont. Välj takpannetyp och ange vilket underlag du har eller om du själv vill ange takmåtten.</p>
-          <p>Fyll i nocklängd och måttet från takfot till nock. Välj sedan längder för ströläkt, bärläkt, lös råspont och råspontlucka.</p>
-          <p>Tryck på <strong>Visa resultat</strong> för att få fram beräkningen direkt i verktyget.</p>
-          <button class="feature-detail-close" type="button">Stäng</button>
-        </div>
-      </div>
-    </section>
-    <section class="feature-detail" id="fence-detail" aria-labelledby="fence-detail-title" aria-hidden="true">
-      <div class="feature-detail-card" role="dialog" aria-modal="true">
-        <img src="/IMG_2347.jpeg" alt="Skärmbild av staketberäkningen med mått för staketets längd och höjd, brädans bredd, fritt mellanrum, inköpslängd och spill">
-        <div>
-          <span class="feature-number">VERKTYG 05</span>
-          <h3 id="fence-detail-title">Staket</h3>
-          <p>Beräkna materialåtgång för ett stående staket utifrån dina valda mått.</p>
-          <p>Ange staketets längd och höjd, brädans bredd och det fria mellanrummet mellan brädorna. Välj även inköpslängd och spill.</p>
-          <p>Resultatet visar bland annat antal staketbrädor och beräknad täckbredd. Du kan skapa ett PDF-underlag.</p>
-          <button class="feature-detail-close" type="button">Stäng</button>
-        </div>
-      </div>
-    </section>
-    <section class="feature-detail" id="facade-detail" aria-labelledby="facade-detail-title" aria-hidden="true">
-      <div class="feature-detail-card" role="dialog" aria-modal="true">
-        <img src="/IMG_2348.jpeg" alt="Skärmbild av fasad- och panelberäkningen med mått för vägg, panelbrädor, lockläkt, spill och inköpslängder">
-        <div>
-          <span class="feature-number">VERKTYG 06</span>
-          <h3 id="facade-detail-title">Fasad &amp; panel</h3>
-          <p>Beräkna panelbrädor och lockläkt för fasaden utifrån väggens mått och materialens dimensioner.</p>
-          <p>Ange väggens längd och höjd, panelbrädans bredd och det fria mellanrummet. Fyll även i lockläktens bredd och spill.</p>
-          <p>Du väljer inköpslängd separat för panelbrädorna och lockläkten. Resultatet visar materialåtgången och kan sammanställas i ett PDF-underlag.</p>
-          <button class="feature-detail-close" type="button">Stäng</button>
-        </div>
-      </div>
-    </section>
-    <section class="feature-detail" id="deck-detail" aria-labelledby="deck-detail-title" aria-hidden="true">
-      <div class="feature-detail-card" role="dialog" aria-modal="true">
-        <img src="/IMG_2349.jpeg" alt="Skärmbild av trallberäkningen med val av dimension, långsida, kortsida eller area samt beräkning av trallbrädor, bjälkar och skruv">
-        <div>
-          <span class="feature-number">VERKTYG 07</span>
-          <h3 id="deck-detail-title">Trall</h3>
-          <p>Beräkna material till trall med trallbrädor, bjälkar och skruv. Välj tralldimension och ange altanens långsida och kortsida. Du kan också ange arean direkt om du vill.</p>
-          <p>Trallbrädorna räknas kant i kant utan mellanrum. Bjälkarnas centrumavstånd och skruvåtgång hämtas automatiskt från den valda dimensionen.</p>
-          <p>Resultatet redovisar fem olika längdalternativ för trallbrädorna separat, så att du kan jämföra materialåtgången.</p>
-          <button class="feature-detail-close" type="button">Stäng</button>
-        </div>
-      </div>
-    </section>
-    <section class="feature-detail" id="trim-detail" aria-labelledby="trim-detail-title" aria-hidden="true">
-      <div class="feature-detail-card" role="dialog" aria-modal="true">
-        <img src="/IMG_2350.jpeg" alt="Skärmbild av beräkningen Smyg och foder med val av typ, bredd, höjd, antal och foderbredd för fönster eller dörr">
-        <div>
-          <span class="feature-number">VERKTYG 08</span>
-          <h3 id="trim-detail-title">Smyg &amp; foder</h3>
-          <p>Beräkna smyg och foder för fönster och dörrar. Välj typ och ange bredd, höjd och antal för varje öppning. Du väljer även foderbredd.</p>
-          <p>Lägg till upp till 25 olika rader i samma beräkning. Påslaget visas per ifylld rad och inköpsförslaget räknar tillägget per fönster eller dörr.</p>
-          <p>Beräkningsresultatet kan sammanställas i ett PDF-underlag eller skrivas ut.</p>
-          <button class="feature-detail-close" type="button">Stäng</button>
-        </div>
-      </div>
-    </section>
-    <section class="feature-detail" id="projects-detail" aria-labelledby="projects-detail-title" aria-hidden="true">
-      <div class="feature-detail-card" role="dialog" aria-modal="true">
-        <img src="/IMG_2351.jpeg" alt="Skärmbild av Projektarkiv där projekt skapas med projektnamn, kund, adress och anteckningar och sparade projekt visas">
-        <div>
-          <span class="feature-number">VERKTYG 09</span>
-          <h3 id="projects-detail-title">Projektarkiv</h3>
-          <p>Samla projektets uppgifter på ett ställe. Skapa ett projekt med projektnamn, kund, adress och egna anteckningar.</p>
-          <p>Sparade projekt visas i en lista där du kan välja ett projekt och öppna det igen. Projektarkivet samlar projektinformationen och hör ihop med arbetet med bland annat fasadbilder, fönster och dörrar.</p>
-          <button class="feature-detail-close" type="button">Stäng</button>
-        </div>
-      </div>
-    </section>
-    <section class="feature-detail" id="saved-detail" aria-labelledby="saved-detail-title" aria-hidden="true">
-      <div class="feature-detail-card" role="dialog" aria-modal="true">
-        <img src="/IMG_2352.jpeg" alt="Skärmbild av företagets arkiv med sparade beräkningar, sökfält, PDF, JSON-export och möjlighet att ta bort poster">
-        <div>
-          <span class="feature-number">VERKTYG 10</span>
-          <h3 id="saved-detail-title">Sparade beräkningar</h3>
-          <p>Samla företagets sparade beräkningar i en gemensam arbetsyta. Sök bland beräkningarna och se namn, beräkningstyp och datum.</p>
-          <p>Du kan öppna PDF/utskrift, exportera beräkningar som JSON eller ta bort en sparad post. Arkivet kan nås av behöriga medlemmar på flera enheter.</p>
-          <button class="feature-detail-close" type="button">Stäng</button>
-        </div>
-      </div>
-    </section>
+  </section>
+
+  <section class="feature-group" aria-labelledby="calculation-tools-title">
+    <h2 id="calculation-tools-title">Beräkningar</h2>
+    <div class="feature-card-grid">
+      <article class="feature-info-card"><h3>Materialåtgång</h3><p>Beräkna åtgång av byggmaterial som skivor, skruv, puts, block och övrigt byggmaterial.</p></article>
+      <article class="feature-info-card"><h3>Fönster &amp; dörrar</h3><p>Fotografera fasader, markera öppningar och registrera modulmått för fönster och dörrar.</p></article>
+      <article class="feature-info-card"><h3>Reglar, stomme &amp; panel</h3><p>Beräkna material till väggar och gavlar, inklusive reglar och kompletterande stomvirke.</p></article>
+      <article class="feature-info-card"><h3>Takberäkning</h3><p>Beräkna material till tak, bland annat takpannor, nock, läkt och råspont.</p></article>
+      <article class="feature-info-card"><h3>Staket</h3><p>Räkna ut antal stående staketbrädor, dimensioner och mellanrum utifrån dina mått.</p></article>
+      <article class="feature-info-card"><h3>Fasad &amp; panel</h3><p>Beräkna panelbrädor och lockläkt för husfasaden.</p></article>
+      <article class="feature-info-card"><h3>Trall</h3><p>Beräkna material till altanen, bland annat trallbrädor, bjälkar och skruv.</p></article>
+      <article class="feature-info-card"><h3>Smyg &amp; foder</h3><p>Beräkna smyg och foder för fönster och dörrar utifrån mått och antal.</p></article>
+    </div>
   </section>
 </main>
 <footer class="site-footer">
